@@ -1,70 +1,254 @@
 {
- "asof": "2026-11-25",
+ "asof": "2026-11-27",
  "momentum": [
   {
    "t": "MRNA",
-   "c": 220.83999633789062,
-   "gain": 37.83707179176141,
-   "buy": 225.25679626464844,
-   "stop": 114.87529209681918,
-   "exit": "2026-12-24"
+   "c": 228.63999938964844,
+   "gain": 44.45249213424327,
+   "buy": 233.2127993774414,
+   "stop": 129.53757803780692,
+   "exit": "2026-12-28"
+  },
+  {
+   "t": "PTC",
+   "c": 196.85000610351562,
+   "gain": 24.48616766200775,
+   "buy": 200.78700622558594,
+   "stop": 190.99143545968192,
+   "exit": "2026-12-28"
   },
   {
    "t": "IDXX",
-   "c": 709.4600219726562,
-   "gain": 28.140813973005805,
-   "buy": 723.6492224121093,
-   "stop": 579.8814086914062,
-   "exit": "2026-12-24"
-  },
-  {
-   "t": "HAS",
-   "c": 110.58000183105469,
-   "gain": 25.971542795937342,
-   "buy": 112.79160186767578,
-   "stop": 91.72714560372489,
-   "exit": "2026-12-24"
+   "c": 719.22998046875,
+   "gain": 24.263506828802427,
+   "buy": 733.614580078125,
+   "stop": 598.1885288783482,
+   "exit": "2026-12-28"
   },
   {
    "t": "WMT",
-   "c": 131.94000244140625,
-   "gain": 24.096272063487746,
-   "buy": 134.57880249023438,
-   "stop": 115.05856759207589,
-   "exit": "2026-12-24"
+   "c": 133.1300048828125,
+   "gain": 22.262106307982734,
+   "buy": 135.79260498046875,
+   "stop": 117.62857055664062,
+   "exit": "2026-12-28"
   },
   {
    "t": "MTD",
-   "c": 1664.550048828125,
-   "gain": 23.434909264942338,
-   "buy": 1697.8410498046876,
-   "stop": 1347.4029541015625,
-   "exit": "2026-12-24"
+   "c": 1680.489990234375,
+   "gain": 21.956562211234253,
+   "buy": 1714.0997900390626,
+   "stop": 1406.94580078125,
+   "exit": "2026-12-28"
   }
  ],
  "picks": [
   {
-   "t": "BJ",
-   "kind": "SIGNAL",
-   "rule": "solid",
-   "tier": "solid",
-   "c": 101.69999694824219,
-   "buy": 101.27709718884054,
-   "tgt": 104.31541010450576,
-   "stop": 94.9813829467228,
-   "days": 3,
-   "conf": 5.238702659942646,
-   "s": {
-    "n": 3371,
-    "win": 66.71610797982794,
-    "avg": 0.4103699895863643,
-    "days": 3,
-    "lose": -4.564946450166723
+   "t": "ANET",
+   "kind": "WATCH",
+   "rule": "watch",
+   "c": 174.72999572753906,
+   "buy": 150.85799560546874,
+   "tgt": 173.41090097961367,
+   "stop": 121.8094268798828,
+   "days": null,
+   "conf": null,
+   "s": null,
+   "ed": null,
+   "name": "Arista Networks, Inc.",
+   "drop": -7.837966610784575,
+   "rvol": 0.45648916094656594,
+   "dd": {
+    "ind": "Computer Hardware",
+    "short": 0.015700001,
+    "dtc": 1.94,
+    "ratings": [
+     30,
+     0,
+     0
+    ],
+    "moves": [],
+    "iv": 0.7428309408569337,
+    "imove": 9.358790169864646
    },
+   "news": [
+    [
+     "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock",
+     "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Sun, 29 Nov 2026 18:07:22 +0000"
+    ],
+    [
+     "Arista Networks vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?",
+     "https://www.fool.com/coverage/better-buy/2026/11/27/arista-networks-vs-snowflake-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Sat, 28 Nov 2026 00:40:03 +0000"
+    ],
+    [
+     "Arista Networks (ANET) Upgraded to Strong Buy: Here's What You Should Know",
+     "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-upgraded-strong-160003154.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 27 Nov 2026 16:00:03 +0000"
+    ],
+    [
+     "Best Momentum Stocks to Buy for November 27th",
+     "https://finance.yahoo.com/markets/stocks/articles/best-momentum-stocks-buy-november-140000138.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 27 Nov 2026 14:00:00 +0000"
+    ],
+    [
+     "New Strong Buy Stocks for November 27th",
+     "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-november-27th-094900353.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 27 Nov 2026 09:49:00 +0000"
+    ],
+    [
+     "Arista Networks (ANET) Could Be 4% Undervalued On Etherlink R4 And AI Growth",
+     "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-could-4-211055207.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 26 Nov 2026 21:10:55 +0000"
+    ],
+    [
+     "Arista Networks Stock Price Forecast. Should You Buy ANET? - StockInvest.us",
+     "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZM3BBZkNYaGJpTEVRYm9XOFM5czRUcE11NkIzMXNnRDcyTDhWU3lUczFIVHdhQmgtUFVyZHBxV1NSRnB1LTVOZg?oc=5",
+     "StockInvest.us",
+     "Fri, 27 Nov 2026 22:42:40 GMT"
+    ],
+    [
+     "Can Arista Networks Stock Hit $270? - Trefis",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdVdPTEV4aDNISVVXdklXazVpeXplNUZxVFpjUkNXdVBHclVnV2hvT01pMkNVMDhJX3ZHOEVZRUZheDZRemZwTU0yU1lpZmFMOHlmTGhMMXZiU3U4M2ltaFdNaE5Ocm0zYU1oMmFWSDBqcVh0dDlLRjZCVTg2dnphZF9EZlZuT1RaUGw1dWowWjRjREhQSGVNeTR3?oc=5",
+     "Trefis",
+     "Tue, 24 Nov 2026 15:22:53 GMT"
+    ],
+    [
+     "Arista Networks Inc Stock (ANET) Moved Up by 5.26% on Nov 27: What Investors Need To Know - TradingKey",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQThnTWJ2UTd2NDlnVmFTNVNTXzlXbklTcHJwOXZTdktBTWtpRjhya1llbmdYN0dHTmVQdGJJMGtvZ29EV2p5dE9KeEJoeUtaZjZnRnJCeS1tYlR3b05paXMwMDItZlpTQkhhQ1hNUW9TTFl0TXVSSzRXMjhHdHF3MmtNVEo2XzE0TEhF?oc=5",
+     "TradingKey",
+     "Fri, 27 Nov 2026 16:15:29 GMT"
+    ],
+    [
+     "SA analyst upgrades/downgrades: NVDA, CMCSA, ANET, AAPL (SP500:) - Seeking Alpha",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWg0cFB4Vk41bk5zYng3OXJzQ1VkTHVDVzJlZXBsRGhBUExzX2tuSHBvdFUycHc4d2gxcUMtenhQUGFLYjhEOHRqMTdoNG9rdzllQWxMd09TOEJzTDgwSWdtbTFiMWRWQVZsb29yS0dtWVdQdFVlampkQTkzaml5emJHcFBoZy1OcngyOHNfZzFmQQ?oc=5",
+     "Seeking Alpha",
+     "Mon, 23 Nov 2026 16:04:47 GMT"
+    ]
+   ]
+  },
+  {
+   "t": "BRKR",
+   "kind": "WATCH",
+   "rule": "watch",
+   "c": 57.279998779296875,
+   "buy": 50.81399917602539,
+   "tgt": 58.340154978110476,
+   "stop": 43.009713309151785,
+   "days": null,
+   "conf": null,
+   "s": null,
+   "ed": null,
+   "name": "Bruker Corporation",
+   "drop": -7.761674417484654,
+   "rvol": 0.273178660974787,
+   "dd": {
+    "ind": "Medical Devices",
+    "short": 0.1232,
+    "dtc": 3.87,
+    "ratings": [
+     6,
+     7,
+     1
+    ],
+    "moves": [
+     {
+      "firm": "RBC Capital",
+      "action": "init",
+      "to": "Sector Perform",
+      "pt": 66.0,
+      "prior": 0.0,
+      "date": "2026-11-20"
+     }
+    ],
+    "iv": 0.6273230627441406,
+    "imove": 7.903527693887451
+   },
+   "news": [
+    [
+     "Bruker Corporation (BRKR) Advanced in Q3 on Accelerating Revenue Growth and Stronger Booking Momentum",
+     "https://finance.yahoo.com/markets/stocks/articles/bruker-corporation-brkr-advanced-q3-154503600.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 26 Nov 2026 15:45:03 +0000"
+    ],
+    [
+     "Bruker Announces that Institute Director, Biopharma Entrepreneur and Immunology Leader Dr. Eicke Latz will join its Board of Directors",
+     "https://finance.yahoo.com/healthcare/articles/bruker-announces-institute-director-biopharma-120000046.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Mon, 16 Nov 2026 12:00:00 +0000"
+    ],
+    [
+     "Should You Continue to Retain Bruker Stock in Your Portfolio?",
+     "https://finance.yahoo.com/markets/stocks/articles/continue-retain-bruker-stock-portfolio-151800620.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 13 Nov 2026 15:18:00 +0000"
+    ],
+    [
+     "The 5 most interesting analyst questions from Bruker\u2019s Q3 2026 earnings call",
+     "https://finance.yahoo.com/markets/stocks/articles/5-most-interesting-analyst-questions-015736575.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Mon, 09 Nov 2026 01:57:36 +0000"
+    ],
+    [
+     "Bruker (BRKR) Jumped, What Is Behind The Fresh Attention?",
+     "https://finance.yahoo.com/markets/stocks/articles/bruker-brkr-jumped-behind-fresh-081654540.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 05 Nov 2026 08:16:54 +0000"
+    ],
+    [
+     "Bruker Corp (BRKR) Q3 2026 Earnings Call Highlights: Margin Expansion and Strong Bookings ...",
+     "https://finance.yahoo.com/markets/stocks/articles/bruker-corp-brkr-q3-2026-010942684.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 05 Nov 2026 01:09:42 +0000"
+    ],
+    [
+     "Bruker Corporation (BRKR) Stock Forecasts - Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRmR6UkJ1MWc0dnpFMUlQbG9BUDI1cFI4cGtsTTE2b3A1Yk9GbFBrb052R25kU0piYXROZEluVGdxbUlaaE4xWUR2dHdxV2dfT0VZQjdQamlLZWdZcHFCTWxpLU1MajdNSUtqOG1QSElQUHk3NEVuVTJiVjhnMlZpS3AxYWtyZzd5Y01CTGxmVQ?oc=5",
+     "Yahoo Finance",
+     "Wed, 25 Nov 2026 23:34:28 GMT"
+    ],
+    [
+     "Bruker Corp (NASDAQ:BRKR) Share Price, Forecast & Analysis - Stocks Down Under",
+     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83TjhDNVptWTZCYlJRY0ZURG1CVFNpRjFneG9PLUNpSEQtZXBZbFU1dHcweVE3NDNQZkhrU2tRTkdpY184Qm5tejUwUExKdlFsanl3?oc=5",
+     "Stocks Down Under",
+     "Fri, 27 Nov 2026 21:00:00 GMT"
+    ],
+    [
+     "Bruker Falls as Investors Weigh Cautious New Coverage and Macro Trade Risks - Quiver Quantitative",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT1lRUGRSN2RRaGFmVEIwQzZuWWVXdHpnWlBkUVVJLWdsVHo5blczTGlmWUxGbXBjMFFfaUpMX1pPNzFlUHgydnhOdDJJSWk0TGdoN1owV3dLYThqWjdLRVFJR2pyXzN6OFVwQmVIN0YzQkNJbEVZb21GN2VLcWt3MTk2QXN1LVRQLUh4SEMtQVVLNGtwTzFTNEhrcWUydmdPQ3JQVUpxeFNIWUFT?oc=5",
+     "Quiver Quantitative",
+     "Wed, 25 Nov 2026 21:21:00 GMT"
+    ],
+    [
+     "Bruker Corporation (BRKR) - What Are Investment Firms Thinking About This Stock? - MarketBeat",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQk9Fd3QxZkI5eXZXN3ZKa3Y1eEhBSHQ0M1A5empybGk3SHlEcGpBOTRscDVkX0NUcmJZSURtdTZuNUlQOHdFMVhCelJlRS1hUmFKNXJhd08wTEpnUnRyU29KUFpfSkZUZm90d0RadE5RMWxocUoteEZGUXEwdUlqQTR6akpBekdhc1BOR3VhZVFJdlhKc3c0RUpwMVVjTDRWUWdGWU1NdWxUSXNHS29OX1ZFblprbmNtYVlxTEQ0MnY0LXE5OUZ6SjdfX3dFMEZoR0tHU3lB?oc=5",
+     "MarketBeat",
+     "Sat, 28 Nov 2026 07:32:51 GMT"
+    ]
+   ]
+  },
+  {
+   "t": "BJ",
+   "kind": "WATCH",
+   "rule": "watch",
+   "c": 100.51000213623047,
+   "buy": 94.3379997253418,
+   "tgt": 103.04694078174734,
+   "stop": 88.24942899431501,
+   "days": null,
+   "conf": null,
+   "s": null,
    "ed": null,
    "name": "BJ's Wholesale Club Holdings, I",
-   "drop": -8.279221259534076,
-   "rvol": 1.1109905045966812,
+   "drop": -9.246047732523277,
+   "rvol": 0.3464141724907473,
    "dd": {
     "ind": "Discount Stores",
     "short": 0.0548,
@@ -107,7 +291,9 @@
       "prior": 100.0,
       "date": "2026-11-23"
      }
-    ]
+    ],
+    "iv": 0.3665834826660156,
+    "imove": 4.6185177613249255
    },
    "news": [
     [
@@ -147,587 +333,28 @@
      "Fri, 20 Nov 2026 21:04:49 +0000"
     ],
     [
-     "BJ\u2019s Wholesale Earnings Beat Has a $240 Million Wrinkle\u2014and the Stock Is Falling - Barron's",
-     "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakVuNVRMcVN5ZjlsUUdjUENBMWs1Q2gyTjRlUkdZaFRxWVFQU1FQbmdEZXpVZGNPWGU5RmNETkhvbnlhbjYzMmQyb3hPWC1uTnd4T2M5UEgwcUtVU1U3Q1NiLWd2LTJKZVByLXdJeThNNnY4cmhSeWZrVlBYdm9BRw?oc=5",
-     "Barron's",
-     "Fri, 20 Nov 2026 13:16:00 GMT"
-    ],
-    [
-     "BJ's Wholesale Stock Falls Despite Q3 Earnings Beat, Raised Outlook As One-Time Gain Boosts Profit - Benzinga",
-     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc1g3RnpNdy1yR1F0OG5YbUNlbzBoaVVkLVhrbFJfdHFWVEpKV1Y3cER2U0NfYWJna0JNbGlRU2RHRjZyRnFNYnRQbDV1NmtTOHdqR3VJak5vVVY0bU9URmpPdldkWXZsMVVSTzNrNHJVLS1kSHgtRHpUdl9JSGpsV1FRbVdadXZiYmtPY2tHTHB6Q2YyNmZOaG9HSUN0TmZac040UzFGNjVUNVplOXp3XzBfLWVRR0dPeTNVR2lTdEhaLW9RTFNvaDNrajRZejV2OEJSTS1UbUxXN3RjU09XeWlXckF2bDFY?oc=5",
-     "Benzinga",
-     "Fri, 20 Nov 2026 13:08:41 GMT"
-    ],
-    [
-     "BJ's Wholesale Club's upside stalls as one-offs and promo costs offset upbeat outlook - TradingView",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYmtEcDZnc2ZmRFM0S25aTkJyM3ZRM0VFaHlhc1lsbjV0VGxTckRJYVBhbnU2azBUbVJYU3drVEVaVVJkNGJxbnZINHBrNEs4S2J4dndqSHBzT2VZXzlSQjhoeHc4dExMdUNRbGxCLXZCU25Fdy0xWnVPSDBXQUFEdXFwM1NpejZseUtFaE04YlY0YmJXdkFEOWxqNGF3MU1TRjlFNG53eXU2aTJtRzlfWUJoSWp0MUU4SEZ1SU9RaU5EeVIwelQxN3NHX19fTG1XS2QzSmdHbF9SVGpmbzM2cy1B?oc=5",
-     "TradingView",
-     "Fri, 20 Nov 2026 13:35:20 GMT"
-    ],
-    [
-     "BJ: BJ's Wholesale Club Holdings Inc. filed SEC Form 8-K: Results... - Quantisnow",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlZ4c2lNenp4eWlQTE5Vd2FMc1lEUzFvY1FmTWdnZmlHNHJqRFc3UGdrcm5iTk96VGE1blJFNlNuZ3UzVEtZQUNiVjVrXzJtdDYtU0hRQjZNOENSczJpU3RpQV9UcGNKNzF5OXQwdFNkOXVEUTdFY2hxeGZoVWxkbGFBdVhydnZvY0xuQTh6X0FYTGQwR0JIWElRLUNOTTM4eDdj?oc=5",
-     "Quantisnow",
-     "Fri, 20 Nov 2026 12:10:07 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "WST",
-   "kind": "SIGNAL",
-   "rule": "solid",
-   "tier": "solid",
-   "c": 372.94000244140625,
-   "buy": 377.29474905836764,
-   "tgt": 388.6135915301187,
-   "stop": 353.68332066132524,
-   "days": 3,
-   "conf": 5.238702659942646,
-   "s": {
-    "n": 3371,
-    "win": 66.71610797982794,
-    "avg": 0.4103699895863643,
-    "days": 3,
-    "lose": -4.564946450166723
-   },
-   "ed": null,
-   "name": "West Pharmaceutical Services, I",
-   "drop": -7.692685366419805,
-   "rvol": 1.4680584119100282,
-   "dd": {
-    "ind": "Medical Instruments & Supplies",
-    "short": 0.0296,
-    "dtc": 2.47,
-    "ratings": [
-     15,
-     0,
-     1
-    ],
-    "moves": []
-   },
-   "news": [
-    [
-     "West Pharmaceutical Services (WST) Posted Strong Results, Is The Stock Still Expensive?",
-     "https://finance.yahoo.com/markets/stocks/articles/west-pharmaceutical-services-wst-posted-151116034.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 15:11:16 +0000"
-    ],
-    [
-     "West Pharmaceutical Services Stock Outlook: Is Wall Street Bullish or Bearish?",
-     "https://www.barchart.com/story/news/9018550/west-pharmaceutical-services-stock-outlook-is-wall-street-bullish-or-bearish?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 13:02:25 +0000"
-    ],
-    [
-     "West Pharmaceutical: 3 Key Takeaways for Long-Term Investors",
-     "https://www.fool.com/earnings/takeaways/2026/11/24/west-pharmaceutical-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 23:47:22 +0000"
-    ],
-    [
-     "Why Is Everybody Paying A Premium For West Pharmaceutical Stock?",
-     "https://www.trefis.com/stock/wst/articles/628310/why-is-everybody-paying-a-premium-for-west-pharmaceutical-stock/2026-11-24?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 20:57:23 +0000"
-    ],
-    [
-     "Is West Pharmaceutical Stock Too Expensive At $390?",
-     "https://www.trefis.com/stock/wst/articles/627614/is-west-pharmaceutical-stock-too-expensive-at-390/2026-11-23?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 23 Nov 2026 14:03:13 +0000"
-    ],
-    [
-     "Embecta (EMBC) Stock Is Down 9.8% Today After Earnings Surge, Market Selloff",
-     "https://finance.yahoo.com/markets/stocks/articles/embecta-embc-stock-down-9-150038364.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 15:00:38 +0000"
-    ],
-    [
-     "Why West Pharmaceutical Services (WST) Stock Is Down Today - Quiver Quantitative",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVExnRVg0N0RTWXZEY0FmUXhCVjM4U19Jb0F1WXowRG1hQUt2VTJrMnRYN3V5X2l2M1daR2IxZVFNWlFKWGtwaHhYajV2S3c0VVFvLXRNUlZyUTFKSmtLZzd2c3lORzVpYWE4ZnVlSm1Dc0hBNmVBcHcyZGJXak9SYTE5WlVJVy1ZczZtV3o3cWZzQklRWkNUZHRJRQ?oc=5",
-     "Quiver Quantitative",
-     "Wed, 25 Nov 2026 18:33:00 GMT"
-    ],
-    [
-     "West Pharmaceutical Services (NYSE:WST) Stock Actively Traded Today After Third Quarter 2026 Results and a Guidance Increase - kalkine.ca",
-     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORXVja0hqaDlGUFh2Zi16cXZFY2hLZmdkelJDS2NSSmxvYXdhREc3RFZlUHJVNzFGSWdHSGI3aGdlTmpDY1N1a19wbks1dmNjQWs3MWotRzFUcnpRVWVMWmtWVEZ3cGxMbDBIUVZ5SEM0dC1yX3NvSEtPdE5JX19NR2tTeW1xZDdTWmNMZktGb1JYQ3FhakpvOUlhc3hKOWpLM3RyZ1hTb0dGNFB3cUdyTEU3T3N6MWhmQjBrdVJFZWpPSEpEaU1XSmlRUWgtSGdEYS1KWnFNcDhMaFFkb09mbHc0ek0xbXB5akkzTg?oc=5",
-     "kalkine.ca",
-     "Wed, 25 Nov 2026 20:36:00 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "TXN",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 270.19000244140625,
-   "buy": 257.175,
-   "tgt": 274.59449619688843,
-   "stop": 219.6149893624442,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": null,
-   "name": "Texas Instruments Incorporated",
-   "drop": -7.6052357115887865,
-   "rvol": 1.1088505170557144,
-   "dd": {
-    "ind": "Semiconductors",
-    "short": 0.030299999,
-    "dtc": 2.79,
-    "ratings": [
-     22,
-     11,
-     2
-    ],
-    "moves": [
-     {
-      "firm": "Cantor Fitzgerald",
-      "action": "up",
-      "to": "Overweight",
-      "pt": 385.0,
-      "prior": 340.0,
-      "date": "2026-11-23"
-     }
-    ],
-    "iv": 0.062509375,
-    "imove": 0.7875440993337056
-   },
-   "news": [
-    [
-     "Should You Buy The Dip In Texas Instruments Stock?",
-     "https://www.trefis.com/stock/txn/articles/628760/should-you-buy-the-dip-in-texas-instruments-stock/2026-11-25?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 16:32:56 +0000"
-    ],
-    [
-     "Texas Instruments Incorporated (TXN) is Attracting Investor Attention: Here is What You Should Know",
-     "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-incorporated-txn-attracting-130002775.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 13:00:02 +0000"
-    ],
-    [
-     "41 ETFs Add to Texas Instruments (TXN) on Nov. 23",
-     "https://finance.yahoo.com/markets/stocks/articles/41-etfs-add-texas-instruments-110050012.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 11:00:50 +0000"
-    ],
-    [
-     "Best Income Stocks to Buy for November 25th",
-     "https://finance.yahoo.com/markets/stocks/articles/best-income-stocks-buy-november-094900239.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 09:49:00 +0000"
-    ],
-    [
-     "Texas Instruments (TXN) Remains A Preferred Pick Despite Chip Oversupply Risk",
-     "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-remains-preferred-222318529.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 22:23:18 +0000"
-    ],
-    [
-     "What Is The True Hidden Price Of Texas Instruments Stock?",
-     "https://www.trefis.com/stock/txn/articles/628309/what-is-the-true-hidden-price-of-texas-instruments-stock/2026-11-24?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 21:03:53 +0000"
-    ]
-   ]
-  },
-  {
-   "t": "ASH",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 70.58999633789062,
-   "buy": 66.70800247192383,
-   "tgt": 71.30922604064278,
-   "stop": 61.5651464189802,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": null,
-   "name": "Ashland Inc.",
-   "drop": -7.604718680562151,
-   "rvol": 0.9880037740935436,
-   "dd": {
-    "ind": "Specialty Chemicals",
-    "short": 0.1187,
-    "dtc": 7.05,
-    "ratings": [
-     9,
-     3,
-     0
-    ],
-    "moves": []
-   },
-   "news": [
-    [
-     "Ashland increases prices for its 1,4 butanediol intermediates and solvents product range globally",
-     "https://finance.yahoo.com/markets/commodities/articles/ashland-increases-prices-1-4-220100554.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 22:01:00 +0000"
-    ],
-    [
-     "Clariant confirms talks regarding a potential acquisition of Ashland",
-     "https://finance.yahoo.com/markets/stocks/articles/clariant-confirms-talks-regarding-potential-210000088.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 23 Nov 2026 21:00:00 +0000"
-    ],
-    [
-     "Clariant, CD&R in talks to acquire Ashland, Bloomberg reports",
-     "https://finance.yahoo.com/markets/stocks/articles/clariant-cd-r-talks-acquire-021245006.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 23 Nov 2026 02:12:45 +0000"
-    ],
-    [
-     "Is Buying the NVIDIA Dip a Mistake? 3 Value Stocks Offer a Different Path Forward",
-     "https://www.marketbeat.com/articles/is-buying-the-nvidia-dip-a-mistake-3-value-stocks-offer-a-different-path-forward/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Fri, 13 Nov 2026 15:55:00 +0000"
-    ],
-    [
-     "Ashland board authorizes quarterly dividend",
-     "https://finance.yahoo.com/markets/stocks/articles/ashland-board-authorizes-quarterly-dividend-220000942.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 11 Nov 2026 22:00:00 +0000"
-    ],
-    [
-     "ASH Q4 Earnings Miss Estimates Despite Strong Segment Growth",
-     "https://finance.yahoo.com/markets/stocks/articles/ash-q4-earnings-miss-estimates-181000732.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 10 Nov 2026 18:10:00 +0000"
-    ],
-    [
-     "Ashland Inc. (ASH) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xbWZLajlFRHc0VnB2UjZqbGhVd2U0SnRMakxPZXgxYXF2NlVMUk1nenYyY21LUFBaVDlHLUMyNzh6U29aRkdTbGxUUEhlNkpH?oc=5",
+     "BJ's Wholesale Club Holdings, Inc. (BJ) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIVExMa3Uxb05BbGFSUUFkNC1XMDFrb0N4Q3hoQ09wc1lvSFFxQWRXZEdNSWFWOU1GYlROT2dLMEIzZEJPU0h1SGk5SUZZV28?oc=5",
      "Yahoo! Finance Canada",
-     "Wed, 25 Nov 2026 16:41:41 GMT"
+     "Fri, 27 Nov 2026 02:32:57 GMT"
     ],
     [
-     "Ashland (ASH) executive Lampkin acquired 2,160 shares at $46.53 - Quantisnow",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHBOYXVMMlBteTFRTEQ4TUxDOEhTaDlsQjFiUi12OGRxVm01MkpNUEpnekFpM2o0clIyT29VTHFnTm5LRnZhamx3MWFCVklnOE9Mei1tMDdILWlVdWFpY2M1MDFlOEY5QUwtOGQ3TXdJQ3FPRXVSb25rT0pHaXhXVm41NGlpTmFmbXpGQXBtRDA5QkdDcFZNclV6UzJrSzRmaFE?oc=5",
-     "Quantisnow",
-     "Tue, 24 Nov 2026 02:13:11 GMT"
+     "Bj's Wholesale Club Holdings Stock Price Forecast. Should You Buy BJ? - StockInvest.us",
+     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9WcHVrLXRXV1lPYWNNcDBFbjJkQVFkOTQ4NnNFNk41TUlSdU5pZHJDVi1Wb2F2Mkloei1nWE9fSFIxVE10emc?oc=5",
+     "StockInvest.us",
+     "Wed, 25 Nov 2026 22:44:54 GMT"
     ],
     [
-     "Climb Bio stock holds Buy rating at BTIG ahead of ASH data - Investing.com",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGx1bDdZLWpWVUF1S0VoakVjX1hUTUh5NDU3bWpCd1gyN3hSYTcwS3ZTRmFvOTRUN05QTVZfMXRwX254ck0za0NkZHpkTGQ5MTVsR2ZHcUZmd2M5R09mV3NXWVNvU3FFakIza2JzX0VrZEd6MlVlSk1rMDJ5YkJUOE1lMi05eElJYlNPVXR0WWM1aDVnMWRpamZPMGhFQ2djWnE4dHlLcTBSTWk5ZkVsLWRRWXc3TEcwQlE?oc=5",
+     "Stifel reiterates Hold rating on BJ\u2019s Wholesale stock at $105 - Investing.com",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX09MblhVeWxSemdDMDgySEJBdVdXalNwdG43WFU0NVJadE1VVDRYQU1KdHpzRVRkRHk3REJGazFmUWRwREJKNGVuSFhkU3JoeGhTc1JBUEQwcnlDQ21nTDdGQ0JSa3BPNlpUMUNiOVVPaTVlSmpVclhVOWNKeUtaVTh2b0dOT2ttUi16QzFCUjRkRnVhc0Y5bGNybWQyY0JSTG56dElXZVVYZnM1SUEyS3FEM2tNczl3SF9v?oc=5",
      "Investing.com",
-     "Tue, 24 Nov 2026 11:20:12 GMT"
+     "Mon, 23 Nov 2026 12:53:11 GMT"
     ],
     [
-     "Clariant, CD&R in talks to acquire chemicals firm Ashland - Bloomberg - Seeking Alpha",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0d5Umhab1VhMExWT0FfbFNmV0R6OTV3LXFwc3RYeDVHeWhsUHJfY0NDdHhmd19PWjNPT0FlZDdVMTBTcE82eHFNS3lhdktEVEFjazhMQmU3aGRGR1lFbEFjS2J4ZTktMWJyS1JBaG5qX3BZUDhYN0Q1TWUwOU9jWjh6N0ZsSDRpUTVOeEQzUUg5aWpVWnFZOGpiQ1dxS3N5TEFVWlNMUnNKbURC?oc=5",
-     "Seeking Alpha",
-     "Sun, 22 Nov 2026 23:53:16 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "J",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 145.49000549316406,
-   "buy": 139.12200164794922,
-   "tgt": 151.44682639725062,
-   "stop": 128.69913918631417,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": null,
-   "name": "Jacobs Solutions Inc.",
-   "drop": -7.472653007831919,
-   "rvol": 2.0662945424724213,
-   "dd": {
-    "ind": "Engineering & Construction",
-    "short": 0.0372,
-    "dtc": 3.95,
-    "ratings": [
-     10,
-     6,
-     0
-    ],
-    "moves": [
-     {
-      "firm": "Argus Research",
-      "action": "main",
-      "to": "Buy",
-      "pt": 180.0,
-      "prior": 170.0,
-      "date": "2026-11-25"
-     },
-     {
-      "firm": "Truist Securities",
-      "action": "main",
-      "to": "Hold",
-      "pt": 168.0,
-      "prior": 160.0,
-      "date": "2026-11-25"
-     },
-     {
-      "firm": "UBS",
-      "action": "main",
-      "to": "Buy",
-      "pt": 182.0,
-      "prior": 167.0,
-      "date": "2026-11-24"
-     },
-     {
-      "firm": "RBC Capital",
-      "action": "main",
-      "to": "Outperform",
-      "pt": 190.0,
-      "prior": 174.0,
-      "date": "2026-11-24"
-     }
-    ]
-   },
-   "news": [
-    [
-     "Jacobs (J) Stock Is Down 5.7% Today: AI-Led Market Selloff",
-     "https://finance.yahoo.com/markets/stocks/articles/jacobs-j-stock-down-5-153018697.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 15:30:18 +0000"
-    ],
-    [
-     "Do Wall Street Analysts Like Jacobs Solutions Stock?",
-     "https://www.barchart.com/story/news/9004206/do-wall-street-analysts-like-jacobs-solutions-stock?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 14:44:26 +0000"
-    ],
-    [
-     "Jacobs Solutions: 3 Key Takeaways for Long-Term Investors",
-     "https://www.fool.com/earnings/takeaways/2026/11/25/jacobs-solutions-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 06:18:18 +0000"
-    ],
-    [
-     "Jacobs (J) Q4 2026 Earnings Call Transcript",
-     "https://www.fool.com/earnings/call-transcripts/2026/11/24/jacobs-j-q4-2026-earnings-call-transcript/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 15:31:10 +0000"
-    ],
-    [
-     "Jacobs Solutions Inc. Q4 2026 Earnings Call Summary",
-     "https://app.moby.co/home/research/tools/earningsCalendar/earnings-jacobs-solutions-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 13:30:00 +0000"
-    ],
-    [
-     "Jacobs to support next phase of growth at Dallas Fort Worth International Airport",
-     "https://finance.yahoo.com/real-estate/articles/jacobs-support-next-phase-growth-114500656.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 11:45:00 +0000"
-    ]
-   ]
-  },
-  {
-   "t": "MPC",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 346.2699890136719,
-   "buy": 331.1369934082031,
-   "tgt": 359.5005676902507,
-   "stop": 298.349844796317,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": null,
-   "name": "Marathon Petroleum Corporation",
-   "drop": -7.379767137139892,
-   "rvol": 0.8915126491534586,
-   "dd": {
-    "ind": "Oil & Gas Refining & Marketing",
-    "short": 0.0247,
-    "dtc": 2.52,
-    "ratings": [
-     8,
-     9,
-     1
-    ],
-    "moves": [
-     {
-      "firm": "Citigroup",
-      "action": "main",
-      "to": "Neutral",
-      "pt": 415.0,
-      "prior": 518.0,
-      "date": "2026-11-23"
-     },
-     {
-      "firm": "Mizuho",
-      "action": "main",
-      "to": "Neutral",
-      "pt": 440.0,
-      "prior": 457.0,
-      "date": "2026-11-13"
-     }
-    ]
-   },
-   "news": [
-    [
-     "Marathon Petroleum (MPC) Dropped, So What Is Drawing Attention Now?",
-     "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-dropped-drawing-111521309.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 11:15:21 +0000"
-    ],
-    [
-     "iShares Russell Mid-Cap (IWR) Adds Marathon Petroleum and Phillips 66 on Tuesday",
-     "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-mid-cap-iwr-110535789.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 11:05:35 +0000"
-    ],
-    [
-     "Marathon Petroleum (MPC) Stock Looks Reasonable Following Strong Q3 Results",
-     "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-stock-looks-091440489.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 09:14:40 +0000"
-    ],
-    [
-     "Marathon Petroleum Corp. (MPC) Drives Strong Quarterly Gains for Energy Basket",
-     "https://finance.yahoo.com/energy/articles/marathon-petroleum-corp-mpc-drives-175905526.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 17:59:05 +0000"
-    ],
-    [
-     "Investors Heavily Search Marathon Petroleum Corporation (MPC): Here is What You Need to Know",
-     "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-marathon-petroleum-130003380.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 13:00:03 +0000"
-    ],
-    [
-     "MPLX\u2019s Dividend Yield Just Hit 8.7%, Its Highest Since March 2024. Can Its Distributable Cash Flow Keep Paying It?",
-     "https://www.tikr.com/blog/mplxs-dividend-yield-just-hit-8-7-its-highest-since-march-2024-can-its-distributable-cash-flow-keep-paying-it?ref=yahoofinancedividend&tlnk=yf-261123-q5cq58f5&.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 23 Nov 2026 19:35:51 +0000"
-    ],
-    [
-     "Marathon Petroleum Stock Extends An 8-Day Losing Streak To A 16% Loss - Trefis",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcGFUcVhDcXJXT1pWdFFkZUtYUDJMNnRoOUFtR0Fmb1B5SW5TQ1p3Z000czF0SmFyNWxpWVlLUE5TTXN1RDhiUndyZWswQ2NhdllXSGphRFM4Vm1XclZ0UVFVbnI3TVZIVGNocm1BZFpKbXhsQjBpbHlHLWN2YTBreS1ZYXNxbUNWQldpcEpKdnlTV3VhdHVIMElOOUV0U19xV21qQlpfUEtyQWMyYlREUmxPbzlsQlVNaHJfOThhbUN0eGxPMXNz?oc=5",
-     "Trefis",
-     "Thu, 26 Nov 2026 13:12:48 GMT"
-    ],
-    [
-     "Crack Spreads Made Marathon Petroleum A Cash Machine (NYSE:MPC) - Seeking Alpha",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRloyTVpxaEpVZ3lDblZwS0lrRjJwcktrUW5GUVN4aVJ0YnN5c3hpY0YxdjFQZjRiNU52M1FYQWpvQzBVUU9kWS0zUzJUVUNicEczWEc4VXBqU0NaMFpvTk9pNDhHb2VLazJqeE5FQ19UVmdSVjRPTVJrQmRPa0NXMXE0Q0FwamJnTWlOd1dXb2ZfSzZkMGF3V0lxUHFHdHA5NUZwZzdiSUtsMlpBUDA3VGFB?oc=5",
-     "Seeking Alpha",
-     "Mon, 23 Nov 2026 15:33:51 GMT"
-    ],
-    [
-     "$1000 Invested In Marathon Petroleum 5 Years Ago Would Be Worth This Much Today - Benzinga",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0xqRG1SUnJlUlkwcjQ1S0d0NkxyczF2VVc0a2FuSWJtNEV2LUFfSF8xYlQzcEpicVMzZm5oMXFxNjdBRWNNZ0d1OVRveS1yeFNDWFF6WWZha1hxTjRMWVN0TjlEMDFGZ1hTRHluUmRVdDlFczU3MllsMVJUUTVrSDJ1N0RUbFpnVk82WmUxSC1qTlBvUHgwR3VNUjlrZG9ja19CcHBCdVhXVW51WkxNQ0lOMWVPZw?oc=5",
-     "Benzinga",
-     "Wed, 25 Nov 2026 20:45:16 GMT"
-    ],
-    [
-     "Marathon Petroleum Stock Slides 14% Over 6 Straight Down Days - Trefis",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmc4cUNWWDBxc212YTg4VGFkamNKYlZnTkVIVF9xQWRLUFlmeDdOVjlYMEhiNXFaZGR0d29iN3F1SC01RUo2Q292MnNTcmg2bGNyU0otcG5hb1d1WTBMSTdtUWRwM0s4ai1scGIwYzNUeVJRNXZBdmNWUy15eTZ3QzMydnd0cGRqNXZQUDVKdmJrVmw4MEJXRHIzZm9JQ3lrZHhmRndLMWp1SmZjZjc4c0Q1M0ZUOGs1QnVnbA?oc=5",
-     "Trefis",
-     "Tue, 24 Nov 2026 06:56:14 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "FIVE",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 218.08999633789062,
-   "buy": 206.09100494384765,
-   "tgt": 223.2208908381448,
-   "stop": 184.7910127912249,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": 3,
-   "name": "Five Below, Inc.",
-   "drop": -7.404577986580973,
-   "rvol": 1.2752798726546801,
-   "dd": {
-    "ind": "Specialty Retail",
-    "short": 0.0463,
-    "dtc": 3.18,
-    "ratings": [
-     17,
-     10,
-     0
-    ],
-    "moves": [
-     {
-      "firm": "Mizuho",
-      "action": "main",
-      "to": "Outperform",
-      "pt": 300.0,
-      "prior": 295.0,
-      "date": "2026-11-17"
-     },
-     {
-      "firm": "Stifel",
-      "action": "init",
-      "to": "Hold",
-      "pt": 235.0,
-      "prior": 0.0,
-      "date": "2026-11-17"
-     }
-    ]
-   },
-   "news": [
-    [
-     "Gear Up for Five Below (FIVE) Q3 Earnings: Wall Street Estimates for Key Metrics",
-     "https://finance.yahoo.com/markets/stocks/articles/gear-five-below-five-q3-131503096.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 13:15:03 +0000"
-    ],
-    [
-     "Is Five Below (FIVE) a Solid Growth Stock? 3 Reasons to Think \"Yes\"",
-     "https://finance.yahoo.com/markets/stocks/articles/five-below-five-solid-growth-164502658.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 16:45:02 +0000"
-    ],
-    [
-     "Is Five Below (FIVE) Reasonable After A 35% Run On Cash Flow?",
-     "https://finance.yahoo.com/markets/stocks/articles/five-below-five-reasonable-35-151648800.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 15:16:48 +0000"
-    ],
-    [
-     "Five Below (FIVE) Draws Fresh Analyst Interest, Is It Still Below Fair Value?",
-     "https://finance.yahoo.com/markets/stocks/articles/five-below-five-draws-fresh-141444755.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 14:14:44 +0000"
-    ],
-    [
-     "Five Below (FIVE) Earnings Expected to Grow: What to Know Ahead of Next Week's Release",
-     "https://finance.yahoo.com/markets/stocks/articles/five-below-five-earnings-expected-140004084.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 14:00:04 +0000"
-    ],
-    [
-     "Should Stronger Repeat Visits Require Action From Five Below Stock Investors?",
-     "https://finance.yahoo.com/markets/stocks/articles/stronger-repeat-visits-require-action-130925182.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 13:09:25 +0000"
-    ],
-    [
-     "Don\u2019t Panic, Buy These Instead: Jim Cramer\u2019s Emergency 5-Stock Portfolio - Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYzdKNXoxY3JCdVNvQnZiUW9xd2IxSU5aWXZmcUQ4ZTlzWk5UTk1wcnFUOHJ0UUQzRkxpTUc0VWg1QXhfMlQ1cEc2UHJ3VlI4SFVhdHVsNFVfMVlPLWpYaUFGb2lQV2N4Y0RSU0VPVHpFNTJSNjItdFpmZkJtdmRBa1ZCenNIZU5jaEsxckl5ZXY0dw?oc=5",
-     "Yahoo Finance",
-     "Tue, 24 Nov 2026 14:22:22 GMT"
-    ],
-    [
-     "The five best stocks to buy before year-end, according to Bank of America - CNBC",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTlRSjRHN0hZTlExejduNl9jNUZfZ0xGMllObkFNTmJ5MHlCU3dqVWhKa05sWklObklaelVMaWVwMEdhT29kV2RrSkM5LUNfa19YbnZ3VVM1N2dRQ08xSlJWRVdEeUZ4bElYZ25ucHpsY1NseS1lTG0za1drTkJJTmRpaE5adHRpeGRrNXFhT2NSa28tblRoRHJwVDhlZ2cwR0QxOGFEd3A?oc=5",
-     "CNBC",
-     "Sat, 21 Nov 2026 13:04:17 GMT"
-    ],
-    [
-     "14 New 5-Star Stocks This Week - Morningstar",
-     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EVmNCM1RIc2h1WnQweV9pZGgwbW80ZW5QMjNvZDA4VVgwLWl3Q0w1MnVCa3d1LTlXTVpYaGVOU1c5WExFNTJCc0dmaXVzMDhwWlpPZ0E3Wm5sTHV3TGlfM2RITDB3TGladVRjT0xiRFQ1dGM?oc=5",
-     "Morningstar",
-     "Mon, 23 Nov 2026 16:35:34 GMT"
-    ],
-    [
-     "Five Below, Inc. (FIVE) stock price, news, quote and history - Yahoo Finance Australia",
-     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLM3dfVHZ4M3JocGJRWW5Wc3BoV3hlZzRtMjltZ0xXUjZtN1BkS0dveVlfbnIzcnFWeUp2cGpWb0VyQTlvSVcyTjB2eFJOZ2VKbWc?oc=5",
-     "Yahoo Finance Australia",
-     "Tue, 24 Nov 2026 13:31:29 GMT"
+     "BJ's Restaurants Director Sold Shares Worth Over $545K - TradingView",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUE1PdXpoeDFwWnU1akI0UmZqQXVwNEFXQXpsLWVSaWtYZ0NOaVYyLURCZ1hZbFU2NWR4eU5zdUhLblFoNU5JWnoyV3ZEM25ENDI3RDExZ0xuU25JdEFacmpfUzJLdHhFLURfTW1sWnBsZEdXLUc2dlk4ZXdlakUtZnMzZG1iRjFFbHpDNTNXWEhRTWcyM1htRkVMZ2RpVzB2aXhuYm9nVlczdTQ3cG1SUkRzSTBxUQ?oc=5",
+     "TradingView",
+     "Sat, 28 Nov 2026 00:40:00 GMT"
     ]
    ]
   }
@@ -735,233 +362,290 @@
  "macro": [
   [
    "S&P fut",
-   7321.75,
-   1.7510335
+   7362.0,
+   0.7354702
   ],
   [
    "Nasdaq fut",
-   26850.0,
-   2.872578
+   27038.5,
+   1.0218569
   ],
   [
    "VIX",
-   26.8,
-   -5.2668843
+   23.81,
+   -11.156715
   ],
   [
    "US 10Y",
-   4.848,
-   -1.1419296
+   4.936,
+   1.8151778
   ],
   [
    "Brent",
-   92.56,
-   2.118268
+   91.79,
+   1.0457999
   ],
   [
    "Gold",
-   3674.3,
-   3.0774827
+   3699.3,
+   0.83958155
   ],
   [
    "Bitcoin",
-   61661.66,
-   1.962384
+   60339.74,
+   1.3873692
   ],
   [
    "Dollar",
-   103.699,
-   0.03279434
+   104.128,
+   0.109601215
   ]
  ],
  "sectors": [
   [
-   1.4863258295832793,
+   5.524086317447674,
    "Materials",
-   -1.2533773972790208
+   -0.7233909427915908
   ],
   [
-   1.385436072310009,
-   "Health",
-   2.203422784431819
-  ],
-  [
-   1.2283425562990002,
-   "Staples",
-   6.287433146153698
-  ],
-  [
-   0.5502101887750577,
-   "Real estate",
-   4.106336336045402
-  ],
-  [
-   0.15951817708039773,
-   "Financials",
-   0.6769949157079624
-  ],
-  [
-   0.13777583086604928,
-   "Utilities",
-   2.6359117148549327
-  ],
-  [
-   -0.189434148672174,
+   4.5932280289813,
    "Comms",
-   2.171803254823712
+   6.1950442932301675
   ],
   [
-   -0.6363181331746959,
-   "Energy",
-   -11.029942671980153
+   3.7980333480108763,
+   "Health",
+   0.08693961527188598
   ],
   [
-   -1.0385076374565205,
-   "Industrials",
-   -3.2880339274169224
-  ],
-  [
-   -1.4345630270570897,
+   3.529516796881449,
    "Discretionary",
-   1.8728830299326482
+   3.244409958237937
   ],
   [
-   -1.9806124922478352,
+   3.138214640184822,
+   "Staples",
+   5.103197986421271
+  ],
+  [
+   2.9384288482914966,
+   "Real estate",
+   2.50812350653411
+  ],
+  [
+   2.84274552771715,
+   "Financials",
+   0.38637377240808846
+  ],
+  [
+   2.602873656640736,
+   "Industrials",
+   -2.686185383563955
+  ],
+  [
+   1.6740321990262652,
+   "Utilities",
+   1.3676406141291286
+  ],
+  [
+   1.4880336398349403,
    "Software",
-   -15.092490810776027
+   -9.66935474981211
   ],
   [
-   -4.895918681393196,
+   1.280996529997469,
+   "Energy",
+   -10.245962755540583
+  ],
+  [
+   -0.33605609354494526,
    "Tech",
-   -18.434558488935703
+   -15.147828104580185
   ],
   [
-   -8.068942072585406,
+   -1.6581776270585324,
    "Semis",
-   -25.58000173105157
+   -21.651501602679556
   ]
  ],
  "news": [
   [
-   "Two Italians killed in Kuwait drone attack; Trump says Iran war ends \u2018whenever I want it\u2019",
-   "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
+   "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+   "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
    "CNBC",
-   "Fri, 27 Nov 2026 03:30:23 GMT"
+   "Mon, 30 Nov 2026 02:34:00 GMT"
   ],
   [
-   "SpaceX shares jump on alternative trading platform after Musk says he will expand share donations",
-   "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+   "Trump, Meloni hail S\u00e1nchez defeat as Spain's conservative party wins election",
+   "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
    "CNBC",
-   "Fri, 27 Nov 2026 04:20:55 GMT"
+   "Mon, 30 Nov 2026 04:12:00 GMT"
   ],
   [
-   "Trump demands probe into \u2018record setting error\u2019 after third-quarter GDP data gets massive revision higher",
-   "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+   "'Big Modi fan': Trump praises Indian prime minister for economy after calling it \u2018dead\u2019 last year",
+   "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
    "CNBC",
-   "Thu, 26 Nov 2026 21:13:17 GMT"
+   "Mon, 30 Nov 2026 04:57:33 GMT"
   ],
   [
-   "Sovereign wealth funds are acting more like private equity giants \u2014 and inheriting their risks",
-   "https://www.cnbc.com/2026/11/27/swf-private-equity-risks.html",
+   "China-U.S. AI gap could widen as Washington cracks down on chip access",
+   "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
    "CNBC",
-   "Fri, 27 Nov 2026 00:22:29 GMT"
+   "Sun, 29 Nov 2026 23:03:44 GMT"
   ],
   [
-   "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-   "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
+   "North Korea\u2019s Kim Jong Un to visit China at Xi\u2019s invitation, state media report",
+   "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
    "CNBC",
-   "Thu, 26 Nov 2026 12:46:55 GMT"
+   "Mon, 30 Nov 2026 03:30:44 GMT"
   ],
   [
-   "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-   "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+   "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
    "CNBC",
-   "Thu, 26 Nov 2026 17:04:54 GMT"
+   "Sun, 29 Nov 2026 23:43:42 GMT"
   ],
   [
-   "China\u2019s factories are growing profits again, but the AI boom is picking the winners",
-   "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
+   "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
    "CNBC",
-   "Fri, 27 Nov 2026 06:09:51 GMT"
+   "Mon, 30 Nov 2026 04:20:43 GMT"
   ],
   [
-   "Fast cars, big money: Why sportswear races into Formula 1 as sponsorship spending soars 75%",
-   "https://www.cnbc.com/2026/11/27/nike-formula-1-sportswear-brands-sponsorship-adidas-puma.html",
+   "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+   "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
    "CNBC",
-   "Fri, 27 Nov 2026 05:46:04 GMT"
+   "Sat, 28 Nov 2026 13:00:02 GMT"
   ],
   [
-   "Is the stock market open on Black Friday?",
-   "https://www.marketwatch.com/story/is-the-stock-market-open-on-black-friday-0a735c45?mod=mw_rss_topstories",
+   "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+   "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
    "MarketWatch",
-   "Fri, 27 Nov 2026 05:01:00 GMT"
+   "Mon, 30 Nov 2026 05:01:00 GMT"
   ],
   [
-   "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
-   "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+   "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+   "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
    "MarketWatch",
-   "Fri, 27 Nov 2026 01:15:00 GMT"
+   "Mon, 30 Nov 2026 03:30:00 GMT"
   ],
   [
    "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
    "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
    "MarketWatch",
-   "Fri, 27 Nov 2026 01:00:00 GMT"
+   "Sun, 29 Nov 2026 19:15:00 GMT"
   ],
   [
-   "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-   "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+   "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
+   "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
    "MarketWatch",
-   "Fri, 27 Nov 2026 00:31:00 GMT"
+   "Sun, 29 Nov 2026 19:00:00 GMT"
   ],
   [
-   "\u2018I\u2019ve been a stay-at-home mom\u2019: I\u2019m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-   "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+   "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+   "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
    "MarketWatch",
-   "Thu, 26 Nov 2026 22:00:00 GMT"
+   "Sun, 29 Nov 2026 16:01:00 GMT"
   ],
   [
-   "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-   "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+   "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
+   "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
    "MarketWatch",
-   "Thu, 26 Nov 2026 21:45:00 GMT"
+   "Sun, 29 Nov 2026 15:45:00 GMT"
   ],
   [
-   "Is the Stock Market Open Today? Here Are the Trading Hours for Black Friday. - Barron's",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdE1vOU1PTGJIaVYycVc3blFIMkdWbGY5VzZhcTkwWGl0QTJ0Y0xLVVc4dXBGVzVaclhhLXE3LWlDeGxLN2cwUVhRNEUwMS16cWxXcU9xSEF6THhnNEFJeHFwVUlVcEE1cjNJZk9nX2JfeWc2bXgtMlFOU2FyX3RHbF81c0xKeWxlek8xaF9udFlGdEdpTkpXaXNxSXZNX05rbWlkaTUxb0RMekhfRHc?oc=5",
-   "Barron's",
-   "Fri, 27 Nov 2026 05:01:00 GMT"
-  ],
-  [
-   "Trump says Wednesday's market had him briefly 'concerned' before stocks recovered - Reuters",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWHRXZnN1TmZVRDJ6VUJtNjhuRm85eGlQVmdGNGQ0SC0yeHlPVUlKSksyLVNZa0VqRGdqUWVtaW1oNHhjQldDdHlKYnZ0TVgtbkpEcmJfVEcyTUxnNkNYeEdaYXlWUmQwcnhyLUtrUERoYnhIdnVxV3lFeUhza21Wc3U2WW9yd2loWmpxeXE4SG9OT2Rlai1reWtSemRkYnlBZndLaFVNOHJHeDF4ZkVmckpqSzZSbElNZHpfdUFLTTBsOW9C?oc=5",
-   "Reuters",
-   "Fri, 27 Nov 2026 00:25:00 GMT"
-  ],
-  [
-   "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObC1aVl9wd1oxYktYZFRnZjVBMHFrS0ZPMVV3UzdacGU1SHh2clYzeTZXYTROc2ItcjhMVUFFZDlMUGkxUXg1TnNKcDRvdUZPVmo2OUduaTc4dHFqVE9BalVvRmJVWndMMWtvbHAtREJQQ294cDc3cFcxdF96OF9pY2dKWDBnLWN2M1AyeUtKLVhHUEp0Q20tSVJPM25ITXY4dFlfakdfMjE5RUJiMGRaZ3llUWZrRVlMZm5NVFcwWmhWdjFhX2YtckNpTTdsV0Nld3Vz?oc=5",
+   "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close. - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
    "Investor's Business Daily",
-   "Fri, 27 Nov 2026 04:30:00 GMT"
+   "Mon, 30 Nov 2026 02:06:00 GMT"
   ],
   [
-   "Is the stock market open on Black Friday? - MarketWatch",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUNXVHNYR3o4eW9DcDZoTlhVd3ItejlnalBTaVR0UlBkWWM5VXJ5VUZ6NkItNWxnZFJrNFhBMnFqd2k1NHVyN3F3OXdhR1lQSkRGX3A0NmJzTU1xNy03NHRIMEdGR1dVdUxFeGx0bFpla1RVMnRFWEtvamRoMXZNaG9oeGVFMlNkaUFz?oc=5",
-   "MarketWatch",
-   "Fri, 27 Nov 2026 05:01:00 GMT"
+   "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
+   "Yahoo Finance",
+   "Mon, 30 Nov 2026 01:51:00 GMT"
   ],
   [
-   "Stocks, Nasdaq Futures Climb as AI Trade Rebounds: Markets Wrap - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeEQtTUQwY0ZyTEpubU1fOUV6eVQzR2llam9uaF9UUnQ5LVNvcWJFT0dRYW9NRHM2cDQtYkpaOF9rS1ZuVE8zaDhmYWk0S1IzdU1sOER5aWJLOTQteFZFTjRkMUJwUTdta0ZnemNITTBEa1VVb1c1MGJkUnZoMFRKNDZjM1d6SDBqZ1g2NDZTenZfSEZK?oc=5",
-   "Bloomberg.com",
-   "Thu, 26 Nov 2026 18:07:43 GMT"
+   "South Korea to increase size of stock stabilisation fund after market slump - Reuters",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWpseVhjVi1YaGVPUVE2UEg1ZURxdC1KUzBndXU3cFl3TWw3Qnhaa0E0RDlDbGRwWGtDeVhIWGpvdjIySW9hbU5WZXlXWnZ0Y0VRb2RtUkZYVzJaNUdkTG9PcHJYU1RHVnZqaUJib1U4b0FnTUlCMm5kVC14SmNXLWNqaGxhanAwdlZKd1I0NDV1TmQ3YW1YdlExUUJMcHI4WTBVSEZXSQ?oc=5",
+   "Reuters",
+   "Mon, 30 Nov 2026 02:37:00 GMT"
   ],
   [
-   "Is the stock market closed? Thanksgiving, Black Friday trading hours - Detroit Free Press",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQajlzdDRyNkZVZkZfQl9VSGdrZTdlOUR2a29GaWptZWs3dU5ZV202dzE5Y1pXRTc3TmtxMVRtZU5FdjljZjNtWXFpZE5vNmtYVElfZkhCRVBCSk5NM1Z5WVpXWjBwUzNKeWp3YjVMN0dYa2VtamNqaWZ0eGQzcGhPaWMzbGdORnFtU0U1NUJJQUJSb3ZvZUhZUzJhalFMc2lRakN6dzln?oc=5",
-   "Detroit Free Press",
-   "Thu, 26 Nov 2026 11:01:00 GMT"
+   "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnd2VXlDbVBjeXZUeDN2ZzlBRGp2V1hhUFh0X2dhX3hCeHZoUjJhdm5ELXJGU2tPRjF3aVpleWpLb2ZnaTRMMkh2aVpRZ2pUdmhuUEd6R2tKNDljOW9TbTFaSVFJQklUbm1FcWRHUFpkY2RBRDVySzltMUxhNHRiVnF1cU02OEZ5aEF1aENBWkVETjhPbjQ1dUNIRGV1VFN0MVdOQXJaX3lqQldPeFJIYjkyQzFaZw?oc=5",
+   "The Motley Fool",
+   "Sun, 29 Nov 2026 19:15:02 GMT"
+  ],
+  [
+   "Nasdaq to expand trading hours. What does that mean? - NewsNation",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkkta2tGQnpUVVYzR1VPMXgxRjRHXzdZLThiN0hDRTc0X0xxeFE2ZFJycGJDcWd5cWFkQmVMUF9qeENWVFBIMGFRSnhfWm0tZFdEMW5IN2V5aFlmOEozSFFhN2dOSGhpeDk0SXJEMTdwajY5LUgweEJYMTZzU2Z6d2piWGpWYzdSdlHSAY8BQVVfeXFMTWdRN29SelpSXzZlaHBsM0dtbkRVUE1LZE1oc0RGOG5mZWNLMlAzTl80NDBRR2tlU3FBZC1mWnp2VVR2MTJNY1I2VnVEOVVnSURMVG1OeHJrLUJnU2J4bTRYLXNvdzFBRXdNOEtmV2Y1bmFFTlZSamxrTnZ1b3h1aWs2Um04Q1g2MTNaVlc4MXc?oc=5",
+   "NewsNation",
+   "Mon, 30 Nov 2026 03:00:51 GMT"
+  ],
+  [
+   "Asian markets advance following last week's rally on Wall Street - LancasterOnline",
+   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNEJMTGk0M3dhRXVmdERKQmhaWUl0YnRDQW5XWTN2RmtoUHNlQmxOclhMTzVoakJ4MmRINnc1d3VETnJ0TlBjc2tGVjJzS2dHOE1KdkRub185VFU1Q2pyaVhXLVNiVEpkNlVSLVRUOV9Uc3JGaG1CbEJYbDlWRHVPT2FKSkxZUWc0bGtUMWk2d1ZfUWlJTTZ2RHJEdERLdFlaT2FPM3FrczVnOTl1M0c0VjJUbmdJZkg0UURwX2NydG1IUE9DLURiT0VFRzRmSmhvSlFCZnZraThkblRzTjh2V0ZuSnlOMUVtb0VyakRZbVFFV1ZseVE?oc=5",
+   "LancasterOnline",
+   "Mon, 30 Nov 2026 04:11:03 GMT"
   ]
  ],
- "cal": []
+ "cal": [
+  [
+   "2026-12-01 10:00:00-05:00",
+   "ISM Manufacturing PMI",
+   "Medium",
+   "55.2",
+   "55.5"
+  ],
+  [
+   "2026-12-01 10:00:00-05:00",
+   "JOLTS Job Openings",
+   "Medium",
+   "7.49M",
+   "7.52M"
+  ],
+  [
+   "2026-12-03 10:00:00-05:00",
+   "ISM Services PMI",
+   "Medium",
+   "54.6",
+   "54.5"
+  ],
+  [
+   "2026-12-04 08:30:00-05:00",
+   "Average Hourly Earnings m/m",
+   "High",
+   "0.3%",
+   "0.4%"
+  ],
+  [
+   "2026-12-04 08:30:00-05:00",
+   "Non-Farm Employment Change",
+   "High",
+   "92K",
+   "165K"
+  ],
+  [
+   "2026-12-04 08:30:00-05:00",
+   "Unemployment Rate",
+   "High",
+   "4.1%",
+   "4.1%"
+  ],
+  [
+   "2026-12-04 10:00:00-05:00",
+   "Prelim UoM Consumer Sentiment",
+   "Medium",
+   "53.1",
+   "51.0"
+  ],
+  [
+   "2026-12-04 10:00:00-05:00",
+   "Prelim UoM Inflation Expectations",
+   "Medium",
+   "",
+   "4.3%"
+  ]
+ ]
 }

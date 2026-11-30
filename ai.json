@@ -1,105 +1,63 @@
 {
- "asof": "2026-11-25",
+ "asof": "2026-11-27",
  "model": "Claude",
- "generated_utc": "2026-11-27T06:35:10Z",
+ "generated_utc": "2026-11-30T05:02:40Z",
  "note": {
-  "mood": "risk-on",
+  "mood": "mixed",
   "bullets": [
-   "US futures jump (S&P +0.7%, Nasdaq +0.6%) in a shortened Black Friday session as the AI trade rebounds and chip stocks recover.",
-   "Asia and Europe both rallied overnight (DAX +2.1%, FTSE +1.8%, MSCI Asia +0.6%), extending Thursday's global bounce in risk assets.",
-   "Brent crude rose above $96 after Houthi strikes hit a Saudi refinery, adding a geopolitical risk premium amid Iran-related tensions near Hormuz.",
-   "VIX fell 5.3% to 26.8 and the 10Y yield eased to 4.85%, easing stress after one of the market's worst weeks in years."
+   "US futures extend Thanksgiving rally (S&P +0.75%, Nasdaq +1.06%); VIX fell 11% to 23.8 and Asian markets advanced overnight.",
+   "Geopolitical risk flared: a third tanker reportedly hit a naval mine in the Strait of Hormuz amid US-Iran tension, keeping Brent near $92.",
+   "Heavy macro week: ISM Manufacturing/JOLTS (Dec 1), ISM Services (Dec 3), and Non-Farm Payrolls/unemployment (Dec 4) could swing risk appetite.",
+   "Spain's conservative election win and an Nvidia hearing add to a mixed tape alongside firmer 10Y yields (4.94%) and dollar."
   ]
  },
  "picks": {
-  "WST": {
+  "BJ": {
+   "verdict": "VETO",
+   "cause": "company",
+   "why": "Drop followed Q3 beat but ~170bps margin compression and an earnings-quality concern (a $145M litigation gain inflated profit); BofA cut BJ specifically to Neutral (PT 116->115) on Nov 23. Two other firms raised PTs to Buy, but the downgrade targets BJ alone.",
+   "sentiment": -0.2,
+   "sent_conf": 0.25,
+   "bull": "Q3 comps beat and raised FY26 guidance show healthy membership and traffic trends.",
+   "bear": "Margin compression, one-time-gain-driven EPS, and a company-specific BofA downgrade signal real damage.",
+   "catalysts": "none found; general Dec 1 ISM and Dec 4 jobs data are macro, not BJ-specific",
+   "flags": ["margin pressure", "earnings quality", "BofA downgrade"],
+   "sources": [
+    {"title": "BJ's Wholesale Stock Falls Despite Q3 Earnings Beat, Raised Outlook As One-Time Gain Boosts Profit", "url": "https://www.benzinga.com/markets/earnings/26/11/63468510/bjs-wholesale-stock-falls-despite-q3-earnings-beat-raised-outlook-as-one-time-gain-boosts-profit"},
+    {"title": "BJ's Wholesale Club (BJ) Raises FY26 Guidance After Strong Q3, Shares Dip Premarket", "url": "https://www.gurufocus.com/news/9212496/bjs-wholesale-club-bj-raises-fy26-guidance-after-strong-q3-shares-dip-premarket"},
+    {"title": "BJ's Wholesale Club (NYSE:BJ) Shares Down 5.5% Following Analyst Downgrade", "url": "https://www.defenseworld.net/2026/11/24/bjs-wholesale-club-nysebj-shares-down-5-5-following-analyst-downgrade.html"}
+   ]
+  },
+  "ANET": {
+   "verdict": "CONFIRM",
+   "cause": "sector",
+   "why": "Drop tracked a broad computer-hardware/semis sell-off (all 14 comm-equipment peers fell the same session) on AI-capex valuation jitters, not ANET-specific news. Ratings are 30 buy/0 hold/0 sell with a Strong Buy upgrade Nov 27; a Nov 29 tariff story is sector-wide, not unique to ANET.",
+   "sentiment": 0.2,
+   "sent_conf": 0.42,
+   "bull": "Zero sell ratings, a fresh Strong Buy upgrade, and the decline matched sector-wide hardware weakness, not company news.",
+   "bear": "New tariff proposals on networking/chip hardware imports could pressure margins if enacted.",
+   "catalysts": "Tariff policy headlines on chip/hardware imports could resurface within 7 trading days; no ANET earnings due.",
+   "flags": ["sector selloff", "tariff risk", "high implied move 9.4%"],
+   "sources": [
+    {"title": "Why Is Arista Networks Stock Plunging Friday?", "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63496102/why-is-arista-networks-stock-plunging-friday"},
+    {"title": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock", "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html?.tsrc=rss"},
+    {"title": "Arista Networks (ANET) Upgraded to Strong Buy: Here's What You Should Know", "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-upgraded-strong-160003154.html?.tsrc=rss"}
+   ]
+  },
+  "BRKR": {
    "verdict": "CAUTION",
    "cause": "unclear",
-   "why": "Dropped 7.7% despite a Q3 beat and raised FY guidance; no analyst downgrades, rvol modest (1.47x). Looks like profit-taking/valuation reset after a big prior rally, not identifiable company damage.",
-   "sentiment": -0.1,
-   "sent_conf": 0.5,
-   "bull": "Q3 beat, raised FY guidance, strong GLP-1/biologics demand support fundamentals.",
-   "bear": "Valuation remains stretched after a big rally; drop may be further de-rating, not a bounce setup.",
-   "catalysts": "none found",
-   "flags": ["valuation re-rate", "post-rally profit-taking"],
+   "why": "Fall followed RBC initiating Sector Perform (Nov 20) and reportedly UBS Neutral, citing academic/government exposure and tariff risk on BRKR's global supply chain, mixed with broad macro trade jitters. Q3 revenue growth and bookings accelerated, so this isn't a clear earnings miss, but company-specific caution is real.",
+   "sentiment": 0.0,
+   "sent_conf": 0.3,
+   "bull": "Q3 revenue growth and bookings accelerated; no earnings miss, guidance cut, or fraud found.",
+   "bear": "Two neutral analyst initiations flagged limited near-term upside and tariff-exposed supply chain, a company-specific caution.",
+   "catalysts": "none found; Dec 1 ISM and Dec 4 jobs data are general macro risk in the hold window.",
+   "flags": ["analyst caution", "tariff/trade exposure", "mixed cause"],
    "sources": [
-    {"title": "West Pharmaceutical Services (WST) Posted Strong Results, Is The Stock Still Expensive?", "url": "https://finance.yahoo.com/markets/stocks/articles/west-pharmaceutical-services-wst-posted-151116034.html?.tsrc=rss"},
-    {"title": "West Pharmaceutical Services Inc (WST) Stock Down 4.1% but Still Overvalued", "url": "https://www.gurufocus.com/news/9220928/west-pharmaceutical-services-inc-wst-stock-down-41-but-still-overvalued-gf-score-94100"}
-   ]
-  },
-  "BJ": {
-   "verdict": "CAUTION",
-   "cause": "company",
-   "why": "Fell 8.3% even after beating Q3 estimates and raising guidance; a one-time $240M legal settlement funded promos that masked margin pressure. Analysts split: BofA/Morgan Stanley cut, DA Davidson/TD Cowen raised targets.",
-   "sentiment": -0.17,
-   "sent_conf": 0.7,
-   "bull": "Comps +13.5%, membership income +9.5%, FY guidance raised despite one-time items.",
-   "bear": "One-time legal settlement inflated profit and funded promos, masking underlying margin erosion.",
-   "catalysts": "none found",
-   "flags": ["earnings quality/one-time gain", "mixed analyst moves", "margin pressure"],
-   "sources": [
-    {"title": "BJ's Wholesale Q3 2026 slides: strong growth amid margin pressure", "url": "https://ng.investing.com/news/stock-market-news/bjs-wholesale-q3-2026-slides-strong-growth-amid-margin-pressure-93CH-2821408"},
-    {"title": "BJ's Q3 Earnings Beat on Strong Comps, FY26 Outlook Raised", "url": "https://finance.yahoo.com/markets/stocks/articles/bjs-q3-earnings-beat-strong-135200401.html?.tsrc=rss"}
-   ]
-  },
-  "TXN": {
-   "verdict": "CONFIRM",
-   "cause": "sector",
-   "why": "Down 7.6% in a broad semis selloff after rival Analog Devices' weak outlook hit the whole analog-chip group; no TXN-specific bad news. Cantor Fitzgerald raised its PT to $385 on Nov 23.",
-   "sentiment": 0.36,
-   "sent_conf": 0.68,
-   "bull": "Sector-wide selloff, not TXN-specific; Cantor upgraded PT to $385, shares already rebounding.",
-   "bear": "Chip-sector demand/pricing worries from Analog Devices' guidance could persist and cap the bounce.",
-   "catalysts": "none found",
-   "flags": ["sector-wide semis selloff", "Analog Devices weak outlook"],
-   "sources": [
-    {"title": "Texas Instruments (TXN) Stock Is Down 8.1% Today: Chip Sector Sell-Off", "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-down-153245668.html"},
-    {"title": "TXN Stock Rebounds 4.55% to $270 as Chip Stocks Recover From Tariff Shock", "url": "https://www.fxleaders.com/news/2026/11/27/texas-instruments-stock-forecast-txn-price-target/"}
-   ]
-  },
-  "ASH": {
-   "verdict": "CONFIRM",
-   "cause": "macro",
-   "why": "Fell 7.6% on below-average volume (rvol 0.99), mirroring the market-wide selloff rather than company news. Clariant/CD&R are in advanced buyout talks near the current price, offering downside support if finalized.",
-   "sentiment": 0.5,
-   "sent_conf": 0.8,
-   "bull": "Clariant/CD&R buyout talks offer price support and takeover-premium upside.",
-   "bear": "Deal reportedly values Ashland near current price, leaving little premium if talks collapse.",
-   "catalysts": "possible Clariant/CD&R buyout announcement or completion",
-   "flags": ["M&A pending", "deal could fall through"],
-   "sources": [
-    {"title": "Clariant confirms talks regarding a potential acquisition of Ashland", "url": "https://www.clariant.com/en/corporate/news/2026/11/clariant-confirms-talks-regarding-a-potential-acquisition-of-ashland"},
-    {"title": "Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland - Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-11-22/clariant-and-cd-r-are-in-talks-to-buy-chemicals-firm-ashland"}
-   ]
-  },
-  "J": {
-   "verdict": "CONFIRM",
-   "cause": "sector",
-   "why": "Down 7.5% (rvol 2.1x) purely on an AI-theme market selloff on Nov 25; no company-specific negative news. Jacobs posted a Q4 beat with backlog growth and four analysts raised price targets this week.",
-   "sentiment": 0.23,
-   "sent_conf": 0.6,
-   "bull": "Drop tied to AI-theme selloff, not Jacobs; Q4 beat, backlog growth, four PT hikes.",
-   "bear": "Elevated rvol (2.07x) and reliance on AI-capex demand could still slow, pressuring the bounce.",
-   "catalysts": "none found",
-   "flags": ["AI-theme macro selloff", "elevated rvol"],
-   "sources": [
-    {"title": "Jacobs (J) Stock Is Down 5.7% Today: AI-Led Market Selloff", "url": "https://www.gurufocus.com/news/9220376/jacobs-j-stock-is-down-57-today-ailed-market-selloff"},
-    {"title": "Jacobs (J) Reports Strong Q4 Revenue, Backlog Growth Amid AI-Driven Demand", "url": "https://www.gurufocus.com/news/9215683/jacobs-j-reports-strong-q4-revenue-backlog-growth-amid-aidriven-demand"}
-   ]
-  },
-  "MPC": {
-   "verdict": "CONFIRM",
-   "cause": "sector",
-   "why": "Fell 7.4% as Energy led sector declines (-11%); Citi and Mizuho cut PT citing industrywide refining crack-spread compression, not MPC-specific damage. Q3 crack spreads were still strong at $45.70/bbl.",
-   "sentiment": -0.07,
-   "sent_conf": 0.64,
-   "bull": "Oil/Energy sector-wide pullback, not MPC-specific; Q3 crack spreads strong at $45.70/bbl.",
-   "bear": "Citi slashed PT from $518 to $415 on crack-spread compression risk that could persist.",
-   "catalysts": "none found",
-   "flags": ["refining margin/crack spread compression", "sector-wide energy weakness"],
-   "sources": [
-    {"title": "Citigroup Issues Pessimistic Forecast for Marathon Petroleum (NYSE:MPC) Stock Price", "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-issues-pessimistic-forecast-for-marathon-petroleum-nyse-mpc-stock-price-2026-11-23/"},
-    {"title": "Marathon Petroleum (NYSE:MPC) Shares Down 2.4% After Analyst Downgrade", "url": "https://www.defenseworld.net/2026/11/24/marathon-petroleum-nysempc-shares-down-2-4-after-analyst-downgrade.html"}
+    {"title": "Bruker Falls as Investors Weigh Cautious New Coverage and Macro Trade Risks", "url": "https://www.quiverquant.com/news/Bruker+Falls+as+Investors+Weigh+Cautious+New+Coverage+and+Macro+Trade+Risks"},
+    {"title": "Why Bruker (BRKR) Stock Is Falling Today", "url": "https://finance.yahoo.com/markets/stocks/articles/why-bruker-brkr-stock-falling-175438211.html"},
+    {"title": "Bruker Corporation (BRKR) Advanced in Q3 on Accelerating Revenue Growth and Stronger Booking Momentum", "url": "https://finance.yahoo.com/markets/stocks/articles/bruker-corporation-brkr-advanced-q3-154503600.html?.tsrc=rss"}
    ]
   }
  }
