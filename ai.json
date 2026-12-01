@@ -1,64 +1,15 @@
 {
- "asof": "2026-11-27",
+ "asof": "2026-11-30",
  "model": "Claude",
- "generated_utc": "2026-11-30T05:02:40Z",
+ "generated_utc": "2026-12-01T05:01:14Z",
  "note": {
   "mood": "mixed",
   "bullets": [
-   "US futures extend Thanksgiving rally (S&P +0.75%, Nasdaq +1.06%); VIX fell 11% to 23.8 and Asian markets advanced overnight.",
-   "Geopolitical risk flared: a third tanker reportedly hit a naval mine in the Strait of Hormuz amid US-Iran tension, keeping Brent near $92.",
-   "Heavy macro week: ISM Manufacturing/JOLTS (Dec 1), ISM Services (Dec 3), and Non-Farm Payrolls/unemployment (Dec 4) could swing risk appetite.",
-   "Spain's conservative election win and an Nvidia hearing add to a mixed tape alongside firmer 10Y yields (4.94%) and dollar."
+   "Desk snapshot: S&P futures +0.17%, Nasdaq futures +0.26%; VIX 21.96, down 7.8%.",
+   "Asia mixed Tuesday: Kospi +1.5%, Taiex +0.3%, Nikkei -0.2%, Hang Seng -1.1%, mainland Chinese blue chips -1%.",
+   "Rate and oil risk: 10Y 4.92%, Brent $89.23 (+1.4%), Houthi missiles reportedly fired toward Riyadh; traders reportedly see a December 9 Fed hike as certain.",
+   "Today 10:00 ET: ISM Manufacturing, JOLTS. Marvell, Okta, MongoDB and NetApp earnings listed. Friday's payrolls report is the week's key test."
   ]
  },
- "picks": {
-  "BJ": {
-   "verdict": "VETO",
-   "cause": "company",
-   "why": "Drop followed Q3 beat but ~170bps margin compression and an earnings-quality concern (a $145M litigation gain inflated profit); BofA cut BJ specifically to Neutral (PT 116->115) on Nov 23. Two other firms raised PTs to Buy, but the downgrade targets BJ alone.",
-   "sentiment": -0.2,
-   "sent_conf": 0.25,
-   "bull": "Q3 comps beat and raised FY26 guidance show healthy membership and traffic trends.",
-   "bear": "Margin compression, one-time-gain-driven EPS, and a company-specific BofA downgrade signal real damage.",
-   "catalysts": "none found; general Dec 1 ISM and Dec 4 jobs data are macro, not BJ-specific",
-   "flags": ["margin pressure", "earnings quality", "BofA downgrade"],
-   "sources": [
-    {"title": "BJ's Wholesale Stock Falls Despite Q3 Earnings Beat, Raised Outlook As One-Time Gain Boosts Profit", "url": "https://www.benzinga.com/markets/earnings/26/11/63468510/bjs-wholesale-stock-falls-despite-q3-earnings-beat-raised-outlook-as-one-time-gain-boosts-profit"},
-    {"title": "BJ's Wholesale Club (BJ) Raises FY26 Guidance After Strong Q3, Shares Dip Premarket", "url": "https://www.gurufocus.com/news/9212496/bjs-wholesale-club-bj-raises-fy26-guidance-after-strong-q3-shares-dip-premarket"},
-    {"title": "BJ's Wholesale Club (NYSE:BJ) Shares Down 5.5% Following Analyst Downgrade", "url": "https://www.defenseworld.net/2026/11/24/bjs-wholesale-club-nysebj-shares-down-5-5-following-analyst-downgrade.html"}
-   ]
-  },
-  "ANET": {
-   "verdict": "CONFIRM",
-   "cause": "sector",
-   "why": "Drop tracked a broad computer-hardware/semis sell-off (all 14 comm-equipment peers fell the same session) on AI-capex valuation jitters, not ANET-specific news. Ratings are 30 buy/0 hold/0 sell with a Strong Buy upgrade Nov 27; a Nov 29 tariff story is sector-wide, not unique to ANET.",
-   "sentiment": 0.2,
-   "sent_conf": 0.42,
-   "bull": "Zero sell ratings, a fresh Strong Buy upgrade, and the decline matched sector-wide hardware weakness, not company news.",
-   "bear": "New tariff proposals on networking/chip hardware imports could pressure margins if enacted.",
-   "catalysts": "Tariff policy headlines on chip/hardware imports could resurface within 7 trading days; no ANET earnings due.",
-   "flags": ["sector selloff", "tariff risk", "high implied move 9.4%"],
-   "sources": [
-    {"title": "Why Is Arista Networks Stock Plunging Friday?", "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63496102/why-is-arista-networks-stock-plunging-friday"},
-    {"title": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock", "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html?.tsrc=rss"},
-    {"title": "Arista Networks (ANET) Upgraded to Strong Buy: Here's What You Should Know", "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-upgraded-strong-160003154.html?.tsrc=rss"}
-   ]
-  },
-  "BRKR": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Fall followed RBC initiating Sector Perform (Nov 20) and reportedly UBS Neutral, citing academic/government exposure and tariff risk on BRKR's global supply chain, mixed with broad macro trade jitters. Q3 revenue growth and bookings accelerated, so this isn't a clear earnings miss, but company-specific caution is real.",
-   "sentiment": 0.0,
-   "sent_conf": 0.3,
-   "bull": "Q3 revenue growth and bookings accelerated; no earnings miss, guidance cut, or fraud found.",
-   "bear": "Two neutral analyst initiations flagged limited near-term upside and tariff-exposed supply chain, a company-specific caution.",
-   "catalysts": "none found; Dec 1 ISM and Dec 4 jobs data are general macro risk in the hold window.",
-   "flags": ["analyst caution", "tariff/trade exposure", "mixed cause"],
-   "sources": [
-    {"title": "Bruker Falls as Investors Weigh Cautious New Coverage and Macro Trade Risks", "url": "https://www.quiverquant.com/news/Bruker+Falls+as+Investors+Weigh+Cautious+New+Coverage+and+Macro+Trade+Risks"},
-    {"title": "Why Bruker (BRKR) Stock Is Falling Today", "url": "https://finance.yahoo.com/markets/stocks/articles/why-bruker-brkr-stock-falling-175438211.html"},
-    {"title": "Bruker Corporation (BRKR) Advanced in Q3 on Accelerating Revenue Growth and Stronger Booking Momentum", "url": "https://finance.yahoo.com/markets/stocks/articles/bruker-corporation-brkr-advanced-q3-154503600.html?.tsrc=rss"}
-   ]
-  }
- }
+ "picks": {}
 }
