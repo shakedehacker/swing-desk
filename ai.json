@@ -1,15 +1,64 @@
 {
- "asof": "2026-11-30",
+ "asof": "2026-12-01",
  "model": "Claude",
- "generated_utc": "2026-12-01T05:01:14Z",
+ "generated_utc": "2026-12-02T06:00:00Z",
  "note": {
   "mood": "mixed",
   "bullets": [
-   "Desk snapshot: S&P futures +0.17%, Nasdaq futures +0.26%; VIX 21.96, down 7.8%.",
-   "Asia mixed Tuesday: Kospi +1.5%, Taiex +0.3%, Nikkei -0.2%, Hang Seng -1.1%, mainland Chinese blue chips -1%.",
-   "Rate and oil risk: 10Y 4.92%, Brent $89.23 (+1.4%), Houthi missiles reportedly fired toward Riyadh; traders reportedly see a December 9 Fed hike as certain.",
-   "Today 10:00 ET: ISM Manufacturing, JOLTS. Marvell, Okta, MongoDB and NetApp earnings listed. Friday's payrolls report is the week's key test."
+   "S&P futures -0.3%, Nasdaq futures -0.8%; VIX 19.3, down 12% from the prior close.",
+   "US 10Y yield 5.05% (+2.7%) is a headwind; Brent $92.5, dollar 104.7.",
+   "Warren Buffett's death at 96 (reported Dec 1) is a headline risk for sentiment; Nvidia China-testimony news weighs on semis.",
+   "Dec 3 ISM Services; Dec 4 payrolls (92K expected vs 165K prior) is the key risk inside the hold window."
   ]
  },
- "picks": {}
+ "picks": {
+  "WST": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "Fell 7.4% on normal volume (rvol 1.4) with no downgrade or news found. Q3 (Oct 29) was strong: organic sales +12%, FY guidance raised. Health sector is weak, but no sector cause confirmed.",
+   "sentiment": 0.3,
+   "sent_conf": 0.4,
+   "bull": "Q3 organic growth 12%, guidance raised, GLP-1 components up 30%+; no company damage found; 15 buy ratings vs 1 sell.",
+   "bear": "Drop cause unconfirmed, and the stock still trades at a premium valuation that can compress further.",
+   "catalysts": "none found; Dec 4 jobs report is macro",
+   "flags": ["cause unconfirmed"],
+   "sources": [{"title": "West Pharmaceutical: 3 Key Takeaways", "url": "https://www.fool.com/earnings/takeaways/2026/11/24/west-pharmaceutical-3-key-takeaways-for-long-term-investors/"}]
+  },
+  "EBAY": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "Down 7.3% with no fresh news found. Post-Q3 pressure: Q4 EPS guide $1.48-1.53, operating margin -70bp, Depop spending up, take rate eased. Zacks Rank #2; no downgrade in the last 14 days.",
+   "sentiment": -0.1,
+   "sent_conf": 0.4,
+   "bull": "Estimates trending up, Zacks Rank #2, no recent downgrade; the drop looks market-driven, not tied to a new event.",
+   "bear": "Margin compression and heavy Depop spending; momentum score F; Wells Fargo has had an Underweight call since August.",
+   "catalysts": "none found; Dec 4 jobs report is macro",
+   "flags": ["margin pressure", "cause unconfirmed"],
+   "sources": [{"title": "Why Is eBay Down 4.7% Since Last Earnings Report?", "url": "https://finance.yahoo.com/markets/stocks/articles/why-ebay-ebay-down-4-153024821.html"}]
+  },
+  "GME": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "Down 6.2% on normal volume with no company news found. Needham initiated at Buy on Nov 24. Retail-sentiment driven (Roaring Kitty post around Nov 26); short interest 8.8%, implied move 8.4%.",
+   "sentiment": 0.0,
+   "sent_conf": 0.3,
+   "bull": "Needham Buy initiation with PT $33 and positive turnaround commentary; no damaging company event found.",
+   "bear": "Meme-driven price action with high implied volatility; cause of the drop unconfirmed and it has a history of offering-driven selloffs.",
+   "catalysts": "none found",
+   "flags": ["meme volatility", "cause unconfirmed"],
+   "sources": [{"title": "Roaring Kitty Redux (Barron's teaser)", "url": "https://finance.yahoo.com/m/fe028813-b94f-3e63-915d-77db54e5b655/roaring-kitty-redux.html"}]
+  },
+  "RLI": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "Down 6.1% on low volume (rvol 0.9) with no news found. Stock was up 33% in six months; a special dividend was declared Nov 11. The drop could be ex-dividend or profit-taking, but dates were not verified.",
+   "sentiment": 0.0,
+   "sent_conf": 0.3,
+   "bull": "Low volume and no company-specific news suggest profit-taking after a 33% six-month run.",
+   "bear": "Ratings lean negative (1 buy, 5 hold, 2 sell) and valuation is stretched; the drop could be a dividend-related price adjustment.",
+   "catalysts": "none found",
+   "flags": ["dividend effect unverified", "cause unconfirmed"],
+   "sources": [{"title": "RLI Up 33.5% in Six Months", "url": "https://finance.yahoo.com/markets/stocks/articles/rli-33-5-six-months-162900897.html"}]
+  }
+ }
 }
