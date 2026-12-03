@@ -1,63 +1,163 @@
 {
- "asof": "2026-12-01",
+ "asof": "2026-12-02",
  "momentum": [
   {
    "t": "MRNA",
-   "c": 238.52999877929688,
-   "gain": 37.4732585451244,
-   "buy": 243.30059875488283,
-   "stop": 145.9247087751116,
-   "exit": "2026-12-30"
-  },
-  {
-   "t": "PTC",
-   "c": 196.35000610351562,
-   "gain": 28.263859126655234,
-   "buy": 200.27700622558595,
-   "stop": 190.6671382359096,
-   "exit": "2026-12-30"
+   "c": 252.6699981689453,
+   "gain": 50.77250087115031,
+   "buy": 257.72339813232423,
+   "stop": 155.8475603376116,
+   "exit": "2026-12-31"
   },
   {
    "t": "IDXX",
-   "c": 709.8400268554688,
-   "gain": 26.021728185298954,
-   "buy": 724.0368273925782,
-   "stop": 594.884294782366,
-   "exit": "2026-12-30"
+   "c": 720.9199829101562,
+   "gain": 32.11377390889989,
+   "buy": 735.3383825683594,
+   "stop": 610.2414114815848,
+   "exit": "2026-12-31"
   },
   {
-   "t": "MTD",
-   "c": 1686.3900146484375,
-   "gain": 25.404813258925053,
-   "buy": 1720.1178149414063,
-   "stop": 1425.9557582310267,
-   "exit": "2026-12-30"
+   "t": "PTC",
+   "c": 196.8800048828125,
+   "gain": 31.42895030012123,
+   "buy": 200.81760498046876,
+   "stop": 191.47999572753906,
+   "exit": "2026-12-31"
   },
   {
-   "t": "ALLE",
-   "c": 189.9499969482422,
-   "gain": 24.66077287340813,
-   "buy": 193.74899688720703,
-   "stop": 165.61998203822546,
-   "exit": "2026-12-30"
+   "t": "MAR",
+   "c": 427.1600036621094,
+   "gain": 24.94146385434228,
+   "buy": 435.70320373535156,
+   "stop": 376.4942888532366,
+   "exit": "2026-12-31"
+  },
+  {
+   "t": "WMT",
+   "c": 126.63999938964844,
+   "gain": 24.714866741246656,
+   "buy": 129.1727993774414,
+   "stop": 109.56141880580357,
+   "exit": "2026-12-31"
   }
  ],
  "picks": [
   {
+   "t": "GME",
+   "kind": "WATCH",
+   "rule": "watch",
+   "c": 25.690000534057617,
+   "buy": 24.272999382019044,
+   "tgt": 25.967504571202195,
+   "stop": 22.34014186859131,
+   "days": null,
+   "conf": null,
+   "s": null,
+   "ed": null,
+   "name": "GameStop Corporation",
+   "drop": -6.513824737979023,
+   "rvol": 0.42773928577148124,
+   "dd": {
+    "ind": "Specialty Retail",
+    "short": 0.0883,
+    "dtc": 5.18,
+    "ratings": [
+     2,
+     0,
+     0
+    ],
+    "moves": [
+     {
+      "firm": "Needham",
+      "action": "init",
+      "to": "Buy",
+      "pt": 33.0,
+      "prior": 0.0,
+      "date": "2026-11-24"
+     }
+    ],
+    "iv": 0.6710644873046876,
+    "imove": 8.454617843310784
+   },
+   "news": [
+    [
+     "GME, EBAY Stocks In Focus: GameStop\u2019s \u2018Game Informer Vault\u2019 Auction Bid Reaches $100M On eBay",
+     "https://stocktwits.com/news-articles/markets/equity/gme-ebay-stocks-in-focus-game-stop-game-informer-vault-auction-100-million-e-bay/cN55QhGR9qO?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 03 Dec 2026 04:20:42 +0000"
+    ],
+    [
+     "Roaring Kitty Redux",
+     "https://finance.yahoo.com/m/fe028813-b94f-3e63-915d-77db54e5b655/roaring-kitty-redux.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 25 Nov 2026 23:11:00 +0000"
+    ],
+    [
+     "Does GameStop (GME) Stock Look Cheap For Its Cash Flow?",
+     "https://finance.yahoo.com/markets/stocks/articles/does-gamestop-gme-stock-look-151232465.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 25 Nov 2026 15:12:32 +0000"
+    ],
+    [
+     "Will Buy Coverage Change GameStop Stock Narrative",
+     "https://finance.yahoo.com/markets/stocks/articles/buy-coverage-change-gamestop-stock-140940994.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 25 Nov 2026 14:09:40 +0000"
+    ],
+    [
+     "GameStop Tops Amazon in Stock Ratings Ahead of Holiday Season",
+     "https://finance.yahoo.com/markets/stocks/articles/gamestop-tops-amazon-stock-ratings-125429295.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 25 Nov 2026 12:54:29 +0000"
+    ],
+    [
+     "Jim Cramer Says GameStop\u2019s Turnaround Plan \u201cActually Works.\u201d Should You Buy?",
+     "https://247wallst.com/investing/2026/11/24/jim-cramer-says-gamestops-turnaround-plan-actually-works-should-you-buy/?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 25 Nov 2026 00:07:50 +0000"
+    ],
+    [
+     "Gamestop Stock Price Forecast. Should You Buy GME? - StockInvest.us",
+     "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnclFCT0NCS2JwaDRkdDFIdkY4SG04cmxjOGx2M21sTDhRbmE1T0NuRVhOTnZyOXZsVGRMMUNxRHZsWjNxUl9v?oc=5",
+     "StockInvest.us",
+     "Mon, 30 Nov 2026 08:00:00 GMT"
+    ],
+    [
+     "GameStop Corporation (GME) Stock Forecasts - Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUNsOXhlZW9UaWoySTREQ2padC1qSzhLQy1FN3JHbVo5NmhWWDJIaWJnU3FBRmZocHhsOXNBSGc3UHNpanVhSDJTclZjTDRVY2lfQjV1X1NlZHBaM1ZCc2tYSUsycURXUlk2Z3ZJSDZUS1dHdm5pMUNSSXVYUEdkMmI5cGIxeVBoNUxKQTljOA?oc=5",
+     "Yahoo Finance",
+     "Wed, 02 Dec 2026 18:54:43 GMT"
+    ],
+    [
+     "GameStop: An Investment Vehicle And Business Turnaround All Rolled Into One (NYSE:GME) - Seeking Alpha",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGNMTzhoNFJWcHB0Z0NubDN5Z2N1UEdfcHBuVUV5RURJb3pSczBDX0ZiU0xiMjAtbGw2WnItUU5YOHBaeS1GZUNqbFMxcFFSblc0TlVmYTRVN1hlVkhMcUhqUGRvSWVFLTBvUVBKbVJWb3hPaHBON2dyZHNGTE9DVFBCeXNhV25LZzBzRTg5eU1CbUg3SC16bzJob3BRbHdZSjJobVVOVzFUQTc5SVpzUnB4RkJVMmd0Y1E?oc=5",
+     "Seeking Alpha",
+     "Tue, 01 Dec 2026 06:17:35 GMT"
+    ],
+    [
+     "Will GameStop stock hold $24.79 support amid weak momentum and seller dominance? - Traders Union",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRGVCaG9FMmdxN05JWTE2M2dSa1czX2YxSUhxNmtPSFE4QTQ4TnJ6NmFLOU8xR05aeDMzVFI0S3FDR0NRV2hHUEZqSWdBZUZaV3VrdzB3S3lrUzcySXNLVFoyUElJd0F5bU5ESU9CelU5TWhZWkNPUTlrMEd6UkF0TW1QcUM3VU5Pd1BCVDR4NlZTUGc?oc=5",
+     "Traders Union",
+     "Mon, 30 Nov 2026 18:51:35 GMT"
+    ]
+   ]
+  },
+  {
    "t": "WST",
    "kind": "WATCH",
    "rule": "watch",
-   "c": 369.70001220703125,
-   "buy": 349.875,
-   "tgt": 375.0188455517482,
-   "stop": 326.86500331333707,
+   "c": 364.5299987792969,
+   "buy": 335.64600219726566,
+   "tgt": 371.52256329426444,
+   "stop": 311.1074366978237,
    "days": null,
    "conf": null,
    "s": null,
    "ed": null,
    "name": "West Pharmaceutical Services, I",
-   "drop": -7.41296681463578,
-   "rvol": 1.363841059602649,
+   "drop": -6.230225394393085,
+   "rvol": 1.6943931411903415,
    "dd": {
     "ind": "Medical Instruments & Supplies",
     "short": 0.0296,
@@ -68,8 +168,8 @@
      1
     ],
     "moves": [],
-    "iv": 0.3233710241699218,
-    "imove": 4.07409195789462
+    "iv": 0.3274298214721679,
+    "imove": 4.125227997341111
    },
    "news": [
     [
@@ -103,16 +203,22 @@
      "Wed, 25 Nov 2026 15:00:38 +0000"
     ],
     [
-     "HealthEquity Broadens Benefits Offering With New GLP-1 HRA Solution",
-     "https://finance.yahoo.com/healthcare/articles/healthequity-broadens-benefits-offering-glp-141200554.html?.tsrc=rss",
+     "Veeva's Q3 Earnings: Can CRM Strength Offset R&D Growth Challenges?",
+     "https://finance.yahoo.com/healthcare/articles/veevas-q3-earnings-crm-strength-163100285.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Tue, 01 Dec 2026 14:12:00 +0000"
+     "Wed, 02 Dec 2026 16:31:00 +0000"
     ],
     [
-     "West Pharmaceutical Services Stock Price Forecast. Should You Buy WST? - StockInvest.us",
-     "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MRDJ1OW5lLWVHR1haRXRWUXRnMmJfOWhJSkZrTVVIQVZVeExnLWpjQXE3azNTY29jRG5xamdBbklyMTk4dDBN?oc=5",
-     "StockInvest.us",
-     "Fri, 27 Nov 2026 22:43:25 GMT"
+     "Holiday season gears up with Christmas parades across West Tennessee - WBBJ-TV",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVlJJTHd3ME5fNlhDa2NDUWJfZ2YwcjFXTVl3Ry1oNFNoTVhzUFZvdzNtTFFqX0NhX0FnWXhMQ0hhYjgzRlBNR0h6cF9CazBVbFUtNHQya21HTFdGaEdiZjFRVDhsdVlJbG1zdENBdzNKMkxBcjVZYklHTDNzR0NJelp3QTlzTzhLandzM25jbGxyN0lVeHlEQWVDcWZfSzBXRTBVbUFn0gG6AUFVX3lxTE5fY0c5RmFQb2pYb09PZTBGQ0lsc2lZUndEbUlRUUdXdlBtZnpic0ZBa3V1QndkMmdxbDFxcGNMWEsyUEM3dkU5UE5kUUpDbmxyelU1WUhfYWJQN19zSXFNVDk0Z205Sk5SM2hSUjR3eUlhZ3FtQ2JlZTVSX0FyT2RUX3BYLWFob05jSTlpa2JqZnhHc3AzT3I4RlhzMWZfR1ZlNmstbWdYNDNHeXl4ZHlCeWprdUFIV2xkQQ?oc=5",
+     "WBBJ-TV",
+     "Mon, 30 Nov 2026 18:17:00 GMT"
+    ],
+    [
+     "Top 5 Consumer Stocks Rising Today: Westrock Coffee (NASDAQ:WEST), Black Rock Coffee Bar (NASDAQ:BRCB) and More - kalkine.ca",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0FQZ2lxX0RMRFIxb0piTFFWeDhCb1RvREZKdmpfUVU4TnlUNEVjQ1FmRVVDQkxTeHEzRUhZbFB5SVVwaDVNNERIYndjZHlwQWd0bTBsU2xXREdPSjV0Y2VGQ1RkRUNJRVBXcDM3MU9NSVRoYkVBbGtoMERMdTd2ZGVPMVVWazFhQ1F5bmJFbG8xSmNBSE9tek5oNDBEbWIwVjRHTHhjZEllV2d0eFhibGZpb2NoZklFRndYLTB5Ym1zNG94VFF0OE9ubTI4WG1FTGpSbnM3aw?oc=5",
+     "kalkine.ca",
+     "Wed, 02 Dec 2026 19:32:00 GMT"
     ],
     [
      "West Pharmaceutical Services, I (WST) Stock Forecasts - Yahoo Finance",
@@ -121,207 +227,10 @@
      "Thu, 26 Nov 2026 08:24:36 GMT"
     ],
     [
-     "Why West Pharmaceutical Services (WST) Stock Is Down Today - Quiver Quantitative",
-     "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnh6VmVqa05uWG5ieGZYQUdBSkduVXBma3pVdmlrQi1KQVZGSW5CVDRJYUc4cGE3aXRqMFNBS0M1SUNScUtLMjBpYlcwZ3NqWGdRZG1TVGpscVhhVHN1YmlFdEEtTk5QTWY4aVhYeU5mZ2N2QjFsaVZKVmpZTS13eUxZcTZrZzREaVlkdW1mbDZyNkVTNWc?oc=5",
-     "Quiver Quantitative",
-     "Wed, 25 Nov 2026 18:33:00 GMT"
-    ],
-    [
-     "West Pharmaceutical Services Inc. stock outperforms competitors on strong trading day - MarketWatch",
-     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2tCZjlfU1B3YXgxSFdycGxpQnN3MUNDMDloYm5RSVdyTGxwZUI4ajNGRFZzZjdzeFZ3b01MV1lsNjdkZ0wzUkVyM0RnLVFKVUFOT3RXSUk1aXdZRVBabk9hOHpJSS1YSkJYcEtQbmxLMFhjeHJuY2dSaEZ4cjRJZWptUWtVVDFnSWRGNFhfX192LUQxcG8xOUJiRzFsNTYwZXVzcG5mYkdkRjhEbHotUHc4T3dyX2JPQk5DR2hfd1E1QzZ6MnhBbHpBcGQteUZ2UVpUbGlwYUg2cTMyRFhHb1dpaGMxZGJYSzJfVUxZM2RJbWlY?oc=5",
-     "MarketWatch",
-     "Mon, 30 Nov 2026 22:02:00 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "EBAY",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 109.0,
-   "buy": 102.39299697875977,
-   "tgt": 111.87823668990805,
-   "stop": 94.54014402117048,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": null,
-   "name": "eBay Inc.",
-   "drop": -7.344440185715184,
-   "rvol": 1.3989476104806093,
-   "dd": {
-    "ind": "Internet Retail",
-    "short": 0.031,
-    "dtc": 3.27,
-    "ratings": [
-     12,
-     18,
-     2
-    ],
-    "moves": [],
-    "iv": 0.4703422106933594,
-    "imove": 5.925754859957017
-   },
-   "news": [
-    [
-     "Can eBay Stock Hit $160?",
-     "https://www.trefis.com/stock/ebay/articles/630054/can-ebay-stock-hit-160/2026-12-01?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 01 Dec 2026 12:28:45 +0000"
-    ],
-    [
-     "The Zacks Analyst Blog Highlights Target, eBay, Kohl's and Abercrombie & Fitch",
-     "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-target-081900215.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 01 Dec 2026 08:19:00 +0000"
-    ],
-    [
-     "What Could Lift eBay Stock?",
-     "https://www.trefis.com/stock/ebay/articles/629655/what-could-lift-ebay-stock/2026-11-30?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 30 Nov 2026 13:10:17 +0000"
-    ],
-    [
-     "Why Is eBay (EBAY) Down 4.7% Since Last Earnings Report?",
-     "https://finance.yahoo.com/markets/stocks/articles/why-ebay-ebay-down-4-153024821.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Fri, 27 Nov 2026 15:30:24 +0000"
-    ],
-    [
-     "Crosslist, a Leading Cross-listing App, Launches TikTok Shop Integration, Letting Sellers Publish Existing Listings in Minutes",
-     "https://finance.yahoo.com/small-business/articles/crosslist-leading-cross-listing-app-164500597.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 16:45:00 +0000"
-    ],
-    [
-     "Buy 3 Online Retailers Ahead of Black Friday Amid Strong Expectations",
-     "https://finance.yahoo.com/markets/stocks/articles/buy-3-online-retailers-ahead-132000631.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 13:20:00 +0000"
-    ],
-    [
-     "eBay Inc. (EBAY) stock price, news, quote and history - Yahoo Finance UK",
-     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yWGNhQU9yWHFOdjVMajRGc05LeTJxMGlmeTdZcmNrV0hHbU9FWFdmUnc5bnhQcng4Y25Nb1Fob1RraHl3aWJBVGdrVXQzZ0ItOVE?oc=5",
-     "Yahoo Finance UK",
-     "Tue, 01 Dec 2026 11:44:59 GMT"
-    ],
-    [
-     "What Could Lift eBay Stock? - Trefis",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGlLN1loem4yRjdBcXB3cWdMMFk2eXpRXzNadUI2YzU3dndDMVRqWE5MZFA5RktHcjJFeGduOUdGRlBYdXhnTWs4MXd0YTRmd0tSZWxrMm45T1ZBTV9oNHJqZlZpMjRhbDR0QlJOdXNqTXNDX2xVT0ZEZWd1NVVIdExrUkVFaW9pWlJib2YySFo?oc=5",
-     "Trefis",
-     "Mon, 30 Nov 2026 07:21:35 GMT"
-    ],
-    [
-     "eBay Inc. stock underperforms Friday when compared to competitors - MarketWatch",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUg5VEk1Z3pTUUZHRlhNZnhaWFhIdFFGZlhPN0hKMjZGV0hhRHdYeU4wUzF6QzVFMGdtLTBVNzBfRTRRWEQ3QVJXV0FZNjNRQVBNd0tnSHRhMno2M2RVV0RUalRLQUZyOXY5NEdMNUpHRzRNX3ZHbnN3YkJBT3V0NlZkZkk3Q1p0SGpISjBhYkJzN1VtQlZYdmNvSWFsT3d3VkpObFlTaTE4MjNqTmJ5cEhTeHN5Rmxxd3hHXzdGemxCdw?oc=5",
-     "MarketWatch",
-     "Fri, 27 Nov 2026 21:50:00 GMT"
-    ],
-    [
-     "eBay (EBAY) Stock Forecast and Price Target 2026 - MarketBeat",
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaNkN0bk1LTURpM2pqM3NYdUp0cTBYWjFOQXMwZDd3Y09oWm5MVkhrUHk1U1FQSTdQTEN2a3p6ZEN1TTZIcFY3QXhqWUdzcWphckJlYzZhSXhrQVpCVXZBeWVJRkZrQQ?oc=5",
+     "Westrock Coffee (NASDAQ:WEST) Stock Price Up 9% - Here's Why - MarketBeat",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkdWckxKQ3ZFTjVtS3F6NTNhVzZKaE9MVmlPNXE0YVZ0bkZBM094MmlGWkVWUjZBUlZhT0ttdmdncGpCUDBRYW5fbTJhOUNDUGs5SDhRdGlweGUzR2tEazc5WDVuR3JSWWF4ZDhjVE00aXVNd0VFMjdFSmR2Y2prd0ZCdFh2WjFjSGxXMVZrSWNvVGV3dml2bjdpRERvYVVhZXVkZ1d1Z2M3UTJzcFhzY2dBaTg?oc=5",
      "MarketBeat",
-     "Fri, 27 Nov 2026 08:00:00 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "GME",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 25.610000610351562,
-   "buy": 24.731999588012695,
-   "tgt": 26.10625658977448,
-   "stop": 22.77914216177804,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": null,
-   "name": "GameStop Corporation",
-   "drop": -6.190471333108183,
-   "rvol": 0.9591090437715818,
-   "dd": {
-    "ind": "Specialty Retail",
-    "short": 0.0883,
-    "dtc": 5.18,
-    "ratings": [
-     2,
-     0,
-     0
-    ],
-    "moves": [
-     {
-      "firm": "Needham",
-      "action": "init",
-      "to": "Buy",
-      "pt": 33.0,
-      "prior": 0.0,
-      "date": "2026-11-24"
-     }
-    ],
-    "iv": 0.6655306884765625,
-    "imove": 8.384898531383737
-   },
-   "news": [
-    [
-     "Roaring Kitty Redux",
-     "https://finance.yahoo.com/m/fe028813-b94f-3e63-915d-77db54e5b655/roaring-kitty-redux.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 23:11:00 +0000"
-    ],
-    [
-     "Does GameStop (GME) Stock Look Cheap For Its Cash Flow?",
-     "https://finance.yahoo.com/markets/stocks/articles/does-gamestop-gme-stock-look-151232465.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 15:12:32 +0000"
-    ],
-    [
-     "Will Buy Coverage Change GameStop Stock Narrative",
-     "https://finance.yahoo.com/markets/stocks/articles/buy-coverage-change-gamestop-stock-140940994.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 14:09:40 +0000"
-    ],
-    [
-     "GameStop Tops Amazon in Stock Ratings Ahead of Holiday Season",
-     "https://finance.yahoo.com/markets/stocks/articles/gamestop-tops-amazon-stock-ratings-125429295.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 12:54:29 +0000"
-    ],
-    [
-     "Jim Cramer Says GameStop\u2019s Turnaround Plan \u201cActually Works.\u201d Should You Buy?",
-     "https://247wallst.com/investing/2026/11/24/jim-cramer-says-gamestops-turnaround-plan-actually-works-should-you-buy/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 00:07:50 +0000"
-    ],
-    [
-     "Needham Says GameStop Is More Than a Meme Stock Now\u2014and Sees 20% Upside",
-     "https://finance.yahoo.com/markets/stocks/articles/needham-says-gamestop-more-meme-224812161.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 24 Nov 2026 22:48:12 +0000"
-    ],
-    [
-     "Does GameStop (GME) Stock Look Cheap For Its Cash Flow? - Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHVsVzBsMEl2RWVOdlZWWFpEdHBRUW5WS3ZoUlRMV2hmdlljVU1NUG9oeHBGT2UtVFRYa1pKTmV4aHREYXhFTWhCc1pHWTRxVTRrUWpBTkNrUTdMbVdFYXNlRTUyaW02a0ZkODdrVkh5QWF2MktMZXAyNGZmbWtFWk1jczVQQTItRHdmX2JrRzVhNk16Sms2cw?oc=5",
-     "Yahoo Finance",
-     "Wed, 25 Nov 2026 15:12:32 GMT"
-    ],
-    [
-     "GameStop: An Investment Vehicle And Business Turnaround All Rolled Into One (NYSE:GME) - Seeking Alpha",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGNMTzhoNFJWcHB0Z0NubDN5Z2N1UEdfcHBuVUV5RURJb3pSczBDX0ZiU0xiMjAtbGw2WnItUU5YOHBaeS1GZUNqbFMxcFFSblc0TlVmYTRVN1hlVkhMcUhqUGRvSWVFLTBvUVBKbVJWb3hPaHBON2dyZHNGTE9DVFBCeXNhV25LZzBzRTg5eU1CbUg3SC16bzJob3BRbHdZSjJobVVOVzFUQTc5SVpzUnB4RkJVMmd0Y1E?oc=5",
-     "Seeking Alpha",
-     "Tue, 01 Dec 2026 06:17:35 GMT"
-    ],
-    [
-     "GameStop's (NYSE: GME) Meme-Stock Stigma Is Masking A Real Business Transformation, Needham Says In New 'Buy' Call - Foreign Policy Journal",
-     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcmVYbTF3YmRWYmx2TDlkd0wzZm1KRk1FOGU4TkR3ZzhPdU5oVm1KR0ZkcDdXLVJZRHd3MWRIRHJkdmlWeXBzblNFSmJPbFBsbGtBX3JhbjNnZU1WMUNOS2pHRDZhT3dvaEZjTHdFb0gzOHNvVUlzSTBuWExWUjhVY3k5dHpQZ2J1aGVydW9WZlZhUW1uUEpLck1aaHcyTjRISFlqZHJEbzhaeFY0WWVxckd0Q2NaWVpjWWNNZVFxM0dKVVBqVEh4c2I2TXNwVkVYMS1JajU4OG93SDM5ZV96bDQ0c1EtV3ZzUlBDSg?oc=5",
-     "Foreign Policy Journal",
-     "Wed, 25 Nov 2026 11:45:00 GMT"
-    ],
-    [
-     "GameStop Corporation (GME) Stock Forecasts - Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGlIM1BBc2o2U21FN3pUNUt5dGhEa3lkcmt6a0E4d3VYcHc1dWFJWVNVeXRWbkxUZ0VOVmZSMk53VnI3b3R2MVcwYS1fb2RUME94SV9yQnZPNnAwcVdiQVMtenpxQ2pydmFQZjhfMTU0NThsTkN4aV9BM0k4dll5T29VOTVFbmRxZnE1cTR3Tng?oc=5",
-     "Yahoo Finance",
-     "Thu, 26 Nov 2026 02:31:44 GMT"
+     "Wed, 02 Dec 2026 16:43:45 GMT"
     ]
    ]
   },
@@ -329,17 +238,17 @@
    "t": "RLI",
    "kind": "WATCH",
    "rule": "watch",
-   "c": 66.56999969482422,
-   "buy": 64.04400329589843,
-   "tgt": 68.81021763118854,
-   "stop": 60.546857779366626,
+   "c": 66.83999633789062,
+   "buy": 64.17000274658203,
+   "tgt": 68.15347720008924,
+   "stop": 60.77428676060268,
    "days": null,
    "conf": null,
    "s": null,
    "ed": null,
    "name": "RLI Corp.",
-   "drop": -6.093947992691106,
-   "rvol": 0.8829127453104777,
+   "drop": -6.070836287096803,
+   "rvol": 0.7291361982426788,
    "dd": {
     "ind": "Insurance - Property & Casualty",
     "short": 0.0908,
@@ -350,8 +259,8 @@
      2
     ],
     "moves": [],
-    "iv": 0.7191597094726562,
-    "imove": 9.060560686676714
+    "iv": 0.5833171551513672,
+    "imove": 7.349105371467604
    },
    "news": [
     [
@@ -391,16 +300,16 @@
      "Wed, 11 Nov 2026 21:10:00 +0000"
     ],
     [
+     "RLI Corp. (RLI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxRkx1S2tJWkUwZ3pXVENTNTQ3VmY0STFtdnhlWkh4QUx3by02VjdCbXRzZjNXM1dDYXUzLTRsTVJ2MkhHSm9kc0Jtam5hU282?oc=5",
+     "Yahoo! Finance Canada",
+     "Wed, 02 Dec 2026 04:19:41 GMT"
+    ],
+    [
      "Rli Stock Price Forecast. Should You Buy RLI? - StockInvest.us",
      "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5LbUVLTGNDcDRSRWpqQmZTNVM4bUQxemdoQzNxUXQwQU5BRXM4dS1EMFY2Wjd0TDNnUnVfNW9qcHpCem0tZTQ4?oc=5",
      "StockInvest.us",
      "Fri, 27 Nov 2026 22:44:54 GMT"
-    ],
-    [
-     "RLI Corp. (RLI) Stock Forecasts - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZW84R0N5eVMxMldfa3NySzhQeEk4UXpQYVBlZlhDNHpjM1NEdzVQT3NQWHcydjJOYkgtVmpVVnFBczZjY1JuUmFzRE03d1g2NjhDalR6SlRNbVIweVh4eXRmWllKWGVFd1BfYmZudkR6ZkJhdUJnRkVsZTJTVjE0aVJ0U1FnT1hJQnBPeU9SWmR5MmM?oc=5",
-     "Yahoo! Finance Canada",
-     "Fri, 27 Nov 2026 12:26:25 GMT"
     ],
     [
      "RLI (NYSE:RLI) Drops 6% on the Record Date for Its $3.00 Special Dividend and $0.18 Regular Payout - kalkine.com",
@@ -409,10 +318,10 @@
      "Mon, 30 Nov 2026 18:32:00 GMT"
     ],
     [
-     "Segment Premium Trends, Underwriting Income and Third Quarter Net Earnings Draw Trading Interest to RLI (NYSE:RLI) Stock - kalkine.ca",
-     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdjFZalI4QUt5RUY4WTBIZktpY21yR2VySTF3Ti1EcUc5WnRHWHc4NDF3SFVQdGg0SGNHdk9ZYVZKUXdEd0hZLTZEWHV1M3JoV1ZWSnlwN0pGQ2w4bkxXNF9UWmdsSGMxbVAwdUQyXzdZb3B6NEFIUEVJUm1BR29NSXdwUG5EYm5Vb09ZcGNILXJtRi1aV0lfNkJ4OWVlMW8xZ215RWZVZWdsUDJQRnRueXFDV3JRREpkNnhOLVpIZ1BJaHVkT052bUdJbkU4Ni1XQ2o3ck0yM2dvQWRvVjRXaE0yRjc?oc=5",
+     "RLI (NYSE:RLI) Drops 6% as Investors Reach the Cutoff for a $3.00 Special Dividend Plus a $0.18 Regular Dividend - kalkine.ca",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSHFQSTBsMV9DZU1JNjRkbFh2NWpxVEY4MUhoRHJTaXkyRHZ4ajh6VnZMUmtUS3hlMERZY05Jbm9EQURYVDhVS1N4ZDV4R19DbU05WVdySXpaX29sbkd5NmpodGxuSnp1c09ybjB0enBVb2lRTTFkQmljZTN0Y05weVVYOC0yV3BtYXFzU0lGcGcyX29BMUZ1dTZUMFNZYy14bkFWdUNFU1owak1uanByRmtJOHRhQlkwOGpwcmNybVo2cW9QeDZGZ1pwNzczZl9vT0lsZw?oc=5",
      "kalkine.ca",
-     "Wed, 25 Nov 2026 20:36:00 GMT"
+     "Mon, 30 Nov 2026 18:33:00 GMT"
     ]
    ]
   }
@@ -420,232 +329,232 @@
  "macro": [
   [
    "S&P fut",
-   7393.0,
-   -0.30005732
+   7423.0,
+   0.111264706
   ],
   [
    "Nasdaq fut",
-   27341.75,
-   -0.8036063
+   27587.5,
+   0.62921757
   ],
   [
    "VIX",
-   19.26,
-   -12.295077
+   18.38,
+   -4.5690603
   ],
   [
    "US 10Y",
-   5.054,
-   2.66098
+   5.0759997,
+   0.43529552
   ],
   [
    "Brent",
-   92.47,
-   0.31460285
+   92.46,
+   -0.2158478
   ],
   [
    "Gold",
-   3629.8,
-   0.05789061
+   3681.0,
+   0.040766407
   ],
   [
    "Bitcoin",
-   60120.23,
-   -0.40523764
+   58576.38,
+   -2.1230009
   ],
   [
    "Dollar",
-   104.67,
-   -0.04870369
+   105.082,
+   0.23465209
   ]
  ],
  "sectors": [
   [
-   7.036680524033367,
-   "Comms",
-   10.602430707087196
-  ],
-  [
-   5.378321827542676,
-   "Energy",
-   -6.185873379051465
-  ],
-  [
-   4.776396515146386,
-   "Software",
-   -2.0510342845817986
-  ],
-  [
-   4.647013599453165,
-   "Industrials",
-   0.1826630995993117
-  ],
-  [
-   3.8313549518868006,
-   "Discretionary",
-   2.75050770080687
-  ],
-  [
-   3.6072127896169315,
-   "Materials",
-   -3.6705747591132654
-  ],
-  [
-   2.138362253513315,
-   "Financials",
-   -1.2508707496960203
-  ],
-  [
-   1.946045269305685,
-   "Tech",
-   -4.982210925124731
-  ],
-  [
-   1.5384611280583993,
-   "Real estate",
-   -0.18331351392364414
-  ],
-  [
-   1.5102812633420726,
+   6.718222244343153,
    "Semis",
-   -8.1013540700691
+   -12.169251663717628
   ],
   [
-   1.315788778484972,
+   5.859265605928798,
+   "Comms",
+   9.000391397557038
+  ],
+  [
+   5.736033808211727,
+   "Industrials",
+   -0.25683073931555
+  ],
+  [
+   5.296280160013245,
+   "Software",
+   -2.201443654404045
+  ],
+  [
+   5.277086164512834,
+   "Energy",
+   -4.559089534514261
+  ],
+  [
+   4.443319847888061,
+   "Tech",
+   -7.047752291519904
+  ],
+  [
+   3.0920823580558032,
+   "Discretionary",
+   3.4347555752191505
+  ],
+  [
+   2.7705865159989074,
+   "Materials",
+   -1.9585449254770348
+  ],
+  [
+   2.5345586070202764,
    "Utilities",
-   0.5037811539446713
+   2.487337348224772
   ],
   [
-   0.7635687945428904,
-   "Health",
-   -2.063928868586451
+   1.960432119329103,
+   "Financials",
+   0.034971950068096724
   ],
   [
-   0.15490085627674066,
+   0.7593231431350711,
+   "Real estate",
+   0.27479448503244797
+  ],
+  [
+   -0.2285580003811405,
    "Staples",
-   -0.34130263320361065
+   3.0578991725944915
+  ],
+  [
+   -0.47639934874246226,
+   "Health",
+   -0.09781976436854523
   ]
  ],
  "news": [
   [
-   "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+   "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
    "CNBC",
-   "Wed, 02 Dec 2026 01:10:27 GMT"
+   "Thu, 03 Dec 2026 03:51:36 GMT"
   ],
   [
-   "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-   "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+   "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
    "CNBC",
-   "Wed, 02 Dec 2026 04:21:06 GMT"
+   "Thu, 03 Dec 2026 02:09:52 GMT"
   ],
   [
-   "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
-   "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+   "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
    "CNBC",
-   "Wed, 02 Dec 2026 03:32:08 GMT"
+   "Wed, 02 Dec 2026 23:09:21 GMT"
   ],
   [
-   "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+   "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+   "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
    "CNBC",
-   "Tue, 01 Dec 2026 23:04:20 GMT"
+   "Thu, 03 Dec 2026 02:44:30 GMT"
   ],
   [
-   "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-   "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
+   "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
    "CNBC",
-   "Wed, 02 Dec 2026 04:12:42 GMT"
+   "Wed, 02 Dec 2026 23:16:08 GMT"
   ],
   [
-   "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
-   "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+   "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+   "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
    "CNBC",
-   "Wed, 02 Dec 2026 04:20:11 GMT"
+   "Thu, 03 Dec 2026 00:39:07 GMT"
   ],
   [
-   "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry",
+   "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
    "CNBC",
-   "Tue, 01 Dec 2026 19:57:38 GMT"
+   "Thu, 03 Dec 2026 00:34:53 GMT"
   ],
   [
-   "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-   "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+   "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+   "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
    "CNBC",
-   "Tue, 01 Dec 2026 23:14:34 GMT"
+   "Wed, 02 Dec 2026 20:02:19 GMT"
   ],
   [
-   "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "Should I move up my wedding just to get on my fianc\u00e9\u2019s health insurance, or will that make it less special?",
+   "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 02 Dec 2026 03:15:00 GMT"
+   "Thu, 03 Dec 2026 05:01:00 GMT"
   ],
   [
-   "Warren Buffett, the world\u2019s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-   "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+   "Thanks to Warren Buffett, I found three \u2018magic beans\u2019 for my financial independence",
+   "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 02 Dec 2026 01:07:00 GMT"
+   "Thu, 03 Dec 2026 04:36:00 GMT"
   ],
   [
-   "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market",
-   "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+   "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 02 Dec 2026 01:00:00 GMT"
+   "Thu, 03 Dec 2026 03:45:00 GMT"
   ],
   [
-   "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
-   "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+   "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 02 Dec 2026 00:30:00 GMT"
+   "Thu, 03 Dec 2026 03:30:00 GMT"
   ],
   [
-   "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-   "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+   "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
+   "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 02 Dec 2026 00:30:00 GMT"
+   "Thu, 03 Dec 2026 01:06:00 GMT"
   ],
   [
-   "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-   "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "Salesforce\u2019s stock sinks as earnings stoke Wall Street\u2019s fears about AI growth",
+   "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 02 Dec 2026 00:00:00 GMT"
+   "Thu, 03 Dec 2026 01:05:00 GMT"
   ],
   [
-   "Warren Buffett, stock market genius and one of the world\u2019s richest men, dies at 96 - Los Angeles Times",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BekJvZjk4bHJYcWxFYm9ESWJEV0tmQU5JcUh5M291NDhseDE0S202Zk9PMTIzV3k5UUY5c0E5TlJTeGZNVG5CZnBnY3V5RVZneFRXVk5pV3g0Y0NMRnl2dElWM3poTXFYQjVhVkp2dmgxZXFSU1hvTW5B?oc=5",
-   "Los Angeles Times",
-   "Tue, 01 Dec 2026 23:23:31 GMT"
+   "Warren Buffett warned of 'casino' stock market in some of his final interviews - NBC News",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWx1ZmhUYUdDUmVRT2JGcHppWHpPTnRWWEMwUGFsb1J6OG1oWmNHV2xDbWVtWlpDQ3RnVnFDeWpBNFBHVFNhalRPYXRnT0dZSWR6WV9uZmhtdmt6SF9fQURvMGlBcmJEbGplTkNRbkdkNkxlWXlkOFlkTmJCNUZUWkMyRTRSYi1iVVZIYmZZenpad2M2eE9vTXp2NFc5bndXODRIMXpaNTBENlktX0hRWEowNkRfSnljc3hz?oc=5",
+   "NBC News",
+   "Thu, 03 Dec 2026 00:31:53 GMT"
   ],
   [
-   "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTW56TkU1ZzcyaS1xLTV4bkFCd3A2Z3NTMVk2b2x6bE96N2VPRjdncTZGNkVOVk1zSFhhNTBNYVVLQXlEZlBrUjZjak1SWWdzQUo2cnlBYnZ5RnNfU1p5TUZNb01VX1JuVWpTZHlaTDRUT0Ntd18yZE9CRkFIUFllTHB5RVd5Wld6MmR6YmJKRWw2bWR1UGtRTEFtVi1JdzllOWxqNVM5U3ItUkFRT1lfN2gwZW9DQTdmYmFJMG9VZk9BRDByNmJhdXc4YlloVW5ZWkE?oc=5",
-   "The Motley Fool",
-   "Wed, 02 Dec 2026 01:39:00 GMT"
-  ],
-  [
-   "China\u2019s communists have too much faith in the stock market - The Economist",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXcwQTZONGlCYlpoT1JxYU5aZThMb3lXSzhPQ1c0d21jUE0yUkhvbThuVW11WC1Tei02alRYa2lHRk1fSVQxNXpjblc1QTRjekxjbXE1ekdvQ0VzZm56VlRKWXAyWUNqVTdHeEhhNDQxU0kwbC1hRHNzZlRNVVc5dW05QW9XeTVGUWVBVGliTjJmMjRyZzJpYzZrcW9KWlZRMF9QMnpJa1VFMThSTWJzM05nTHp0ZjA?oc=5",
-   "The Economist",
-   "Tue, 01 Dec 2026 20:29:23 GMT"
-  ],
-  [
-   "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap - Bloomberg.com",
+   "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
    "Bloomberg.com",
-   "Wed, 02 Dec 2026 04:10:00 GMT"
+   "Wed, 02 Dec 2026 21:24:18 GMT"
   ],
   [
-   "Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Dies At 96 - Investor's Business Daily",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5",
+   "Stock Market Today, Dec. 2: Opendoor Falls Ahead of Fed Meeting - Nasdaq",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbDZFMGhKODc4bExvRnVQQ0stVGhXYWtKOTdfMTNqZFlaOXUxME9hVEg5MzZIa0xlakxqZFJmeWZhajllWVAwYlo5d3RJTDJPY3owOUZndVhKZEhVV21tWGw4SnZobXk0VkhsVmJ3REhBYjhBd1EycE9GZ2NhTklKb0NqYTI0VmRjM1h5OGFIcnZveDg?oc=5",
+   "Nasdaq",
+   "Wed, 02 Dec 2026 23:49:00 GMT"
+  ],
+  [
+   "If a Stock Market Crash Is Coming, Warren Buffett Would Say to Do This 1 Thing - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjZ6VXhZeG5scl9qSmNfZkZVSWo5Z3Vzb3RBeVZhVVBLY1djaFlWZVVIY2hJMEl0NUMwN25nTnBmbUZiSDNUNm04RGtSV3o0b1JoamF1Si1QV095RmlnTEpoSFAwUC1OdjNFc3VNbjdxTWpPNDZkUG16MHJkYVcyN21zQkFMY21UZC1JUGd2YXZ3a09vdjJmZkVxZ3F2ODhjSC1EUmNoY2wwQnVXalNoR3djakFTNmZtemlHYg?oc=5",
+   "The Motley Fool",
+   "Thu, 03 Dec 2026 02:28:00 GMT"
+  ],
+  [
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
    "Investor's Business Daily",
-   "Wed, 02 Dec 2026 04:07:00 GMT"
+   "Wed, 02 Dec 2026 19:57:00 GMT"
   ],
   [
-   "Buffett warned the stock market was turning into a 'casino' in his final interviews - CNBC",
-   "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOHZrOFdVZFF0dHBmbUNTeTB5Z2NJMjNkRV93WlptQnlhZDRySGNHMGd3cERBOW5JYmVVS0h3NTlkX0tKMEZDekFTc3ZxeUZ4S0ZNZXVHU25YcElYWmc3SVVYZUNNWUpGYnBDdUxLZGltcGczYkVwSk5kNmJxdElETFFPR3p6d9IBiwFBVV95cUxNVFBSN3F1N0lRSGxVbTZNOUtfNFI2Q0dIbE5pVm1mMFdIUEtQalpoY3BkT3R0eGZvSTFqZENGaTVrb0d1UjhfMU13UDNCa2FVellEQXRQdUhubXhFNGIwV05VajZSNF9ZcEhrM0RwbXRGdkVlaDQzeEV3d0JlV3RxQnJqZ3pGbV9jRmZJ?oc=5",
-   "CNBC",
-   "Wed, 02 Dec 2026 01:01:00 GMT"
+   "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5",
+   "Bloomberg.com",
+   "Thu, 03 Dec 2026 04:02:00 GMT"
   ]
  ],
  "cal": [
