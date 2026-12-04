@@ -1,59 +1,35 @@
-{
- "asof": "2026-12-02",
- "model": "Claude",
- "generated_utc": "2026-12-03T05:02:01Z",
- "note": {
-  "mood": "mixed",
-  "bullets": [
-   "Nasdaq futures up 0.6% and S&P up 0.1% in desk data; AI shares recovering from Wednesday's setback, though Salesforce sank 10% on a weak forecast.",
-   "Asia gained, with Kospi up about 3% and Topix up 1.5%; Hang Seng fell 0.8%. Euro Stoxx 50 futures were little changed.",
-   "Brent $92.57-95.25 across sources amid US-Iran clashes over Hormuz; 10-year yield near 5.08%. Strong ADP data reinforced Fed hike expectations.",
-   "ISM Services today (forecast 54.6); payrolls Friday (forecast 92K, prior 165K); Fed meets Dec 8-9."
-  ]
- },
- "picks": {
-  "GME": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Down over five sessions while the S&P rose; no cause found. No downgrade in desk data and volume is low (rvol 0.4). Q3 earnings date is unconfirmed and may fall inside the window.",
-   "sentiment": 0.2,
-   "sent_conf": 0.8,
-   "bull": "Low-volume dip with no downgrade found; Needham initiated at Buy, $33 target, on Nov 24.",
-   "bear": "Unexplained weakness against a rising market, and earnings may arrive during the hold.",
-   "catalysts": "Q3 earnings Dec 8 or Dec 15 (third-party calendars disagree); jobs report Dec 4; Fed Dec 8-9",
-   "flags": ["earnings date unconfirmed", "no cause found", "Fed meeting"],
-   "sources": [
-    {"title": "GME flat after five-day decline", "url": "https://journalarta.com/en/2026/12/03/gamestop-flat-at-25-61-after-five-day-decline/"},
-    {"title": "GameStop earnings (Public.com)", "url": "https://public.com/stocks/gme/earnings"}
-   ]
-  },
-  "WST": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Fell 4.1% on Nov 25 with no stated cause. No analyst changes in desk data and no company damage found. Fed meeting falls inside the hold window.",
-   "bull": "No damage found after strong Q3 and raised guidance; ratings are 15 buy, 0 hold, 1 sell.",
-   "bear": "No identified trigger or confirmed sector-wide fear; the slide may be profit-taking that continues.",
-   "catalysts": "Jobs report Dec 4; Fed Dec 8-9",
-   "flags": ["no cause found", "Fed meeting"],
-   "sources": [
-    {"title": "WST stock down 4.1% (GuruFocus)", "url": "https://www.gurufocus.com/news/9220928/west-pharmaceutical-services-inc-wst-stock-down-41-but-still-overvalued-gf-score-94100"},
-    {"title": "WST overview (StockAnalysis)", "url": "https://stockanalysis.com/stocks/wst/"}
-   ]
-  },
-  "RLI": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "$3.00 special plus $0.18 regular dividend, record date Nov 30; search results show ex-date Nov 30. Much of the 6% drop is likely mechanical, not fear. No company damage found.",
-   "sentiment": 0.0,
-   "sent_conf": 0.9,
-   "bull": "A dividend adjustment is not business damage; no analyst changes in desk data.",
-   "bear": "The ex-dividend price reduction need not bounce; ratings lean hold/sell (1 buy, 5 hold, 2 sell).",
-   "catalysts": "Dividend payment Dec 7; jobs report Dec 4; Fed Dec 8-9",
-   "flags": ["dividend distorts drop", "check target/stop adjustment", "Fed meeting"],
-   "sources": [
-    {"title": "RLI dividend press release (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0000084246/000110465926125506/rli-ex99d1.htm"},
-    {"title": "RLI dividend history page", "url": "https://investors.rlicorp.com/stock-info/dividend-history/default.aspx"}
-   ]
-  }
- }
-}
+{"asof": "2026-12-03", "model": "Claude", "generated_utc": "2026-12-04T06:08:00Z",
+"note": {"mood": "risk-off", "bullets": [
+"Asia sold off on tech and AI revenue concerns: Nikkei about -2.1%, KOSPI about -3.3%. S&P futures about -1%, Nasdaq about -2%.",
+"November payrolls due 8:30 ET: forecast 92K versus 165K prior, unemployment 4.1%. UoM sentiment and inflation expectations follow at 10:00.",
+"10-year yield near 5.07%. CNBC reports about 92% market odds of a quarter-point Fed hike on Dec 9.",
+"Brent 89.34, down 1%; US-Iran fighting in Hormuz reportedly supports crude. Desk data: Bitcoin down about 9%, gold down 2.4%."]},
+"picks": {
+"VFC": {"verdict": "CAUTION", "cause": "unclear", "why": "Fell 9.3% with no company-specific cause found in sources checked. Volume near normal (rvol 1.1). JP Morgan on Nov 23 kept Neutral and raised target to $20. No sector-wide selloff confirmed.",
+"sentiment": -0.1, "sent_conf": 0.7,
+"bull": "No damaging company news found, volume is normal and JP Morgan recently raised its target.",
+"bear": "Unexplained 9% drop; a $20 Neutral target leaves little upside in a risk-off tape.",
+"catalysts": "Dec 4 jobs report; Dec 9 Fed decision; Dec 10 ex-dividend ($0.09)",
+"flags": ["cause not found", "Fed in hold window"],
+"sources": [{"title": "JKN: V.F. shares close lower", "url": "https://news.jkn.co.kr/editions/english/post/1143677"}, {"title": "Yahoo Finance: VFC news", "url": "https://finance.yahoo.com/quote/VFC/news/?ltr=1"}]},
+"RLI": {"verdict": "CAUTION", "cause": "unclear", "why": "Nov 30 gap down of about $3.18 coincided with the ex-date of a $3.00 special dividend, which likely explains much of the drop (inference). That is not a fear selloff, so the bounce edge is doubtful.",
+"sentiment": -0.1, "sent_conf": 0.6,
+"bull": "No new company damage found; shares already trade above the desk's buy level.",
+"bear": "A dividend adjustment need not rebound; consensus is Reduce, with a $62.40 target below price.",
+"catalysts": "Dec 4 jobs report; Dec 7 special dividend payment; Dec 9 Fed decision",
+"flags": ["ex-dividend drop", "consensus Reduce", "high days-to-cover"],
+"sources": [{"title": "MarketBeat: RLI shares gap down", "url": "https://www.marketbeat.com/instant-alerts/price-rli-nyse-rli-shares-gap-down-whats-next-2026-11-30/"}, {"title": "GuruFocus: RLI 6.1% drop", "url": "https://www.gurufocus.com/news/9231053/is-rli-corp-rli-a-bargain-after-61-drop-gf-value-says-undervalued"}]},
+"EBAY": {"verdict": "CAUTION", "cause": "unclear", "why": "No definitive catalyst for the slide. Cited factors: CEO's planned 10b5-1 share sale, caution on outlook and margins, risk-off market. No analyst downgrade in desk data.",
+"sentiment": 0.2, "sent_conf": 0.7,
+"bull": "No fresh company damage or downgrade found; the CEO's sale was pre-planned under 10b5-1.",
+"bear": "Guided revenue growth slows and margin concerns persist; Nasdaq weakness could extend the slide.",
+"catalysts": "Dec 4 ex-dividend ($0.31) and jobs report; Dec 9 Fed decision",
+"flags": ["cause not found", "CEO planned sale", "Fed in hold window"],
+"sources": [{"title": "Quiver: eBay falls 3.6%", "url": "https://www.quiverquant.com/news/eBay+Falls+3.6%25+as+Investors+Weigh+CEO+Stock+Sale+and+Recent+Outlook"}, {"title": "GuruFocus: eBay down 3.5%", "url": "https://www.gurufocus.com/news/9230765/ebay-inc-ebay-stock-down-35-but-still-overvalued-gf-score-85100"}]},
+"TSCO": {"verdict": "CAUTION", "cause": "unclear", "why": "Research unavailable: source pages returned HTTP 403 and search results gave no reliable, dated cause for the drop.",
+"bull": "Volume is light (rvol 0.75) and desk data shows no analyst rating changes.",
+"bear": "Cause of the 6.5% drop is unverified, so company damage cannot be ruled out.",
+"catalysts": "Dec 4 jobs report; Dec 9 Fed decision",
+"flags": ["research unavailable", "Fed in hold window"],
+"sources": []}
+}}
