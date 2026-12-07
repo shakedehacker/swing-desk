@@ -1,35 +1,96 @@
-{"asof": "2026-12-03", "model": "Claude", "generated_utc": "2026-12-04T06:08:00Z",
-"note": {"mood": "risk-off", "bullets": [
-"Asia sold off on tech and AI revenue concerns: Nikkei about -2.1%, KOSPI about -3.3%. S&P futures about -1%, Nasdaq about -2%.",
-"November payrolls due 8:30 ET: forecast 92K versus 165K prior, unemployment 4.1%. UoM sentiment and inflation expectations follow at 10:00.",
-"10-year yield near 5.07%. CNBC reports about 92% market odds of a quarter-point Fed hike on Dec 9.",
-"Brent 89.34, down 1%; US-Iran fighting in Hormuz reportedly supports crude. Desk data: Bitcoin down about 9%, gold down 2.4%."]},
-"picks": {
-"VFC": {"verdict": "CAUTION", "cause": "unclear", "why": "Fell 9.3% with no company-specific cause found in sources checked. Volume near normal (rvol 1.1). JP Morgan on Nov 23 kept Neutral and raised target to $20. No sector-wide selloff confirmed.",
-"sentiment": -0.1, "sent_conf": 0.7,
-"bull": "No damaging company news found, volume is normal and JP Morgan recently raised its target.",
-"bear": "Unexplained 9% drop; a $20 Neutral target leaves little upside in a risk-off tape.",
-"catalysts": "Dec 4 jobs report; Dec 9 Fed decision; Dec 10 ex-dividend ($0.09)",
-"flags": ["cause not found", "Fed in hold window"],
-"sources": [{"title": "JKN: V.F. shares close lower", "url": "https://news.jkn.co.kr/editions/english/post/1143677"}, {"title": "Yahoo Finance: VFC news", "url": "https://finance.yahoo.com/quote/VFC/news/?ltr=1"}]},
-"RLI": {"verdict": "CAUTION", "cause": "unclear", "why": "Nov 30 gap down of about $3.18 coincided with the ex-date of a $3.00 special dividend, which likely explains much of the drop (inference). That is not a fear selloff, so the bounce edge is doubtful.",
-"sentiment": -0.1, "sent_conf": 0.6,
-"bull": "No new company damage found; shares already trade above the desk's buy level.",
-"bear": "A dividend adjustment need not rebound; consensus is Reduce, with a $62.40 target below price.",
-"catalysts": "Dec 4 jobs report; Dec 7 special dividend payment; Dec 9 Fed decision",
-"flags": ["ex-dividend drop", "consensus Reduce", "high days-to-cover"],
-"sources": [{"title": "MarketBeat: RLI shares gap down", "url": "https://www.marketbeat.com/instant-alerts/price-rli-nyse-rli-shares-gap-down-whats-next-2026-11-30/"}, {"title": "GuruFocus: RLI 6.1% drop", "url": "https://www.gurufocus.com/news/9231053/is-rli-corp-rli-a-bargain-after-61-drop-gf-value-says-undervalued"}]},
-"EBAY": {"verdict": "CAUTION", "cause": "unclear", "why": "No definitive catalyst for the slide. Cited factors: CEO's planned 10b5-1 share sale, caution on outlook and margins, risk-off market. No analyst downgrade in desk data.",
-"sentiment": 0.2, "sent_conf": 0.7,
-"bull": "No fresh company damage or downgrade found; the CEO's sale was pre-planned under 10b5-1.",
-"bear": "Guided revenue growth slows and margin concerns persist; Nasdaq weakness could extend the slide.",
-"catalysts": "Dec 4 ex-dividend ($0.31) and jobs report; Dec 9 Fed decision",
-"flags": ["cause not found", "CEO planned sale", "Fed in hold window"],
-"sources": [{"title": "Quiver: eBay falls 3.6%", "url": "https://www.quiverquant.com/news/eBay+Falls+3.6%25+as+Investors+Weigh+CEO+Stock+Sale+and+Recent+Outlook"}, {"title": "GuruFocus: eBay down 3.5%", "url": "https://www.gurufocus.com/news/9230765/ebay-inc-ebay-stock-down-35-but-still-overvalued-gf-score-85100"}]},
-"TSCO": {"verdict": "CAUTION", "cause": "unclear", "why": "Research unavailable: source pages returned HTTP 403 and search results gave no reliable, dated cause for the drop.",
-"bull": "Volume is light (rvol 0.75) and desk data shows no analyst rating changes.",
-"bear": "Cause of the 6.5% drop is unverified, so company damage cannot be ruled out.",
-"catalysts": "Dec 4 jobs report; Dec 9 Fed decision",
-"flags": ["research unavailable", "Fed in hold window"],
-"sources": []}
-}}
+{
+ "asof": "2026-12-04",
+ "model": "Claude",
+ "generated_utc": "2026-12-07T05:03:30.624625+00:00",
+ "note": {
+  "mood": "risk-off",
+  "bullets": [
+   "Futures lower (S&P -0.3%, Nasdaq -0.6%); VIX up 17% to 21.7 on Iran/Hormuz blockade tension.",
+   "US 10Y yield near 5.0% and Brent ~$93 keep rate-sensitive and consumer stocks under pressure.",
+   "FOMC decision Wednesday 2pm ET and CPI Thursday both fall inside the hold window.",
+   "Nvidia/Huang DOJ probe headlines and a Micron downgrade weigh on tech; financials were the weakest sector."
+  ]
+ },
+ "picks": {
+  "PII": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No company news found for the drop; Dec 1 fall of 4.1% on light volume coincided with ex-dividend and rates near 5%. UBS kept Neutral but raised target to $69. Price already near target.",
+   "sentiment": 0.0,
+   "sent_conf": 0.4,
+   "bull": "Q3 EPS $1.08 beat $0.59 consensus, revenue up 10.9%; UBS raised target to $69; drop on low volume with no news.",
+   "bear": "Consensus Hold with 10 of 12 neutral, negative net margin, and price near the $63.5 target leaves little bounce room.",
+   "catalysts": "FOMC Dec 9, CPI Dec 10; no company events (next earnings Jan 26)",
+   "flags": [
+    "no cause found",
+    "near target"
+   ],
+   "sources": [
+    {
+     "title": "MarketBeat PII Dec 1",
+     "url": "https://www.marketbeat.com/instant-alerts/price-polaris-nyse-pii-shares-down-41-time-to-sell-2026-12-01/"
+    }
+   ]
+  },
+  "RLI": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "Gapped down Nov 30, the ex-date of a $3.00 special dividend (~4% of price), so much of the drop is mechanical and may not bounce. No company damage found; consensus Reduce.",
+   "sentiment": -0.1,
+   "sent_conf": 0.5,
+   "bull": "No negative news; KBW Outperform with $74 target; about 4 points of the drop is the special dividend, not selling.",
+   "bear": "Dividend-driven drop does not mean-revert; Jefferies and Wells Fargo at $53 targets; consensus Reduce, $62.40 average target.",
+   "catalysts": "Dividend paid Dec 7; FOMC Dec 9, CPI Dec 10; earnings Jan 20",
+   "flags": [
+    "ex-dividend drop",
+    "Reduce consensus"
+   ],
+   "sources": [
+    {
+     "title": "MarketBeat RLI gap down",
+     "url": "https://www.marketbeat.com/instant-alerts/price-rli-nyse-rli-shares-gap-down-whats-next-2026-11-30/"
+    }
+   ]
+  },
+  "COLM": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No catalyst found for the 6.7% drop; rvol 0.7 suggests no news. Q3 beat and raised FY26 guidance Nov 2; Ladenburg initiated Buy Dec 1. Valuation stretched and US sales soft.",
+   "sentiment": 0.1,
+   "sent_conf": 0.4,
+   "bull": "Raised FY26 outlook after Q3 beat; Ladenburg Buy $86 and BTIG Buy $83; low-volume pullback.",
+   "bear": "Valuation near fair value, declining US sales, weak wholesale orders; director selling; 15.7% short interest.",
+   "catalysts": "FOMC Dec 9, CPI Dec 10; no company events found",
+   "flags": [
+    "no cause found",
+    "US sales soft"
+   ],
+   "sources": [
+    {
+     "title": "Yahoo COLM valuation",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/columbia-sportswear-colm-stock-looks-220731494.html"
+    }
+   ]
+  },
+  "HCA": {
+   "verdict": "CAUTION",
+   "cause": "sector",
+   "why": "Hospital stocks (HCA, UHS, THC) fell together Dec 1 with the 10Y yield back above 5%. But Argus downgraded HCA to Sell Nov 25 and HCA cut 2026 guidance earlier this year on payer mix. Price is at target.",
+   "sentiment": -0.2,
+   "sent_conf": 0.5,
+   "bull": "Sector-wide basket selling with no HCA-specific news; stock up 6% after Q3 earnings; low rvol.",
+   "bear": "Argus Sell downgrade, earlier 2026 guidance cut on coverage losses, reimbursement worries; price already at target.",
+   "catalysts": "FOMC Dec 9, CPI Dec 10; no company events found",
+   "flags": [
+    "Argus Sell Nov 25",
+    "payer-mix risk"
+   ],
+   "sources": [
+    {
+     "title": "Kalkine hospital stocks",
+     "url": "https://kalkine.com/news/general-news/how-hospital-stocks-sank-in-unison"
+    }
+   ]
+  }
+ }
+}
