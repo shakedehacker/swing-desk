@@ -1,95 +1,75 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-07",
  "model": "Claude",
- "generated_utc": "2026-12-07T05:03:30.624625+00:00",
+ "generated_utc": "2026-12-08T05:06:00Z",
  "note": {
-  "mood": "risk-off",
+  "mood": "mixed",
   "bullets": [
-   "Futures lower (S&P -0.3%, Nasdaq -0.6%); VIX up 17% to 21.7 on Iran/Hormuz blockade tension.",
-   "US 10Y yield near 5.0% and Brent ~$93 keep rate-sensitive and consumer stocks under pressure.",
-   "FOMC decision Wednesday 2pm ET and CPI Thursday both fall inside the hold window.",
-   "Nvidia/Huang DOJ probe headlines and a Micron downgrade weigh on tech; financials were the weakest sector."
+   "Monday: S&P fell 1.0% and Nasdaq 1.5% as Nvidia, chipmakers and Tesla slid; AI growth doubts weighed.",
+   "Overnight: S&P futures +0.3%, Nasdaq futures +0.6%. Korea and Taiwan rose; Japan's Nikkei fell 0.4%.",
+   "Brent near $89.5 and the 10-year near 5.00% eased slightly; Hormuz tensions persist and VIX is elevated at 23.",
+   "Fed decision Wednesday (quarter-point hike expected) and CPI Thursday both fall inside the hold window."
   ]
  },
  "picks": {
+  "COLM": {
+   "verdict": "CAUTION",
+   "cause": "macro",
+   "why": "Fell with apparel in a broad Dec 7 selloff; no company news found. Q3 results brought a guidance raise. Caution is for Fed and CPI inside the hold window.",
+   "sentiment": -0.1,
+   "sent_conf": 0.8,
+   "bull": "No company damage found; guidance was raised after Q3 and Ladenburg initiated at Buy on Dec 1.",
+   "bear": "Fell more than listed peers, short interest is 15.7%, and Fed or CPI surprises could hit discretionary stocks.",
+   "catalysts": "Fed Dec 9; CPI Dec 10",
+   "flags": ["Fed/CPI in window", "Short interest 15.7%"],
+   "sources": [
+    {"title": "GuruFocus: COLM down 5.1% amid broad market selloff", "url": "https://www.gurufocus.com/news/9242887/columbia-sportswear-colm-stock-is-down-51-today-amid-broad-market-selloff"},
+    {"title": "CNBC: Stock market news for Dec. 7, 2026", "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"}
+   ]
+  },
+  "SWKS": {
+   "verdict": "CAUTION",
+   "cause": "sector",
+   "why": "Drop mainly tracks the chip selloff. Leak-based reports of an iPhone 18 production delay add Apple-related risk. Post-Qorvo guidance had already pointed to a sequential decline.",
+   "sentiment": -0.3,
+   "sent_conf": 0.6,
+   "bull": "Selloff is chiefly sector-wide, with no new company filing found and no analyst changes in 14 days.",
+   "bear": "Semis are the weakest sector, Apple delay reports persist, and merger integration keeps the outlook soft.",
+   "catalysts": "Fed Dec 9; CPI Dec 10",
+   "flags": ["Chip sector selloff", "iPhone 18 delay reports", "Fed/CPI in window"],
+   "sources": [
+    {"title": "Quiver: Skyworks falls on chip weakness, post-merger caution", "url": "https://www.quiverquant.com/news/Skyworks+Solutions+falls+as+chip-sector+weakness+compounds+post-merger+caution"},
+    {"title": "CNBC: Stock market news for Dec. 7, 2026", "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"}
+   ]
+  },
+  "VFC": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "Nov 30 drop was attributed to unraised full-year guidance and weak Vans sales (-9.8% y/y); no cause identified for Dec 3. Apparel also fell in the Dec 7 broad selloff.",
+   "sentiment": -0.1,
+   "sent_conf": 0.6,
+   "bull": "Quarterly operating income beat guidance, full-year outlook was reaffirmed, and no analyst changes appear in 14 days.",
+   "bear": "Vans is still shrinking, inventories rose 7%, and tariff exposure remains.",
+   "catalysts": "Fed Dec 9; CPI Dec 10; dividend ex-date Dec 10",
+   "flags": ["Vans weakness", "Mixed cause", "Fed/CPI in window"],
+   "sources": [
+    {"title": "Quiver: VF shares drop on turnaround doubts", "url": "https://www.quiverquant.com/news/VF+Corp.+shares+drop+as+investors+appear+unconvinced+by+turnaround+progress"},
+    {"title": "GuruFocus: VFC down 4.2% (Dec 3)", "url": "https://www.gurufocus.com/news/9238929/vf-corp-vfc-stock-down-42-but-still-overvalued-gf-score-70100"}
+   ]
+  },
   "PII": {
    "verdict": "CAUTION",
    "cause": "unclear",
-   "why": "No company news found for the drop; Dec 1 fall of 4.1% on light volume coincided with ex-dividend and rates near 5%. UBS kept Neutral but raised target to $69. Price already near target.",
-   "sentiment": 0.0,
-   "sent_conf": 0.4,
-   "bull": "Q3 EPS $1.08 beat $0.59 consensus, revenue up 10.9%; UBS raised target to $69; drop on low volume with no news.",
-   "bear": "Consensus Hold with 10 of 12 neutral, negative net margin, and price near the $63.5 target leaves little bounce room.",
-   "catalysts": "FOMC Dec 9, CPI Dec 10; no company events (next earnings Jan 26)",
-   "flags": [
-    "no cause found",
-    "near target"
-   ],
-   "sources": [
-    {
-     "title": "MarketBeat PII Dec 1",
-     "url": "https://www.marketbeat.com/instant-alerts/price-polaris-nyse-pii-shares-down-41-time-to-sell-2026-12-01/"
-    }
-   ]
-  },
-  "RLI": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Gapped down Nov 30, the ex-date of a $3.00 special dividend (~4% of price), so much of the drop is mechanical and may not bounce. No company damage found; consensus Reduce.",
-   "sentiment": -0.1,
-   "sent_conf": 0.5,
-   "bull": "No negative news; KBW Outperform with $74 target; about 4 points of the drop is the special dividend, not selling.",
-   "bear": "Dividend-driven drop does not mean-revert; Jefferies and Wells Fargo at $53 targets; consensus Reduce, $62.40 average target.",
-   "catalysts": "Dividend paid Dec 7; FOMC Dec 9, CPI Dec 10; earnings Jan 20",
-   "flags": [
-    "ex-dividend drop",
-    "Reduce consensus"
-   ],
-   "sources": [
-    {
-     "title": "MarketBeat RLI gap down",
-     "url": "https://www.marketbeat.com/instant-alerts/price-rli-nyse-rli-shares-gap-down-whats-next-2026-11-30/"
-    }
-   ]
-  },
-  "COLM": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "No catalyst found for the 6.7% drop; rvol 0.7 suggests no news. Q3 beat and raised FY26 guidance Nov 2; Ladenburg initiated Buy Dec 1. Valuation stretched and US sales soft.",
+   "why": "Fell sharply Dec 1 and Dec 3 with no identified cause. UBS raised its target to $69, staying Neutral. A $1M California privacy fine was reported Nov 20.",
    "sentiment": 0.1,
-   "sent_conf": 0.4,
-   "bull": "Raised FY26 outlook after Q3 beat; Ladenburg Buy $86 and BTIG Buy $83; low-volume pullback.",
-   "bear": "Valuation near fair value, declining US sales, weak wholesale orders; director selling; 15.7% short interest.",
-   "catalysts": "FOMC Dec 9, CPI Dec 10; no company events found",
-   "flags": [
-    "no cause found",
-    "US sales soft"
-   ],
-   "sources": [
-    {
-     "title": "Yahoo COLM valuation",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/columbia-sportswear-colm-stock-looks-220731494.html"
-    }
-   ]
-  },
-  "HCA": {
-   "verdict": "CAUTION",
-   "cause": "sector",
-   "why": "Hospital stocks (HCA, UHS, THC) fell together Dec 1 with the 10Y yield back above 5%. But Argus downgraded HCA to Sell Nov 25 and HCA cut 2026 guidance earlier this year on payer mix. Price is at target.",
-   "sentiment": -0.2,
    "sent_conf": 0.5,
-   "bull": "Sector-wide basket selling with no HCA-specific news; stock up 6% after Q3 earnings; low rvol.",
-   "bear": "Argus Sell downgrade, earlier 2026 guidance cut on coverage losses, reimbursement worries; price already at target.",
-   "catalysts": "FOMC Dec 9, CPI Dec 10; no company events found",
-   "flags": [
-    "Argus Sell Nov 25",
-    "payer-mix risk"
-   ],
+   "bull": "No guidance cut or downgrade found; UBS lifted its target on Dec 4.",
+   "bear": "Cause of the decline is unknown, trailing earnings are negative, and short interest is 13.6%.",
+   "catalysts": "Fed Dec 9; CPI Dec 10",
+   "flags": ["Unexplained drop", "Short interest 13.6%", "Fed/CPI in window"],
    "sources": [
-    {
-     "title": "Kalkine hospital stocks",
-     "url": "https://kalkine.com/news/general-news/how-hospital-stocks-sank-in-unison"
-    }
+    {"title": "GuruFocus: PII drops 6.9% (Dec 1)", "url": "https://www.gurufocus.com/news/9233989/is-polaris-inc-pii-a-bargain-after-69-drop-gf-value-says-undervalued"},
+    {"title": "GuruFocus: PII down 4.7% (Dec 3)", "url": "https://www.gurufocus.com/news/9239123/polaris-inc-pii-stock-down-47-now-undervalued-gf-score-76100"}
    ]
   }
  }
