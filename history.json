@@ -686,5 +686,35 @@
   "stop": 17.2,
   "conf": 6.3,
   "verdict": null
+ },
+ {
+  "asof": "2026-12-08",
+  "t": "COLM",
+  "tier": "solid",
+  "buy": 71.01,
+  "tgt": 73.14,
+  "stop": 65.39,
+  "conf": 6.3,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-08",
+  "t": "MPWR",
+  "tier": "solid",
+  "buy": 1291.59,
+  "tgt": 1330.34,
+  "stop": 1084.18,
+  "conf": 6.3,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-08",
+  "t": "SWKS",
+  "tier": "solid",
+  "buy": 76.73,
+  "tgt": 79.04,
+  "stop": 65.94,
+  "conf": 6.3,
+  "verdict": null
  }
 ]
