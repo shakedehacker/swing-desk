@@ -716,5 +716,15 @@
   "stop": 65.94,
   "conf": 6.3,
   "verdict": null
+ },
+ {
+  "asof": "2026-12-09",
+  "t": "AVTR",
+  "tier": "solid",
+  "buy": 13.94,
+  "tgt": 14.36,
+  "stop": 12.7,
+  "conf": 6.3,
+  "verdict": null
  }
 ]

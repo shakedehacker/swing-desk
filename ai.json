@@ -1,150 +1,134 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "model": "Claude",
- "generated_utc": "2026-12-09T10:37:49.113574+00:00",
+ "generated_utc": "2026-12-10T05:05:00Z",
  "note": {
   "mood": "mixed",
   "bullets": [
-   "Semiconductors sold off early December: TXN fell 3.2% on Dec 7 as cyclical-recovery doubts and rotation out of mature chipmakers hit the group.",
-   "Overnight futures, Asia/Europe and today's data could not be confirmed by search; no verified December 9 market wrap was found.",
-   "Oil and Treasury yields were elevated through autumn amid US-Iran tension; consumer and apparel names stay sensitive to this.",
-   "Apparel retail is mixed: ANF downgraded by Jefferies on valuation, Torrid closing 202 stores; COLM weak without company news."
+   "Fed hiked 25bp to 4.00-4.25% on Dec 9 (12-0); dot plot signals two more 2027 hikes. Stocks closed near flat after a late recovery.",
+   "November US CPI is due today at 8:30 ET, the key risk event for the open after the hawkish Fed.",
+   "Asian shares rallied on Broadcom's raised guidance and shrugged off the Fed. Semis led Dec 9 (SOXX +3%, Micron +8-9%).",
+   "10-year yield near 4.94-4.98%, slightly lower. WTI near $82 and Brent near $90.6, with crude inventory builds weighed against Hormuz shipping concerns."
   ]
  },
  "picks": {
+  "AVTR": {
+   "verdict": "VETO",
+   "cause": "company",
+   "why": "Fell Dec 8 when its investor day only reaffirmed 2026 guidance, with no hoped-for raise. Fell again Dec 9 (-3.7%) after Wells Fargo initiated at Underweight, $12 PT. That was worse than the health care sector's -0.9%.",
+   "sentiment": -0.55,
+   "sent_conf": 1.0,
+   "bull": "Still up ~25% YTD, guidance reaffirmed not cut, 12 of 15 ratings Hold, so selling may be overdone.",
+   "bear": "Company-specific disappointment plus a fresh Underweight initiation with a $12 target below the price. That is fundamental damage, not sector fear.",
+   "catalysts": "none found",
+   "flags": [
+    "Wells Fargo Underweight init 2026-12-09",
+    "investor day no guidance raise"
+   ],
+   "sources": [
+    {
+     "title": "Why Avantor (AVTR) Stock Is Falling Today: Wells Fargo Underweight Rating",
+     "url": "https://www.gurufocus.com/news/9248495/why-avantor-avtr-stock-is-falling-today-wells-fargo-underweight-rating"
+    }
+   ]
+  },
+  "BRKR": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "Fell 3.3% Dec 8 below its 50-day average with no company-specific cause reported. Wells Fargo initiated Equal-Weight ($65 PT) Dec 9, the same day it initiated AVTR. Health care was weak, but the sector link is not confirmed.",
+   "sentiment": -0.09,
+   "sent_conf": 0.95,
+   "bull": "No company damage found, and Q3 showed accelerating revenue and bookings. Wells Fargo's neutral init has a $65 target above the price.",
+   "bear": "Cause of the slide is unexplained. Short interest is 12% of float, and the August guidance cut shows fragility in demand.",
+   "catalysts": "Ex-dividend Dec 21 ($0.05), outside the hold window. None found within 7 trading days.",
+   "flags": [
+    "cause unclear",
+    "short 12% of float"
+   ],
+   "sources": [
+    {
+     "title": "Bruker (BRKR) Stock Trades Down, Here Is Why - StockStory",
+     "url": "https://stockstory.org/us/stocks/nasdaq/brkr/news/why-up-down/bruker-brkr-stock-trades-down-here-is-why"
+    }
+   ]
+  },
   "COLM": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Down 9.9% with normal volume (rvol 0.9); no company news or guidance cut found. Apparel peers weak. Only recent rating move is a Ladenburg Buy initiation (Dec 1).",
-   "sentiment": 0.0,
-   "sent_conf": 0.3,
-   "bull": "Quiet-volume drop, no damaging news found, fresh Buy initiation with $86 target.",
-   "bear": "Cause unverified; apparel industry under pressure and short interest is 15.7% of float.",
-   "catalysts": "none found",
-   "flags": [
-    "cause unverified"
-   ],
-   "sources": [
-    {
-     "title": "Barchart: COLM dip (Dec 8)",
-     "url": "https://www.barchart.com/story/news/9193772/columbia-sportswear-has-been-growing-slowly-but-theres-a-few-good-reasons-to-buy-colm-stock-on-the-dip"
-    }
-   ]
-  },
-  "MPWR": {
    "verdict": "CONFIRM",
-   "cause": "sector",
-   "why": "Semiconductors sold off broadly in early December (TXN, SWKS also down); no company-specific damage found. All 16 analyst ratings are Buy.",
-   "sentiment": 0.0,
-   "sent_conf": 0.5,
-   "bull": "Sector-wide chip weakness, unanimous Buy ratings, Enterprise Data revenue up 160% year over year.",
-   "bear": "Premium valuation, rising competition headlines and a fund trimming its stake could keep chips under pressure.",
-   "catalysts": "none found",
+   "cause": "macro",
+   "why": "Fell ~5.1% Dec 7 amid a broad selloff (S&P -1.1%, consumer discretionary -2.1%). No company announcement, analyst action or filing found. Apparel peers RL, LEVI, VFC and PVH also fell.",
+   "sentiment": 0.14,
+   "sent_conf": 0.8,
+   "bull": "Macro-driven drop with no company news. FY26 outlook was raised in Q3, and Ladenburg initiated Buy ($86 PT) Dec 1.",
+   "bear": "Fell more than all apparel peers. Short interest ~15.7% of float, and the implied move of ~9.2% shows high volatility.",
+   "catalysts": "US CPI Dec 10. Next earnings est. Feb 4, 2027.",
    "flags": [
-    "semis sector selloff"
+    "CPI today",
+    "short 15.7% of float"
    ],
    "sources": [
     {
-     "title": "Yahoo: MPWR trimmed by Argent",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/monolithic-power-systems-mpwr-trimmed-155333409.html"
+     "title": "Columbia Sportswear (COLM) Stock Is Down 5.1% Today Amid Broad Market Selloff",
+     "url": "https://www.gurufocus.com/news/9242887/columbia-sportswear-colm-stock-is-down-51-today-amid-broad-market-selloff"
     }
    ]
   },
-  "SWKS": {
-   "verdict": "CAUTION",
-   "cause": "sector",
-   "why": "Fell about 8-10% on Dec 2 amid chip-sector weakness with no company announcement; bounced 6% on Dec 3. Pending Qorvo merger adds deal overhang. Ratings mostly Hold.",
-   "sentiment": -0.1,
-   "sent_conf": 0.4,
-   "bull": "Drop tied to sector weakness without company news, followed by a quick 6% bounce.",
-   "bear": "Pending Qorvo merger creates deal risk; analysts mostly Hold; the stock has already partly bounced.",
-   "catalysts": "none found",
-   "flags": [
-    "merger overhang"
-   ],
-   "sources": [
-    {
-     "title": "Quiver: Skyworks falls on chip weakness",
-     "url": "https://www.quiverquant.com/news/Skyworks+Solutions+falls+as+chip-sector+weakness+compounds+post-merger+caution"
-    }
-   ]
-  },
-  "JKHY": {
+  "VFC": {
    "verdict": "CAUTION",
    "cause": "unclear",
-   "why": "Down 7.7% on rvol 3.4 but no cause found in searches; no earnings or guidance news (last report beat). Volume spike without a cause is a risk.",
-   "sentiment": -0.1,
-   "sent_conf": 0.2,
-   "bull": "Strong rating skew (15 Buy, 0 Sell) and recent earnings beat with FY27 guidance above the Street.",
-   "bear": "Heavy volume with unexplained cause suggests hidden company news.",
-   "catalysts": "none found",
+   "why": "7-day losing streak (-16.5%) through Dec 8. The S&P fell only 0.5% over that span, and Trefis says the market explains little. No company news found. It was part of the Dec 7 apparel selloff (-2.5%).",
+   "sentiment": -0.13,
+   "sent_conf": 0.9,
+   "bull": "No company damage found. Shares rebounded ~1.7% Dec 9, and apparel peers fell together on Dec 7's macro selloff.",
+   "bear": "The decline far exceeds the market's with no explanation. Weak fundamentals: revenue shrinking, 7.1% operating margin, and a recent loss quarter.",
+   "catalysts": "US CPI Dec 10. Next earnings est. Jan 27, 2027.",
    "flags": [
-    "rvol 3+ unexplained"
+    "unexplained 7-day streak",
+    "weak fundamentals"
    ],
    "sources": [
     {
-     "title": "Yahoo: Jack Henry since last earnings",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-jack-henry-jkhy-0-153014951.html"
-    }
-   ]
-  },
-  "JHX": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Down 6.8% on low volume; no December news found. Housing-exposed building materials name with a history of guidance cuts; FY27 guidance did not assume a housing recovery.",
-   "sentiment": -0.1,
-   "sent_conf": 0.2,
-   "bull": "Low-volume drop with no new company news, 9 of 10 ratings are Buy, raised cash-flow target.",
-   "bear": "Housing demand weak, earnings guidance not raised, and the company has a record of sharp earnings disappointments.",
-   "catalysts": "none found",
-   "flags": [
-    "housing exposure"
-   ],
-   "sources": [
+     "title": "VF Stock Extends A 7-Day Losing Streak To A 17% Loss",
+     "url": "https://www.trefis.com/stock/vfc/articles/632310/vf-stock-extends-a-7-day-losing-streak-to-a-17-loss/2026-12-09"
+    },
     {
-     "title": "Market Index: Hardie FY27 guidance",
-     "url": "https://www.marketindex.com.au/news/james-hardie-upgrades-fy27-cash-flow-guidance-but-not-earnings-shares-dip-5"
-    }
-   ]
-  },
-  "TXN": {
-   "verdict": "CONFIRM",
-   "cause": "sector",
-   "why": "Down on broad semiconductor/analog rotation (sector -2.7% Dec 7) and cyclical-recovery doubts; no guidance cut. Goldman moved to Neutral from Sell on Dec 3 (an upgrade).",
-   "sentiment": -0.2,
-   "sent_conf": 0.6,
-   "bull": "Sector-wide rotation, Goldman upgrade to Neutral, average target about $326, no company guidance change.",
-   "bear": "Valuation near 36x earnings, UBS conference warning on cyclical momentum, and Silicon Labs deal under antitrust review.",
-   "catalysts": "none found",
-   "flags": [
-    "valuation",
-    "pending acquisition"
-   ],
-   "sources": [
-    {
-     "title": "TradingKey: TXN market movers Dec 7",
-     "url": "https://www.tradingkey.com/news/market-movers/262337978-market-movers-txn-20261207"
+     "title": "Columbia Sportswear (COLM) Stock Is Down 5.1% Today Amid Broad Market Selloff",
+     "url": "https://www.gurufocus.com/news/9242887/columbia-sportswear-colm-stock-is-down-51-today-amid-broad-market-selloff"
     }
    ]
   },
   "ANF": {
    "verdict": "VETO",
    "cause": "company",
-   "why": "Jefferies downgraded to Hold on Nov 30 (valuation after rally) and reiterated Dec 8; stock fell about 5% on Dec 3. Q3 was strong with raised guidance, but the downgrade is company-specific.",
-   "sentiment": -0.4,
-   "sent_conf": 0.7,
-   "bull": "Strong Q3 and raised full-year guidance; UBS stays at Buy with a $220 target.",
-   "bear": "Jefferies downgrade stands, saying strong trading is priced in; Morgan Stanley is Equal-Weight; short interest is 16.5%.",
+   "why": "Jefferies downgraded ANF to Hold on Nov 30, a company-specific call after the rally. Shares fell 4.8% Dec 3 from near the 52-week high with no other cause found. Insiders filed Form 144 sales Dec 5.",
+   "sentiment": -0.05,
+   "sent_conf": 1.0,
+   "bull": "Strong Q3 and raised guidance. Stock still up ~79% over the year, with no guidance cut or fundamental miss.",
+   "bear": "A company-specific downgrade within 14 days plus insider selling after a big run. The drop looks like de-rating from a peak, not sector fear.",
    "catalysts": "none found",
    "flags": [
-    "company downgrade"
+    "Jefferies downgrade to Hold 2026-11-30",
+    "insider selling",
+    "short 16.5% of float"
    ],
    "sources": [
     {
-     "title": "Proactive: Jefferies downgrade stands (Dec 8)",
-     "url": "https://www.proactiveinvestors.com/companies/news/1103174/abercrombie-downgrade-stands-despite-investor-optimism-says-jefferies-as-strong-trading-is-already-priced-in-1103174.html"
+     "title": "Abercrombie & Fitch Co (ANF) Shares Fall 4.8% -- What GF Score of 78 Tells Investors",
+     "url": "https://www.gurufocus.com/news/9238932/abercrombie-fitch-co-anf-shares-fall-48-what-gf-score-of-78-tells-investors"
     }
    ]
+  },
+  "APA": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "research unavailable",
+   "bull": "Search snippets point to oil-driven weakness (Dec 3 crude inventory build), with no company damage found.",
+   "bear": "December sources could not be opened to verify. Oil remains volatile on Iran/Hormuz headlines and inventory data.",
+   "catalysts": "none found",
+   "flags": [
+    "research unavailable",
+    "oil-sensitive"
+   ],
+   "sources": []
   }
  }
 }
