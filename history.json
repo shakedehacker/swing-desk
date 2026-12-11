@@ -726,5 +726,55 @@
   "stop": 12.7,
   "conf": 6.3,
   "verdict": null
+ },
+ {
+  "asof": "2026-12-10",
+  "t": "CRL",
+  "tier": "solid",
+  "buy": 330.01,
+  "tgt": 339.92,
+  "stop": 298.3,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-10",
+  "t": "ELF",
+  "tier": "solid",
+  "buy": 115.66,
+  "tgt": 119.13,
+  "stop": 103.19,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-10",
+  "t": "ROIV",
+  "tier": "solid",
+  "buy": 43.81,
+  "tgt": 45.12,
+  "stop": 40.3,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-10",
+  "t": "APD",
+  "tier": "solid",
+  "buy": 298.97,
+  "tgt": 307.94,
+  "stop": 284.07,
+  "conf": 6.3,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-10",
+  "t": "AVTR",
+  "tier": "solid",
+  "buy": 13.67,
+  "tgt": 14.08,
+  "stop": 12.43,
+  "conf": 6.3,
+  "verdict": null
  }
 ]

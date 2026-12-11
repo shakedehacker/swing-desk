@@ -1,134 +1,154 @@
 {
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "model": "Claude",
- "generated_utc": "2026-12-10T05:05:00Z",
+ "generated_utc": "2026-12-11T05:03:57Z",
  "note": {
-  "mood": "mixed",
+  "mood": "risk-off",
   "bullets": [
-   "Fed hiked 25bp to 4.00-4.25% on Dec 9 (12-0); dot plot signals two more 2027 hikes. Stocks closed near flat after a late recovery.",
-   "November US CPI is due today at 8:30 ET, the key risk event for the open after the hawkish Fed.",
-   "Asian shares rallied on Broadcom's raised guidance and shrugged off the Fed. Semis led Dec 9 (SOXX +3%, Micron +8-9%).",
-   "10-year yield near 4.94-4.98%, slightly lower. WTI near $82 and Brent near $90.6, with crude inventory builds weighed against Hormuz shipping concerns."
+   "Dec 10: S&P 500 fell 2.91%, Dow 3.13%, Nasdaq 3.03% (Zacks), a broad selloff that explains much of this week's dip list.",
+   "Early-December weakness was led by AI/tech: Nvidia fell 5.7% on Dec 7 after delaying its quarterly filing, and losses spread beyond tech (AP).",
+   "VIX jumped about 26.5% on Dec 9; 10-year Treasury yield reported near 4.9-5.0%, so rate pressure remains a headwind.",
+   "No reliable Dec 11 overnight futures, Asia/Europe or oil data found; check pre-market before entries."
   ]
  },
  "picks": {
-  "AVTR": {
-   "verdict": "VETO",
-   "cause": "company",
-   "why": "Fell Dec 8 when its investor day only reaffirmed 2026 guidance, with no hoped-for raise. Fell again Dec 9 (-3.7%) after Wells Fargo initiated at Underweight, $12 PT. That was worse than the health care sector's -0.9%.",
-   "sentiment": -0.55,
-   "sent_conf": 1.0,
-   "bull": "Still up ~25% YTD, guidance reaffirmed not cut, 12 of 15 ratings Hold, so selling may be overdone.",
-   "bear": "Company-specific disappointment plus a fresh Underweight initiation with a $12 target below the price. That is fundamental damage, not sector fear.",
-   "catalysts": "none found",
-   "flags": [
-    "Wells Fargo Underweight init 2026-12-09",
-    "investor day no guidance raise"
-   ],
-   "sources": [
-    {
-     "title": "Why Avantor (AVTR) Stock Is Falling Today: Wells Fargo Underweight Rating",
-     "url": "https://www.gurufocus.com/news/9248495/why-avantor-avtr-stock-is-falling-today-wells-fargo-underweight-rating"
-    }
-   ]
-  },
-  "BRKR": {
+  "CRL": {
    "verdict": "CAUTION",
    "cause": "unclear",
-   "why": "Fell 3.3% Dec 8 below its 50-day average with no company-specific cause reported. Wells Fargo initiated Equal-Weight ($65 PT) Dec 9, the same day it initiated AVTR. Health care was weak, but the sector link is not confirmed.",
-   "sentiment": -0.09,
-   "sent_conf": 0.95,
-   "bull": "No company damage found, and Q3 showed accelerating revenue and bookings. Wells Fargo's neutral init has a $65 target above the price.",
-   "bear": "Cause of the slide is unexplained. Short interest is 12% of float, and the August guidance cut shows fragility in demand.",
-   "catalysts": "Ex-dividend Dec 21 ($0.05), outside the hold window. None found within 7 trading days.",
-   "flags": [
-    "cause unclear",
-    "short 12% of float"
-   ],
+   "why": "Announced a $1B 0.50% convertible note offering (Dec 8) to fund the purchase of Frontage's bioanalysis/DMPK operations, on an already leveraged balance sheet. The Dec 10 market selloff added pressure. Wells Fargo initiated Overweight ($420) Dec 9. rvol 0.83.",
+   "sentiment": 0.15,
+   "sent_conf": 1.0,
+   "bull": "Wells Fargo initiated at Overweight with a $420 target; 15 of 18 ratings are buy; light volume suggests no panic selling.",
+   "bear": "An equity-linked $1B convertible plus acquisition and leverage risk is a company-specific overhang that can cap the bounce.",
+   "catalysts": "none found",
+   "flags": ["convertible offering", "debt-funded acquisition"],
    "sources": [
-    {
-     "title": "Bruker (BRKR) Stock Trades Down, Here Is Why - StockStory",
-     "url": "https://stockstory.org/us/stocks/nasdaq/brkr/news/why-up-down/bruker-brkr-stock-trades-down-here-is-why"
-    }
+    {"title": "Charles River Laboratories (CRL) Lines Up $1 Billion In Convertible Notes", "url": "https://finance.yahoo.com/healthcare/articles/charles-river-laboratories-crl-lines-151516666.html"}
    ]
   },
-  "COLM": {
+  "ELF": {
    "verdict": "CONFIRM",
    "cause": "macro",
-   "why": "Fell ~5.1% Dec 7 amid a broad selloff (S&P -1.1%, consumer discretionary -2.1%). No company announcement, analyst action or filing found. Apparel peers RL, LEVI, VFC and PVH also fell.",
-   "sentiment": 0.14,
-   "sent_conf": 0.8,
-   "bull": "Macro-driven drop with no company news. FY26 outlook was raised in Q3, and Ladenburg initiated Buy ($86 PT) Dec 1.",
-   "bear": "Fell more than all apparel peers. Short interest ~15.7% of float, and the implied move of ~9.2% shows high volatility.",
-   "catalysts": "US CPI Dec 10. Next earnings est. Feb 4, 2027.",
-   "flags": [
-    "CPI today",
-    "short 15.7% of float"
-   ],
+   "why": "Fell 7.31% to $113.69 on Dec 10 as the S&P 500 dropped 2.91%; Zacks cites no company-specific cause. Jefferies said the same day that new launches signal a pickup in sales growth. rvol 0.99.",
+   "sentiment": 0.22,
+   "sent_conf": 0.95,
+   "bull": "Market-driven drop on normal volume; Jefferies is positive and the company recently raised its full-year outlook.",
+   "bear": "High-beta name; consensus sees next-quarter EPS down about 35% y/y, and a further market slide could keep it under pressure.",
+   "catalysts": "none found",
+   "flags": ["high beta"],
    "sources": [
-    {
-     "title": "Columbia Sportswear (COLM) Stock Is Down 5.1% Today Amid Broad Market Selloff",
-     "url": "https://www.gurufocus.com/news/9242887/columbia-sportswear-colm-stock-is-down-51-today-amid-broad-market-selloff"
-    }
+    {"title": "Here's Why e.l.f. Beauty (ELF) Fell More Than Broader Market", "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-e-l-f-214503233.html"}
    ]
   },
-  "VFC": {
+  "ROIV": {
    "verdict": "CAUTION",
    "cause": "unclear",
-   "why": "7-day losing streak (-16.5%) through Dec 8. The S&P fell only 0.5% over that span, and Trefis says the market explains little. No company news found. It was part of the Dec 7 apparel selloff (-2.5%).",
-   "sentiment": -0.13,
-   "sent_conf": 0.9,
-   "bull": "No company damage found. Shares rebounded ~1.7% Dec 9, and apparel peers fell together on Dec 7's macro selloff.",
-   "bear": "The decline far exceeds the market's with no explanation. Weak fundamentals: revenue shrinking, 7.1% operating margin, and a recent loss quarter.",
-   "catalysts": "US CPI Dec 10. Next earnings est. Jan 27, 2027.",
-   "flags": [
-    "unexplained 7-day streak",
-    "weak fundamentals"
-   ],
-   "sources": [
-    {
-     "title": "VF Stock Extends A 7-Day Losing Streak To A 17% Loss",
-     "url": "https://www.trefis.com/stock/vfc/articles/632310/vf-stock-extends-a-7-day-losing-streak-to-a-17-loss/2026-12-09"
-    },
-    {
-     "title": "Columbia Sportswear (COLM) Stock Is Down 5.1% Today Amid Broad Market Selloff",
-     "url": "https://www.gurufocus.com/news/9242887/columbia-sportswear-colm-stock-is-down-51-today-amid-broad-market-selloff"
-    }
-   ]
-  },
-  "ANF": {
-   "verdict": "VETO",
-   "cause": "company",
-   "why": "Jefferies downgraded ANF to Hold on Nov 30, a company-specific call after the rally. Shares fell 4.8% Dec 3 from near the 52-week high with no other cause found. Insiders filed Form 144 sales Dec 5.",
-   "sentiment": -0.05,
-   "sent_conf": 1.0,
-   "bull": "Strong Q3 and raised guidance. Stock still up ~79% over the year, with no guidance cut or fundamental miss.",
-   "bear": "A company-specific downgrade within 14 days plus insider selling after a big run. The drop looks like de-rating from a peak, not sector fear.",
-   "catalysts": "none found",
-   "flags": [
-    "Jefferies downgrade to Hold 2026-11-30",
-    "insider selling",
-    "short 16.5% of float"
-   ],
-   "sources": [
-    {
-     "title": "Abercrombie & Fitch Co (ANF) Shares Fall 4.8% -- What GF Score of 78 Tells Investors",
-     "url": "https://www.gurufocus.com/news/9238932/abercrombie-fitch-co-anf-shares-fall-48-what-gf-score-of-78-tells-investors"
-    }
-   ]
-  },
-  "APA": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "research unavailable",
-   "bull": "Search snippets point to oil-driven weakness (Dec 3 crude inventory build), with no company damage found.",
-   "bear": "December sources could not be opened to verify. Oil remains volatile on Iran/Hormuz headlines and inventory data.",
-   "catalysts": "none found",
-   "flags": [
-    "research unavailable",
-    "oil-sensitive"
-   ],
+   "why": "Research limited (sources blocked). The drop followed the Dec 9 investor day with preliminary PHactor data, after the stock had doubled. The market's reading of the data is unverified. Jefferies is positive; S&P 500 inclusion was announced Dec 4.",
+   "bull": "Pending S&P 500 inclusion may bring index buying; Jefferies' confidence rose after the investor day; $4.2B cash.",
+   "bear": "This may be a sell-the-news reaction to the trial data after a doubling, which is company-specific and could extend.",
+   "catalysts": "S&P 500 inclusion (quarterly rebalance; exact date not verified)",
+   "flags": ["post-data selloff possible", "research limited"],
    "sources": []
+  },
+  "APD": {
+   "verdict": "CAUTION",
+   "cause": "company",
+   "why": "On Dec 5 the CEO said 2027 EPS growth would be 5-8%, below the high-single-digit goal, citing flat affiliate income, higher tax and interest. CFO Schaeffer is leaving by mutual agreement; Ben Hussa starts Jan 1, 2027. Not a cut, but company-specific.",
+   "sentiment": 0.3,
+   "sent_conf": 0.9,
+   "bull": "The 2027 guide was reiterated, not cut; core operating income is guided up 9-12%; low short interest (2%).",
+   "bear": "Slower growth outlook and CFO turnover are company-specific reasons for the rerating, not just market fear.",
+   "catalysts": "none found",
+   "flags": ["CFO exit", "slower 2027 growth"],
+   "sources": [
+    {"title": "Air Products and Chemicals Sees 2027 Earnings Growth Slow Despite Strong Core Business", "url": "https://www.marketbeat.com/instant-alerts/event-air-products-and-chemicals-sees-2027-earnings-growth-slow-despite-strong-core-business-2026-12-05/"},
+    {"title": "What Air Products and Chemicals' CFO Change Means For Shareholders", "url": "https://finance.yahoo.com/markets/stocks/articles/air-products-chemicals-cfo-change-060938576.html"}
+   ]
+  },
+  "AVTR": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "Wells Fargo initiated at Underweight ($12 target) Dec 9 as part of a sector coverage launch (it initiated CRL Overweight). Two analysts cut quarter estimates in 60 days. No company news found; VIX up 26.5% Dec 9.",
+   "sentiment": -0.35,
+   "sent_conf": 1.0,
+   "bull": "No new company damage found; the drop coincides with a broad selloff and a sector-wide coverage launch.",
+   "bear": "A fresh Underweight, falling estimates and only 2 buy ratings out of 16 leave little support for a bounce.",
+   "catalysts": "none found",
+   "flags": ["new Underweight initiation", "estimate cuts"],
+   "sources": [
+    {"title": "Do Options Traders Know Something About Avantor Stock We Don't?", "url": "https://finance.yahoo.com/markets/options/articles/options-traders-know-something-avantor-142300650.html"}
+   ]
+  },
+  "FDX": {
+   "verdict": "CONFIRM",
+   "cause": "macro",
+   "why": "Selloff in a broad down market; BofA (Dec 10) flagged likely Q4 domestic margin pressure. JPMorgan (Dec 10) and Stifel (Dec 8) raised targets while keeping Overweight/Buy. No guidance cut or downgrade found. Earnings 37 days out.",
+   "sentiment": 0.03,
+   "sent_conf": 0.8,
+   "bull": "JPMorgan and Stifel raised price targets this week; 22 of 29 ratings are buy; earnings are outside the hold window.",
+   "bear": "BofA sees Q4 domestic margin pressure from costs, an ongoing fundamental worry that could weigh on any bounce.",
+   "catalysts": "none found",
+   "flags": ["BofA margin warning"],
+   "sources": [
+    {"title": "FedEx Likely to See Cost Pressures on Fourth-Quarter Domestic Margin, BofA Says", "url": "https://finance.yahoo.com/markets/stocks/articles/fedex-likely-see-cost-pressures-184904699.html"}
+   ]
+  },
+  "ALSN": {
+   "verdict": "CONFIRM",
+   "cause": "macro",
+   "why": "Shares were about $129.6 on Dec 9, then a 5.1% drop to $123.01 shown on the Dec 10 page, with no company news found. Q3 (Nov 2) raised guidance for the second straight quarter; defense order over $250M. rvol 0.91.",
+   "sentiment": 0.31,
+   "sent_conf": 0.95,
+   "bull": "Guidance was raised twice in a row with strong cash flow; the drop came on normal volume during a market selloff.",
+   "bear": "Cyclical truck exposure, and Zacks notes estimates have been trending down; options imply about a 6.7% move.",
+   "catalysts": "none found",
+   "flags": [],
+   "sources": [
+    {"title": "Allison Transmission: 3 Key Takeaways for Long-Term Investors", "url": "https://www.fool.com/earnings/takeaways/2026/12/10/allison-transmission-3-key-takeaways-for-long-term-investors/"}
+   ]
+  },
+  "HPQ": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No dated cause found for the drop; recent news is AI product launches (Amplify) and a board appointment. Memory-cost pressure on PC margins is an ongoing industry issue. Short interest is 10.9% and ratings are weak (1 buy, 7 sell).",
+   "sentiment": 0.17,
+   "sent_conf": 1.0,
+   "bull": "No company damage found; Argus and Citi raised targets in late November; high short interest could fuel a squeeze.",
+   "bear": "Memory costs keep squeezing margins; 7 sell ratings and 10.9% short interest show bears are entrenched.",
+   "catalysts": "none found",
+   "flags": ["high short interest", "memory cost headwind"],
+   "sources": [
+    {"title": "What Is HP (HPQ) Telling Investors With Its Broad New Enterprise AI Push?", "url": "https://finance.yahoo.com/technology/ai/articles/hp-hpq-telling-investors-broad-111706468.html"}
+   ]
+  },
+  "BEN": {
+   "verdict": "CONFIRM",
+   "cause": "macro",
+   "why": "November AUM fell 1.1% to $1.78T, mainly on market moves, with about $1B of long-term net inflows. On Dec 10 it consolidated fixed income into a $525B platform; no charges reported. Asset managers track the market selloff.",
+   "sentiment": 0.13,
+   "sent_conf": 0.77,
+   "bull": "Positive net inflows and no company damage; a market-driven drop in a market-sensitive stock should rebound with the tape.",
+   "bear": "Fee cuts, tight dividend coverage and integration demands; a weaker market keeps reducing AUM.",
+   "catalysts": "none found",
+   "flags": ["market beta"],
+   "sources": [
+    {"title": "Fixed Income Overhaul Could Be A Big Moment For Franklin Templeton Stock", "url": "https://finance.yahoo.com/markets/stocks/articles/fixed-income-overhaul-could-big-201145974.html"},
+    {"title": "Franklin's November AUM Falls 1.1%: Can Strong Inflows Aid Growth?", "url": "https://finance.yahoo.com/markets/stocks/articles/franklins-november-aum-falls-1-162800197.html"}
+   ]
+  },
+  "VNT": {
+   "verdict": "CONFIRM",
+   "cause": "macro",
+   "why": "Closed at a 2026 high on Dec 4, then fell during the broad selloff with no company news found. KeyBanc raised its target to $50 (Overweight) Dec 2; Zacks Rank #2 with positive estimate revisions. rvol 0.96.",
+   "sentiment": 0.0,
+   "sent_conf": 0.0,
+   "bull": "Pullback from a yearly high on normal volume, with rising estimates and a fresh KeyBanc target raise.",
+   "bear": "No stories in the last 3 days to confirm the cause; after a strong run it may just be profit-taking.",
+   "catalysts": "none found",
+   "flags": ["no recent news"],
+   "sources": [
+    {"title": "VNT or TT: Which Is the Better Value Stock Right Now?", "url": "https://finance.yahoo.com/markets/stocks/articles/vnt-tt-better-value-stock-154002882.html"}
+   ]
   }
  }
 }
