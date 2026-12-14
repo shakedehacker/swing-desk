@@ -776,5 +776,55 @@
   "stop": 12.43,
   "conf": 6.3,
   "verdict": null
+ },
+ {
+  "asof": "2026-12-11",
+  "t": "DOCU",
+  "tier": "solid",
+  "buy": 81.19,
+  "tgt": 83.63,
+  "stop": 71.99,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-11",
+  "t": "ELF",
+  "tier": "solid",
+  "buy": 114.31,
+  "tgt": 117.74,
+  "stop": 101.89,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-11",
+  "t": "MRNA",
+  "tier": "solid",
+  "buy": 236.07,
+  "tgt": 243.15,
+  "stop": 202.02,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-11",
+  "t": "BBY",
+  "tier": "solid",
+  "buy": 97.13,
+  "tgt": 100.04,
+  "stop": 89.93,
+  "conf": 6.3,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-11",
+  "t": "BEN",
+  "tier": "solid",
+  "buy": 31.87,
+  "tgt": 32.83,
+  "stop": 29.91,
+  "conf": 6.3,
+  "verdict": null
  }
 ]
