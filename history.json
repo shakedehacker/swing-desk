@@ -826,5 +826,55 @@
   "stop": 29.91,
   "conf": 6.3,
   "verdict": null
+ },
+ {
+  "asof": "2026-12-14",
+  "t": "CROX",
+  "tier": "solid",
+  "buy": 148.08,
+  "tgt": 152.52,
+  "stop": 136.38,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-14",
+  "t": "DOCU",
+  "tier": "solid",
+  "buy": 80.25,
+  "tgt": 82.65,
+  "stop": 70.81,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-14",
+  "t": "PAYC",
+  "tier": "solid",
+  "buy": 240.43,
+  "tgt": 247.64,
+  "stop": 220.39,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-14",
+  "t": "SN",
+  "tier": "solid",
+  "buy": 237.92,
+  "tgt": 245.06,
+  "stop": 218.05,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-14",
+  "t": "BBY",
+  "tier": "solid",
+  "buy": 95.25,
+  "tgt": 98.11,
+  "stop": 87.89,
+  "conf": 6.3,
+  "verdict": null
  }
 ]

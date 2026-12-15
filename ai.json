@@ -1,177 +1,243 @@
 {
- "asof": "2026-12-11",
+ "asof": "2026-12-14",
  "model": "Claude",
- "generated_utc": "2026-12-14T05:03:25.243612+00:00",
+ "generated_utc": "2026-12-15T05:04:52.423343+00:00",
  "note": {
-  "mood": "mixed",
+  "mood": "risk-off",
   "bullets": [
-   "Broad sector weakness last week: materials, utilities, industrials and software each fell roughly 4-6%.",
-   "S&P futures +0.5% and Nasdaq futures +0.3%; VIX 23.3 is down sharply, which suggests fear is easing.",
-   "Trump says the US could go on the offensive against Iran. Brent is $83.9 and the US 10Y yield is 4.88%, so oil and rates are the macro risks.",
-   "PPI is due Dec 15 and retail sales Dec 16. Several picks were hit by company-specific downgrades or insider selling, so vet each one."
+   "Broad market weakness reported: S&P 500 fell about 2.9% on Dec 10 (single source, unverified).",
+   "Software names remain pressured by AI-disruption fears; DOCU and PAYC drops fit the sector pattern.",
+   "Overnight futures, oil and yield data for Dec 15 could not be found; treat macro backdrop as uncertain.",
+   "Insider selling (SN) and unexplained drops in insurers and healthcare names warrant caution; most causes unverified."
   ]
  },
  "picks": {
+  "CROX": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No December cause found; rvol 0.9. Stock down ~4% in December. August report on offshore tax strategy (IRS risk) remains an overhang; Piper Overweight Dec 1.",
+   "sentiment": -0.1,
+   "sent_conf": 0.4,
+   "bull": "Piper Overweight PT $175, 67% win-rate setup, low rvol suggests no fresh company news.",
+   "bear": "Unexplained drop, unresolved tax-scrutiny overhang, rising input costs and HEYDUDE weakness.",
+   "catalysts": "none found",
+   "flags": [
+    "tax probe overhang"
+   ],
+   "sources": [
+    {
+     "title": "Crocs (CROX) fall coverage",
+     "url": "https://www.nasdaq.com/articles/crocs-crox-registers-bigger-fall-market-important-facts-note"
+    },
+    {
+     "title": "Crocs input costs",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/crocs-faces-rising-input-costs-160500200.html"
+    }
+   ]
+  },
   "DOCU": {
    "verdict": "CONFIRM",
    "cause": "sector",
-   "why": "Fell 7.2% on 0.8x volume with software down ~3.8% on the day. No company-specific news found. Dec 4 analyst moves were mostly price-target raises, not downgrades.",
-   "bull": "Low-volume sector-wide software selloff with no company news; 14-day analyst moves were target raises.",
-   "bear": "Cause not confirmed by a dated source; software multiples stay vulnerable to yields at 4.9% and AI-disruption fears.",
-   "catalysts": "Core PPI/PPI Dec 15, retail sales Dec 16 (macro)",
-   "flags": [
-    "no company news found"
-   ],
-   "sources": [],
-   "sentiment": 0,
-   "sent_conf": 0.4
-  },
-  "ELF": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Down 7.0% on 0.8x volume; staples sector weak (-3.6%). Search found no dated December catalyst. Earlier 2025-26 troubles were tariffs and slowing international sales.",
-   "bull": "Volume is light and staples are weak sector-wide, which fits a non-company drop; 12 buy ratings.",
-   "bear": "Cause unverified, with history of guidance misses and tariff margin pressure; 7.7% short interest.",
-   "catalysts": "Core PPI/PPI Dec 15, retail sales Dec 16 (macro)",
-   "flags": [
-    "cause unverified"
-   ],
-   "sources": []
-  },
-  "MRNA": {
-   "verdict": "VETO",
-   "cause": "company",
-   "why": "Deutsche Bank cut to Sell on Dec 3 with a $175 target, doubting cancer-vaccine upside after a ~950% run. Company-specific call, not sector-wide. Health sector is also down about 3%.",
-   "bull": "Biotech sector weakness and a heavy rally could give a sharp mean-reversion bounce.",
-   "bear": "A company-specific Sell downgrade on valuation with 4 sell ratings; implied exit move is 9.1%, so the stock is very volatile.",
+   "why": "Software names sold on AI-disruption fears; Q3 beat Dec 4 with analyst targets raised. rvol 0.8, no company damage found. Dated cause evidence thin.",
+   "sentiment": -0.1,
+   "sent_conf": 0.4,
+   "bull": "Q3 beat and raised targets; low rvol points to sector rotation, not company news.",
+   "bear": "Hold-heavy ratings (4/14/1), slow ~8% growth and AI-seat-licence worries cap the bounce.",
    "catalysts": "none found",
    "flags": [
-    "analyst downgrade",
-    "high volatility"
+    "thin evidence"
    ],
    "sources": [
     {
-     "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell",
-     "url": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside"
-    }
-   ],
-   "sentiment": -0.6,
-   "sent_conf": 0.8
-  },
-  "BBY": {
-   "verdict": "CAUTION",
-   "cause": "macro",
-   "why": "Fourth straight losing session into Dec 10 amid market selloff and worry that higher PC prices cut unit demand. No company event found. Retail sales data is due Dec 16, inside the hold.",
-   "bull": "Discretionary and market-wide weakness with normal volume; no company damage found.",
-   "bear": "Retail sales on Dec 16 and consumer-demand or PC-price worries could extend the slide; the cause is not fully confirmed.",
-   "catalysts": "Retail Sales Dec 16; PPI Dec 15",
-   "flags": [
-    "retail sales risk"
-   ],
-   "sources": [
+     "title": "DocuSign Q3 analyst targets",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-docu-stock-sees-fair-value-lift-after-q3-analyst-target-increases-042538192.html"
+    },
     {
-     "title": "Best Buy falls 1.67% as valuation debate meets market selloff",
-     "url": "https://journalarta.com/en/2026/12/11/best-buy-falls-1-67-as-valuation-debate-meets-market-selloff/"
+     "title": "DOCU drop coverage",
+     "url": "https://www.aaii.com/investingideas/article/570121-why-docusign-inc8217s-docu-stock-is-down-564"
     }
-   ],
-   "sentiment": -0.3,
-   "sent_conf": 0.5
+   ]
   },
-  "BEN": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Financials are down about 3.8%, but no dated December cause was found. Coverage points to Western Asset outflows as a recurring pressure, with the date unconfirmed. Volume is 1.4x.",
-   "bull": "Financials-wide weakness and light volume suggest a sector move; the stock is only about 11% off its August high.",
-   "bear": "Western Asset outflows are a company-specific overhang; no dated catalyst was found.",
-   "catalysts": "Core PPI/PPI Dec 15, retail sales Dec 16 (macro)",
-   "flags": [
-    "cause unverified"
-   ],
-   "sources": []
-  },
-  "AVTR": {
-   "verdict": "VETO",
-   "cause": "company",
-   "why": "Wells Fargo initiated at Underweight on Dec 9. Shares fell 4.4% on Dec 8 after investor-day disappointment, and Barclays is also Underweight. Company-specific negatives.",
-   "bull": "Stock is already near lows after a 40%+ decline over the year, and a short-covering bounce is possible.",
-   "bear": "A new Underweight initiation plus an investor-day letdown; only 2 buy ratings and a cautious analyst consensus.",
-   "catalysts": "none found",
-   "flags": [
-    "Underweight initiation",
-    "investor day letdown"
-   ],
-   "sources": [
-    {
-     "title": "Why Avantor (AVTR) Stock Is Down Today",
-     "url": "https://www.quiverquant.com/news/Why+Avantor+%28AVTR%29+Stock+Is+Down+Today"
-    }
-   ],
-   "sentiment": -0.6,
-   "sent_conf": 0.8
-  },
-  "JHX": {
-   "verdict": "CAUTION",
-   "cause": "unclear",
-   "why": "Down 8.7% with no December catalyst found. Materials is the weak sector (-5.2%) and rising yields have hit this stock before. The company has a record of weak guidance in 2026.",
-   "bull": "Materials sector and yield-driven selling are plausible causes, and all 10 analysts rate it Buy.",
-   "bear": "The company has repeated guidance cuts and volume warnings; the cause is unverified.",
-   "catalysts": "none found",
-   "flags": [
-    "cause unverified",
-    "weak guidance history"
-   ],
-   "sources": []
-  },
-  "NUE": {
-   "verdict": "CAUTION",
+  "PAYC": {
+   "verdict": "CONFIRM",
    "cause": "sector",
-   "why": "Down 8.3% on normal volume as materials fell about 5%; no company damage found. Nucor usually issues Q4 guidance in mid-December, which falls inside the hold window.",
-   "bull": "Sector-wide materials drop with normal volume, 16 buy ratings and low 2.6% short interest.",
-   "bear": "Q4 earnings guidance is typically released mid-December and has missed consensus in past years.",
-   "catalysts": "Q4 guidance expected mid-Dec (historical pattern, unconfirmed)",
+   "why": "No company news found; rvol 0.7 and no rating changes. Drop fits the software-sector AI-fear selloff; only undated coverage supports it.",
+   "sentiment": -0.1,
+   "sent_conf": 0.3,
+   "bull": "Low volume, no analyst action, oversold in a sector-wide software selloff.",
+   "bear": "Slowing growth and soft labor market are long-standing; cause is not directly confirmed by dated news.",
+   "catalysts": "none found",
    "flags": [
-    "guidance risk"
+    "thin evidence"
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Paycom automation",
+     "url": "https://www.marketbeat.com/instant-alerts/event-paycom-software-bets-on-payroll-automation-not-ai-for-ais-sake-2026-12-11/"
+    },
+    {
+     "title": "PAYC underperforming Nasdaq",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/paycom-software-stock-underperforming-nasdaq-133023718.html"
+    }
+   ]
   },
   "SN": {
    "verdict": "CAUTION",
    "cause": "company",
-   "why": "Fell 6.6% from the Dec 7 record close over Dec 8-10 as CEO Barrocas sold 750k shares (~$190M, a 10b5-1 plan, 46% of his direct stake). Q3 results raised guidance. The stock is at 34x forward earnings.",
-   "bull": "Guidance was raised in November, all 15 analysts are bullish, and the sale was pre-planned under 10b5-1.",
-   "bear": "Heavy CEO selling, negative free cash flow, inventory up 42%, and a rich valuation with 11.7% short interest.",
+   "why": "Fell 6.6% Dec 8-10 from record $264 as CEO sold 750k shares (~$190M, 10b5-1) and CCO sold. Fundamentals fine (raised guide); inventory +42%, negative FCF.",
+   "sentiment": -0.4,
+   "sent_conf": 0.8,
+   "bull": "Raised 2026 guide, 15 buy ratings, BTIG Buy Dec 14; sales under a prearranged 10b5-1 plan.",
+   "bear": "Heavy insider selling, 34x forward P/E, inventory up 42.5% and negative FCF into holiday quarter.",
    "catalysts": "none found",
    "flags": [
     "insider selling",
-    "high short interest"
+    "high valuation"
    ],
    "sources": [
     {
-     "title": "SharkNinja's CEO Just Sold $190 Million of Stock in 3 Days",
+     "title": "SharkNinja CEO sold $190M",
      "url": "https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/"
     }
-   ],
-   "sentiment": -0.4,
-   "sent_conf": 0.8
+   ]
   },
-  "UPS": {
-   "verdict": "VETO",
-   "cause": "company",
-   "why": "JPMorgan downgraded to Underweight on Dec 10 (target $102 from $112) on higher labor costs from the Teamsters contract. This is a company-specific downgrade, not a sector call.",
-   "bull": "The stock is up 14% over the year and estimates have been edging up, so some commentators call the downgrade too harsh.",
-   "bear": "A fundamental downgrade aimed only at UPS, with labor-cost concerns running into 2027-28.",
+  "BBY": {
+   "verdict": "CONFIRM",
+   "cause": "macro",
+   "why": "Four straight down sessions during a broad market retreat (S&P reportedly -2.9% Dec 10, single source). Q3 beat, outlook raised; concern is PC price/demand.",
+   "sentiment": -0.2,
+   "sent_conf": 0.6,
+   "bull": "Raised FY27 outlook, revenue +5.8%, falling with the market rather than on company news.",
+   "bear": "Computing units down mid-teens, narrower international margin, forward P/E above peers.",
    "catalysts": "none found",
    "flags": [
-    "fundamental downgrade"
+    "single-source market data"
    ],
    "sources": [
     {
-     "title": "UPS Is Up 14% in a Year. J.P. Morgan Says That's Enough",
-     "url": "https://www.tikr.com/blog/ups-is-up-14-in-a-year-j-p-morgan-says-thats-enough"
+     "title": "Best Buy falls as market sells off",
+     "url": "https://journalarta.com/en/2026/12/11/best-buy-falls-1-67-as-valuation-debate-meets-market-selloff/"
+    },
+    {
+     "title": "Best Buy domestic growth",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/best-buys-domestic-growth-gets-lift-computing-mobile-demand-142200133.html"
     }
+   ]
+  },
+  "CHE": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No December cause found; rvol 0.8 and no rating changes. Recent earnings beat; presenting at BofA conference. Healthcare sector driver not identified.",
+   "sentiment": 0.0,
+   "sent_conf": 0.3,
+   "bull": "Recent earnings beat, stock rose 5.6% after earnings; low rvol.",
+   "bear": "Cause unknown; history of sharp drops on margin guidance (Feb 2026).",
+   "catalysts": "BofA Virtual Home Care Conference presentation",
+   "flags": [
+    "cause unknown"
    ],
-   "sentiment": -0.5,
-   "sent_conf": 0.8
+   "sources": [
+    {
+     "title": "Chemed to present at BofA",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chemed-corporation-present-bofa-securities-2026-virtual-home-care-conference-140000022.html"
+    },
+    {
+     "title": "Chemed earnings beat",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-beat-just-shift-150915307.html"
+    }
+   ]
+  },
+  "THG": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No cause found for -6.8% drop; rvol 1.7 mildly elevated. Recent dividend raise to $1.05; P&C insurers may be under sector pressure but unconfirmed.",
+   "sentiment": 0.0,
+   "sent_conf": 0.3,
+   "bull": "Dividend hike, earnings-driven gains, low short interest (2.8%).",
+   "bear": "Elevated volume without explanation; P&C group weakness not verified.",
+   "catalysts": "none found",
+   "flags": [
+    "cause unknown"
+   ],
+   "sources": [
+    {
+     "title": "Hanover raises dividend",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hanover-insurance-group-inc-increases-135000559.html"
+    },
+    {
+     "title": "Hanover 3 takeaways",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/29/hanover-insurance-group-3-key-takeaways-for-long-term-investors/"
+    }
+   ]
+  },
+  "FTV": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No December news found. Truist Hold (Dec 14) and JPMorgan Underweight (Dec 7) keep analyst tone negative; ratings 4/10/2. Cause unconfirmed.",
+   "sentiment": -0.2,
+   "sent_conf": 0.3,
+   "bull": "Industrial tech name with AI power-demand angle; low rvol 1.0 shows no panic.",
+   "bear": "JPM Underweight and Truist Hold signal fundamental skepticism; ratings skew hold/sell.",
+   "catalysts": "none found",
+   "flags": [
+    "analyst skepticism"
+   ],
+   "sources": [
+    {
+     "title": "Fortive valuation, AI power",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-fortive-ftv-look-fairly-valued-ai-power-needs-grow-151045414.html"
+    },
+    {
+     "title": "Fortive takeaways",
+     "url": "https://www.fool.com/earnings/takeaways/2026/11/17/fortive-3-key-takeaways-for-long-term-investors/"
+    }
+   ]
+  },
+  "RVTY": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No dated cause found; rvol 0.8. Wells Fargo initiated Equal-Weight Dec 9. Earlier raised margin outlook; life-science tools sector moves not verified.",
+   "sentiment": 0.0,
+   "sent_conf": 0.3,
+   "bull": "Raised margin outlook and earnings strength; no company-specific damage found.",
+   "bear": "Wells Fargo Equal-Weight initiation, 2-3% organic growth outlook, cause of drop unknown.",
+   "catalysts": "none found",
+   "flags": [
+    "cause unknown"
+   ],
+   "sources": [
+    {
+     "title": "Revvity raised margin outlook",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/did-raised-margin-outlook-just-shift-revvity-rvty-investment-narrative-080737373.html"
+    },
+    {
+     "title": "Revvity strong earnings",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/revvity-rvty-strong-earnings-higher-guidance-reinforce-sycamore-s-bullish-thesis-153859633.html"
+    }
+   ]
+  },
+  "ALL": {
+   "verdict": "CAUTION",
+   "cause": "unclear",
+   "why": "No December cause found; rvol 0.9. Barclays Underweight Dec 3, Cantor upgrade Dec 7; website outages reported. P&C sector pressure unverified.",
+   "sentiment": -0.2,
+   "sent_conf": 0.4,
+   "bull": "Cantor upgrade to Overweight Dec 7; low volume and low short interest (0.04%).",
+   "bear": "Barclays Underweight, ongoing website outages and agent complaints, ratings 11/10/4.",
+   "catalysts": "none found",
+   "flags": [
+    "website outages"
+   ],
+   "sources": [
+    {
+     "title": "Allstate website down again",
+     "url": "https://finance.yahoo.com/technology/articles/allstate-website-down-again-while-191810120.html"
+    },
+    {
+     "title": "What Allstate holders bought into",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-holders-bought-011100747.html"
+    }
+   ]
   }
  }
 }
