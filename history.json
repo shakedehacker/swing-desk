@@ -876,5 +876,55 @@
   "stop": 87.89,
   "conf": 6.3,
   "verdict": null
+ },
+ {
+  "asof": "2026-12-16",
+  "t": "ROIV",
+  "tier": "solid",
+  "buy": 42.3,
+  "tgt": 43.57,
+  "stop": 39.15,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-16",
+  "t": "SAIC",
+  "tier": "solid",
+  "buy": 148.79,
+  "tgt": 153.25,
+  "stop": 134.67,
+  "conf": 7.6,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-16",
+  "t": "H",
+  "tier": "solid",
+  "buy": 180.86,
+  "tgt": 186.29,
+  "stop": 170.93,
+  "conf": 6.3,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-16",
+  "t": "HST",
+  "tier": "solid",
+  "buy": 23.67,
+  "tgt": 24.38,
+  "stop": 22.61,
+  "conf": 6.3,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-16",
+  "t": "PK",
+  "tier": "solid",
+  "buy": 15.79,
+  "tgt": 16.27,
+  "stop": 14.88,
+  "conf": 6.3,
+  "verdict": null
  }
 ]
