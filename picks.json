@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-16",
+ "asof": "2026-12-17",
  "momentum": [
   {
    "t": "MRNA",
@@ -7,39 +7,39 @@
    "gain": 58.38551844742818,
    "buy": 225.2466018676758,
    "stop": 123.5185546875,
-   "exit": "2027-01-14"
+   "exit": "2027-01-15"
   },
   {
    "t": "PTC",
-   "c": 196.49000549316406,
-   "gain": 46.422197656021225,
-   "buy": 200.41980560302736,
-   "stop": 192.4785635811942,
-   "exit": "2027-01-14"
-  },
-  {
-   "t": "CBOE",
-   "c": 363.54998779296875,
-   "gain": 43.93069636539062,
-   "buy": 370.82098754882816,
-   "stop": 301.510009765625,
-   "exit": "2027-01-14"
-  },
-  {
-   "t": "IDXX",
-   "c": 699.0700073242188,
-   "gain": 42.052984342267806,
-   "buy": 713.0514074707031,
-   "stop": 601.3600638253348,
-   "exit": "2027-01-14"
+   "c": 196.69000244140625,
+   "gain": 44.36676249681803,
+   "buy": 200.62380249023437,
+   "stop": 192.92284284319197,
+   "exit": "2027-01-15"
   },
   {
    "t": "BIIB",
-   "c": 298.8599853515625,
-   "gain": 37.93653945993849,
-   "buy": 304.8371850585938,
-   "stop": 224.62711225237166,
-   "exit": "2027-01-14"
+   "c": 296.5199890136719,
+   "gain": 39.86543093369343,
+   "buy": 302.4503887939453,
+   "stop": 221.32710702078683,
+   "exit": "2027-01-15"
+  },
+  {
+   "t": "IDXX",
+   "c": 706.9000244140625,
+   "gain": 38.295716856517046,
+   "buy": 721.0380249023438,
+   "stop": 605.9114990234375,
+   "exit": "2027-01-15"
+  },
+  {
+   "t": "CBOE",
+   "c": 364.2200012207031,
+   "gain": 36.91270491381575,
+   "buy": 371.5044012451172,
+   "stop": 302.7628740583147,
+   "exit": "2027-01-15"
   }
  ],
  "picks": [
@@ -52,14 +52,14 @@
    "buy": 42.30232402551061,
    "tgt": 43.57139374627593,
    "stop": 39.15232467945871,
-   "days": 2,
-   "conf": 7.620266120777889,
+   "days": 3,
+   "conf": 4.969696969696969,
    "s": {
-    "n": 977,
-    "win": 67.86079836233367,
-    "avg": 0.6527542825167739,
-    "days": 2,
-    "lose": -4.948960067412572
+    "n": 968,
+    "win": 65.9090909090909,
+    "avg": 0.4181549406674671,
+    "days": 3,
+    "lose": -5.366521046037058
    },
    "ed": null,
    "name": "Roivant Sciences Ltd.",
@@ -84,8 +84,8 @@
       "date": "2026-12-11"
      }
     ],
-    "iv": 0.6814607049560547,
-    "imove": 6.070934477369047
+    "iv": 0.6961700305175782,
+    "imove": 7.595837765253617
    },
    "news": [
     [
@@ -125,28 +125,28 @@
      "Mon, 30 Nov 2026 17:25:03 +0000"
     ],
     [
-     "Roivant Sciences Stock Price Forecast. Should You Buy ROIV? - StockInvest.us",
-     "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OWHhTVzM5TFRCeHBsLUw5cFgwLXJYUFgzTEYtSFNnTDlpLTd1T1VhbHdDeDBVS3hpYWttQVIzUmRGU25QX0Jnbw?oc=5",
-     "StockInvest.us",
-     "Fri, 11 Dec 2026 22:19:11 GMT"
-    ],
-    [
      "Roivant Sciences Ltd. (ROIV) Stock Forecasts - Yahoo Finance",
      "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEtKMEMzem5lRWJJdXNNejNOWDRsWEVCUHdod01uMC1DcTFxeVBjbFN2c3NlbU5QX3Qxc0tEVm82NDZQQkdkbFdOWDc2LVd2blpwQlFGVEVORmY5OGU3Rk9KY1hwbTI4bUFMUTZyc3VhNkdyZGdFVk4wYm10U1lIa0xaRnZ3bWZmeEhoc01ERQ?oc=5",
      "Yahoo Finance",
      "Wed, 16 Dec 2026 22:53:51 GMT"
     ],
     [
-     "Roivant Sciences Ltd. (ROIV) Analyst/Investor Day - Slideshow (ROIV) 2026-12-10 - Seeking Alpha",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxQbDBfV3ZGTVo2TV9yMjFndURwTkpZQkxFTkRxWmd1MTZlaUFKZTBDeEo3TXIxdHY4TTRwREV0X2ZhNjdDTGNDbHlpamRRMGJzWGk5M2dHbzBiUVlvd3FrMzZZWkQ2ZHJkWUFfM1o3SWtKc0ZEV2hWVGtGbjlRNElhVmlsSVRyUmpFUFB5QzlQNjZzWTFxcjBrSGw0dlpVdw?oc=5",
-     "Seeking Alpha",
-     "Thu, 10 Dec 2026 15:36:07 GMT"
-    ],
-    [
      "Roivant Sciences Ltd. (ROIV) Stock Forecasts - Yahoo! Finance Canada",
      "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmZ3R0xDSG9pTGhxblBlV24tajctb2NJX2s4cHpGUWhENmRyaGVKVWNjbVViM1k1MHgxemh6WjFmMWQtektrZXZwekRjNmlYdGlZTEdiN01nUHl2NkR3RjZmUHh0d2dUckRkVGlhRFR4MThGaUJlV1U5TXdRa1ZqempLckN0U1N5WF9vZWJYZTgyZTA?oc=5",
      "Yahoo! Finance Canada",
      "Tue, 15 Dec 2026 08:07:13 GMT"
+    ],
+    [
+     "Roivant Sciences Ltd.(NasdaqGS: ROIV) dropped from Russell 2500 Value Benchmark - marketscreener.com",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcjNWLWthWERyVzVubjRMT0MyLTY0RWphRlRJUlJZRUN2emV4SXEzdTc2OWN4RlNIR3VuWHgzMUtrenlsbUZReVZzdm5QV2dZX2NGU1NGMTdQazBkSGNuUGlyalNnTEJXLWlYX0pnYjBPYXNQMHVRdUZITFAtMHEta0tVQ2lCVmpQZGFqR3ZWRmtjN2dFZi00SVhYVXQ5elVJOXFWZzl2bElCTThlM0pyZGF4ZjZycVZqOUJRZm5aMUZuUXhGclFLVA?oc=5",
+     "marketscreener.com",
+     "Mon, 14 Dec 2026 09:08:05 GMT"
+    ],
+    [
+     "Roivant\u2019s Sukhatme Sells 888,409 Shares to Cover Taxes - StockTitan",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWhkbEV1S1RVR3BmSUxPRkVGUHotbGtBWWVPX1FNWWxuNl9ueThTX1FmY0tQVnJxWWpyWkhWNEpwekw4S0VEMlJQalcwaXNlRTZqSzZUMWZoR1BSdUNaOXpsSUsyN0xHU3V6dGxBSUUtYTlmUG9fY1ZvUmYyV0RWN1hOZkk2NXV5VTNpUUotZ2FGdzRTYnR0N25NRWdPUkZQQWh0MTBYUTlWRjdGTlJIYUVOQ2M?oc=5",
+     "StockTitan",
+     "Thu, 17 Dec 2026 01:42:00 GMT"
     ]
    ]
   },
@@ -159,14 +159,14 @@
    "buy": 148.78650396857824,
    "tgt": 153.2500990876356,
    "stop": 134.67078785180928,
-   "days": 2,
-   "conf": 7.620266120777889,
+   "days": 3,
+   "conf": 0.0,
    "s": {
-    "n": 977,
-    "win": 67.86079836233367,
-    "avg": 0.6527542825167739,
-    "days": 2,
-    "lose": -4.948960067412572
+    "n": 968,
+    "win": 65.9090909090909,
+    "avg": 0.4181549406674671,
+    "days": 3,
+    "lose": -5.366521046037058
    },
    "ed": null,
    "name": "Science Applications Internatio",
@@ -215,8 +215,8 @@
       "date": "2026-12-04"
      }
     ],
-    "iv": 0.4522759851074219,
-    "imove": 4.029194715565825
+    "iv": 0.43387406951904295,
+    "imove": 4.7339542039274916
    },
    "news": [
     [
@@ -256,10 +256,16 @@
      "Thu, 03 Dec 2026 22:05:59 +0000"
     ],
     [
-     "Science Applications Internatio (SAIC) Stock Forecasts - Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFhNZkVYVGl0X2huaVFjTHRLekh6NWNtMFhIemc4WXRfMUpGOGVmV0MzRi1KZUQwOVdjVFA1S19NRDFMQUo4T205WTcwd1BQQ01BeFZqRVdaR19uLVZwM21WbFVnLVprTFhlRU1ZbTRtTnhoVFQwMl9KWnRmV0gyR2NNckRmTzJFSlRTTjJ5TQ?oc=5",
-     "Yahoo Finance",
-     "Wed, 16 Dec 2026 21:55:11 GMT"
+     "Science Applications International Corporation (SAIC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UanItdHVibVFXeThVdnZCNEZYc3Bma2tIQnZPTVZYYTlQQUNsbG1oeW45QVJLSWM4a0wxM0VVRnBHLUhMSXMzQlhQdHh0Mi1oamc?oc=5",
+     "Yahoo! Finance Canada",
+     "Wed, 16 Dec 2026 16:24:33 GMT"
+    ],
+    [
+     "Science Applications International Corporation Common Stock (SAIC) Stock Price and Data - Business Insider",
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yU3FLRkFzZVV3ckFuOW1sSzIwQy1CZV9CcC1XWmV5SllrT2x3ZDViWkQ5azdLMm1fQzNteGtDeUxVQWRDYlJfZkp2YXc4OWh4VlpPdkktN0VfX3ZUdjNXUE9lbDEzOUlB?oc=5",
+     "Business Insider",
+     "Sat, 12 Dec 2026 22:59:49 GMT"
     ],
     [
      "India's JSW Group to raise stake in joint venture with China's SAIC Motor - Reuters",
@@ -268,549 +274,10 @@
      "Fri, 11 Dec 2026 06:56:00 GMT"
     ],
     [
-     "SAIC Feb 2027 135.000 put (SAIC270219P00135000) stock price, news, quote and history - Yahoo Finance UK",
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaX0ZmcHVJRWxpSzhYSWVJN2h2NWZNcTY0MGRKdkRCWjFNTUZaTm9SR1ZVTEFxMVlTanMwZlVKYWFUWmd0RS1taUVBNFNxUGg0Q011ME9vbFliWUNUdVJ0dkdSeVI1dw?oc=5",
-     "Yahoo Finance UK",
-     "Wed, 16 Dec 2026 00:04:57 GMT"
-    ],
-    [
-     "SAIC270219P00095000 Interactive Stock Chart | SAIC Feb 2027 95.000 put Stock - Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iRXdOU0tVc3ZNSHN6bU9sbi1JZHJDY2lLRlBvUFBadU8tSXFwUzM5eVR2OXk0alhKMmFhVmU1ZnJDcnVKcmQ0eHFaQ3RNQnZQdGU5bTB3XzJVZWJIeGNfUw?oc=5",
+     "Science Applications Internatio (SAIC) Stock Forecasts - Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFhNZkVYVGl0X2huaVFjTHRLekh6NWNtMFhIemc4WXRfMUpGOGVmV0MzRi1KZUQwOVdjVFA1S19NRDFMQUo4T205WTcwd1BQQ01BeFZqRVdaR19uLVZwM21WbFVnLVprTFhlRU1ZbTRtTnhoVFQwMl9KWnRmV0gyR2NNckRmTzJFSlRTTjJ5TQ?oc=5",
      "Yahoo Finance",
-     "Mon, 14 Dec 2026 06:34:48 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "H",
-   "kind": "SIGNAL",
-   "rule": "solid",
-   "tier": "solid",
-   "c": 181.27000427246094,
-   "buy": 180.86481890726435,
-   "tgt": 186.29076347448228,
-   "stop": 170.93196411862039,
-   "days": 3,
-   "conf": 6.254363127952947,
-   "s": {
-    "n": 3457,
-    "win": 66.76308938385884,
-    "avg": 0.41451362949629167,
-    "days": 3,
-    "lose": -4.542509343115311
-   },
-   "ed": null,
-   "name": "Hyatt Hotels Corporation",
-   "drop": -7.684862645643687,
-   "rvol": 1.255095587506953,
-   "dd": {
-    "ind": "Lodging",
-    "short": 0.3229,
-    "dtc": 7.36,
-    "ratings": [
-     16,
-     8,
-     1
-    ],
-    "moves": [
-     {
-      "firm": "JP Morgan",
-      "action": "main",
-      "to": "Overweight",
-      "pt": 222.0,
-      "prior": 206.0,
-      "date": "2026-12-08"
-     }
-    ],
-    "iv": 0.39681084152221674,
-    "imove": 4.329561232987342
-   },
-   "news": [
-    [
-     "Mizuho\u2019s Americas top picks: 10 stocks to watch across key sectors",
-     "https://finance.yahoo.com/markets/stocks/articles/mizuho-americas-top-picks-10-170135219.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 10 Dec 2026 17:01:35 +0000"
-    ],
-    [
-     "Discover Mexico With Hyatt: New Hotel Experiences and More Ways to be Rewarded Through World of Hyatt",
-     "https://finance.yahoo.com/real-estate/articles/discover-mexico-hyatt-hotel-experiences-163000220.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 10 Dec 2026 16:30:00 +0000"
-    ],
-    [
-     "Etihad Guest and World of Hyatt Launch Loyalty Collaboration, Unlocking More Ways for Members to Be Rewarded Across Flights and Stays",
-     "https://finance.yahoo.com/media-advertising/articles/etihad-guest-world-hyatt-launch-155100265.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 10 Dec 2026 15:51:00 +0000"
-    ],
-    [
-     "This is Mizuho\u2019s top lodging stock pick after management meet",
-     "https://finance.yahoo.com/markets/stocks/articles/mizuho-top-lodging-stock-pick-145816612.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 10 Dec 2026 14:58:16 +0000"
-    ],
-    [
-     "Hyatt signs deals to add three Mexican resorts under Unscripted brand",
-     "https://www.hotelmanagement-network.com/news/hyatt-unscripted-brand-three-mexican-resort/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 09 Dec 2026 08:36:01 +0000"
-    ],
-    [
-     "Hyatt Regency Orlando undergoes $72M renovation",
-     "https://www.hoteldive.com/news/hyatt-regency-orlando-renovation/876485/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 07 Dec 2026 14:13:44 +0000"
-    ],
-    [
-     "Hyatt Hotels Corporation (H) Stock Price and Data - Business Insider",
-     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Pa2hSZHlIdUlFQ2xUNEhmOVp5Wm43cERmejcwUEc1TndGMFlBaFMweXktM3dpdlQ4WHpxNkhOY3JJemdZVWYyMi1DdTBiYVFFVllxZkN4REhZQW11NmV5MnBDLUM?oc=5",
-     "Business Insider",
-     "Tue, 15 Dec 2026 15:06:49 GMT"
-    ],
-    [
-     "HYDRO ONE LTD (H.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxTmlkYzNXYV9hcER0RG5ZRWVER2hNTlFoY1ZyalJ4UzJJRkhKbjFNWFFqcHhVNkRzNHByeUUzNHBHOWlob3BTSG1QbEw1anVyd0E?oc=5",
-     "Yahoo! Finance Canada",
-     "Tue, 15 Dec 2026 01:44:52 GMT"
-    ],
-    [
-     "Hydro One(H) Stock Price Today | Quotes & News - Moomoo",
-     "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQ09tdFF4NG11em1QNDUwaWVGamlOZW5JN2pvNkpIRUJwSHNCN0hKNmR0dnZVMlU5SS1Rd3NBTHFPalcyY0xMZThhNnRHOVZvcGo0bnQ4bkljT1VKdmpyN0pYd3J1czNvVG9PbFhpUGpYeVZjWVlxQVYtQ1JtNlhmWHpRLUtWTTZFbTZOVjY1SHNkb3dNdUlVZ1l4ajNJVGdZSFdWWHVvb0FLdDh4REh2WWVhMGpnNjNybGJpY1hpUDMzcENsdm1iNHBYakxYN0dmMjRBdHZSM1JUUFJMb1FLdEVaNWE1RXFIUFRLb0NvUXNNd3daLXJONVJPeXdGRHotdU02LWJlZWJhVGFsdEQxX0ZmUVQ?oc=5",
-     "Moomoo",
-     "Tue, 15 Dec 2026 17:32:32 GMT"
-    ],
-    [
-     "Public Storage's Preferred Series H Shares Cross 7% Yield Mark - Nasdaq",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTjR6YjU3M1NVSlU1czBjZG5JU0E5UjlrRklxekhKWGJBdVUzNi15Xzd6WVBubjZBZ3JpTmNlYzJfWkoxa3hBSEV3Z0N0NkFjR3JaeXlYQUFmeXp3LWhSa0hvdm5Qd3hQWnRDZlgtM2ZUN2tIUjl4emstOTlvOHlJVF9oS3RIb3FURTlXXzRWal9BOWF1b0Jz?oc=5",
-     "Nasdaq",
-     "Fri, 11 Dec 2026 20:13:00 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "HST",
-   "kind": "SIGNAL",
-   "rule": "solid",
-   "tier": "solid",
-   "c": 23.670000076293945,
-   "buy": 23.672784491942974,
-   "tgt": 24.382968026701263,
-   "stop": 22.60564118793558,
-   "days": 3,
-   "conf": 6.254363127952947,
-   "s": {
-    "n": 3457,
-    "win": 66.76308938385884,
-    "avg": 0.41451362949629167,
-    "days": 3,
-    "lose": -4.542509343115311
-   },
-   "ed": 39,
-   "name": "Host Hotels & Resorts, Inc.",
-   "drop": -7.75526026091875,
-   "rvol": 1.425965187067996,
-   "dd": {
-    "ind": "REIT - Hotel & Motel",
-    "short": 0.082399994,
-    "dtc": 4.75,
-    "ratings": [
-     12,
-     9,
-     0
-    ],
-    "moves": [
-     {
-      "firm": "Citigroup",
-      "action": "main",
-      "to": "Buy",
-      "pt": 29.0,
-      "prior": 23.31,
-      "date": "2026-12-09"
-     },
-     {
-      "firm": "Wells Fargo",
-      "action": "main",
-      "to": "Overweight",
-      "pt": 28.0,
-      "prior": 27.0,
-      "date": "2026-12-04"
-     }
-    ],
-    "iv": 0.6098671826171875,
-    "imove": 6.654196495744567
-   },
-   "news": [
-    [
-     "Host Hotels & Resorts Announces Fourth Quarter Dividend and Special Dividend on Common Stock",
-     "https://finance.yahoo.com/real-estate/articles/host-hotels-resorts-announces-fourth-213000014.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 16 Dec 2026 21:30:00 +0000"
-    ],
-    [
-     "HST or CUBE: Which Is the Better Value Stock Right Now?",
-     "https://finance.yahoo.com/markets/stocks/articles/hst-cube-better-value-stock-154003322.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 16 Dec 2026 15:40:03 +0000"
-    ],
-    [
-     "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals",
-     "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-parker-075500817.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 16 Dec 2026 07:55:00 +0000"
-    ],
-    [
-     "More Than Half of Host Hotels\u2019 6.6% Dividend Yield Comes From Special Payouts",
-     "https://247wallst.com/investing/2026/12/11/more-than-half-of-host-hotels-6-6-dividend-yield-comes-from-special-payouts/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Fri, 11 Dec 2026 20:47:25 +0000"
-    ],
-    [
-     "Host Hotels & Resorts Announces Fourth Quarter 2026 Earnings Call to be Held on February 11, 2027",
-     "https://finance.yahoo.com/real-estate/articles/host-hotels-resorts-announces-fourth-213000389.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Fri, 04 Dec 2026 21:30:00 +0000"
-    ],
-    [
-     "Host Hotels (HST) Up 4.2% Since Last Earnings Report: Can It Continue?",
-     "https://finance.yahoo.com/markets/stocks/articles/host-hotels-hst-4-2-153021882.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Fri, 04 Dec 2026 15:30:21 +0000"
-    ],
-    [
-     "Host Hotels & Resorts, Inc. (HST) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14ZUFGNHYtaUhNcEhfZFpTLVUwT0tHUUJwQngtVnNqYjN1UC16d29jaTZ4LVhoTFNiRnJKbVk0ZzBtMHA3WXJuNUtndnRxc241?oc=5",
-     "Yahoo! Finance Canada",
-     "Wed, 16 Dec 2026 03:42:20 GMT"
-    ],
-    [
-     "Host Hotels & Resorts Stock Price Forecast. Should You Buy HST? - StockInvest.us",
-     "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAxbzZpVXIxUVRESHB4cHFlTnM1SmVXeG01NEN4WFRsYkxrdmhNTjdyU2IzYWMxMjRUVmJoTV9rc2xFNThjcy1j?oc=5",
-     "StockInvest.us",
-     "Mon, 14 Dec 2026 08:00:00 GMT"
-    ],
-    [
-     "Host Hotels Announces $0.20 per Share Special Dividend - StockTitan",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSzZVaGtXcTZJNVU3eFdSMGRvOGtwQU5tNEYwSWxoMGp3OUMxUGpVRzg1d2JmanI4M3BVekhzVWs0MmtzSWwtM0lNdExVOGxHOGJ5eV9rdUtBel9LelFFZnVjaGlzd1doZzBGTHc4MDJzdFNXR0JfaU5fMTVjSkRvUE1sNjZ3OC11RDE3cGludnlyTTEzYlBVYm9VUURvaDRoVjhNRktGSmlwcy1wblF2Ml96OVVHZTFDRFFn?oc=5",
-     "StockTitan",
-     "Wed, 16 Dec 2026 21:30:00 GMT"
-    ],
-    [
-     "Host Hotels & Resorts, Inc. (HST) Declares $0.20 Special Dividend Per Share - TradingView",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODV2UW1tTjVRc0dQZ0RvWXE2Q2F0czhPbWVoWmI0eEFhQWdhS24xR2tDZldwelNUQnV3WUtmQ3U4OEZienVvaDItUElMam5uSE03Z3drNFJuZFpaRm5DbUg3NW4xOHRBZnBBWEpTRU1VRUtNMlgwcFlTNElBZUpDXzlHTVVvWWlhMjlPRVctcEh3ZHMtREszbF9rYmZzUzg0eGFaS3Noei1jQ3M2ZXo5VjVyOWVkRm5tWHdTVVpENWFKUXFPODVsU05n?oc=5",
-     "TradingView",
-     "Wed, 16 Dec 2026 21:30:00 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "PK",
-   "kind": "SIGNAL",
-   "rule": "solid",
-   "tier": "solid",
-   "c": 15.729999542236328,
-   "buy": 15.793320809519638,
-   "tgt": 16.26712043380523,
-   "stop": 14.877463766934538,
-   "days": 3,
-   "conf": 6.254363127952947,
-   "s": {
-    "n": 3457,
-    "win": 66.76308938385884,
-    "avg": 0.41451362949629167,
-    "days": 3,
-    "lose": -4.542509343115311
-   },
-   "ed": null,
-   "name": "Park Hotels & Resorts Inc.",
-   "drop": -7.6878010733984485,
-   "rvol": 1.3379910275359583,
-   "dd": {
-    "ind": "REIT - Hotel & Motel",
-    "short": 0.16860001,
-    "dtc": 7.39,
-    "ratings": [
-     7,
-     10,
-     2
-    ],
-    "moves": [
-     {
-      "firm": "Baird",
-      "action": "init",
-      "to": "Outperform",
-      "pt": 18.0,
-      "prior": 0.0,
-      "date": "2026-12-16"
-     },
-     {
-      "firm": "Citigroup",
-      "action": "main",
-      "to": "Neutral",
-      "pt": 18.0,
-      "prior": 15.5,
-      "date": "2026-12-09"
-     },
-     {
-      "firm": "JP Morgan",
-      "action": "main",
-      "to": "Underweight",
-      "pt": 17.0,
-      "prior": 16.0,
-      "date": "2026-12-08"
-     },
-     {
-      "firm": "Barclays",
-      "action": "main",
-      "to": "Equal-Weight",
-      "pt": 19.0,
-      "prior": 14.0,
-      "date": "2026-12-08"
-     }
-    ]
-   },
-   "news": [
-    [
-     "Should Value Investors Buy Park Hotels & Resorts (PK) Stock?",
-     "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-park-hotels-134003138.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 08 Dec 2026 13:40:03 +0000"
-    ],
-    [
-     "Park Hotels & Resorts Inc. (PK) Hit a 52 Week High, Can the Run Continue?",
-     "https://finance.yahoo.com/markets/stocks/articles/park-hotels-resorts-inc-pk-131504352.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 07 Dec 2026 13:15:04 +0000"
-    ],
-    [
-     "Park Hotels And Resorts (PK) Stock Still Looks Undervalued Following Its 69% Run",
-     "https://finance.yahoo.com/markets/stocks/articles/park-hotels-resorts-pk-stock-081040973.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 03 Dec 2026 08:10:40 +0000"
-    ],
-    [
-     "Did Raised Earnings Guidance Just Shift Park Hotels & Resorts (PK) Investment Narrative?",
-     "https://finance.yahoo.com/markets/stocks/articles/did-raised-earnings-guidance-just-071251050.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 03 Dec 2026 07:12:51 +0000"
-    ],
-    [
-     "Is Park Hotels & Resorts (PK) Fully Valued As It Lifts 2026 Guidance?",
-     "https://finance.yahoo.com/markets/stocks/articles/park-hotels-resorts-pk-fully-061218332.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 03 Dec 2026 06:12:18 +0000"
-    ],
-    [
-     "Park Hotels: 3 Key Takeaways for Long-Term Investors",
-     "https://www.fool.com/earnings/takeaways/2026/12/02/park-hotels-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 02 Dec 2026 21:27:58 +0000"
-    ],
-    [
-     "Park Hotels & Resorts Inc. (PK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GTGpiR3dVS0J4SE5uTWF4bDN3Z2YxSDgxM0Rfb3U5Qk5RXzFGSVYxamRuT082cFNvdlBHOUd2M05lZ2plQXNFUnJHVGtzc3c?oc=5",
-     "Yahoo! Finance Canada",
-     "Wed, 16 Dec 2026 03:21:24 GMT"
-    ],
-    [
-     "Park Hotels & Resorts stock initiated at Outperform by Baird with $18 target - Investing.com",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcEFUaXZCcDBLVlBJVzNYTjlKT1pvVjljTzBRNTlZY001amktNnczY0l4alRlYlRFU2lYZE1HNmtjdVljZVdIX0lWSEVCeTI2LXNQcG9ZM3FOaDBtb194dXBMTjFnTjh0QmNPdmdLLTI4bHpZTzRGVElFYS13aThYSUNGN1pkWms5Y001Q3RlVHZXcUhfckpIcFR3c08wUFp5RW1TOEVyVndyb1VyaVB5ZkVFUnRCY21rYktqdk40VU84bzhMZkM1RUFEU05DOTQ?oc=5",
-     "Investing.com",
-     "Wed, 16 Dec 2026 08:02:25 GMT"
-    ],
-    [
-     "Baird Initiates Park Hotels & Resorts (PK) at Outperform With $18 Target - GuruFocus",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkliZjUxZHc3Y3lGUExvLXFocHRjYVVWRURncFFVMkdqUDcwWjB1UnU2cFhQWG52M2xPcHBId1ZYZXAwYy1rbHhMRE85SkIyN09RdTIybFVBNlB2a2JLb241VllVRlc0dm1LN0k4aXVWRVVHdS1tQnFMaFVTOTJjOFo4MloyOFRZT19XdjY2UjYwaC12em9MOTFQbFRVdGpjYVZlSXFSLVRUUQ?oc=5",
-     "GuruFocus",
-     "Wed, 16 Dec 2026 02:05:23 GMT"
-    ],
-    [
-     "Busy Philipps shares why she hasn't legally ended marriage with ex Marc Silverstein - The News International",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY1dWT3dvS1VwdmhwSENxLV9hRE9qQUZHWmhWWkN1Vm9DWk95WlpkYUFoRVljQnctLUdTS2l1dnp2NnZFSkxCTjBacm5feUJVQ0NfMktYUXM3cnAtOGtIZ0VGQlI2YzF4ak4xVXZiSFJQUHpWdjJGT3F5eHBlYTFGeUVPV1AtbzNtUFhicmY3X3VVTmJKOXh5UHhhVXJJaWkwMTNScFBGWUR4UjQtSXJqeEpjS2wya3Q2Z2o1d2xUWW5XQdIBvgFBVV95cUxPYTc2WkhIajdLRkFKcGpGSVFEaWRfUWRSV0JCd1VhOGhZaGFaRGZxbDc2QWw0ZzZBV3AxNFBfZTFaT2V5b3lNdDgxVVJYS3E2c2hDQlo5TFRxZGZ6dDB2c1NhUkNfOVVxamV3VHMxanBkWlNScWhIcEo1THFRbDlKemxqZzI3aUphdkFoSDdPR1E1LURuM3FIQzlkVjVJOFhvWFBFS09tandWMUdHblBMeVpJWWR6YkhXWVlNcG5R?oc=5",
-     "The News International",
-     "Tue, 15 Dec 2026 09:10:00 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "RGA",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 241.1699981689453,
-   "buy": 225.2519989013672,
-   "tgt": 245.98175580581722,
-   "stop": 212.77914428710938,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": null,
-   "name": "Reinsurance Group of America, I",
-   "drop": -9.812649165631093,
-   "rvol": 1.0767921260921036,
-   "dd": {
-    "ind": "Insurance - Reinsurance",
-    "short": 0.022,
-    "dtc": 2.47,
-    "ratings": [
-     8,
-     1,
-     1
-    ],
-    "moves": [],
-    "iv": 0.3194648132324218,
-    "imove": 4.024878325946117
-   },
-   "news": [
-    [
-     "Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks",
-     "https://finance.yahoo.com/markets/stocks/articles/heres-why-reinsurance-group-rga-133502207.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Fri, 11 Dec 2026 13:35:02 +0000"
-    ],
-    [
-     "Reinsurance Group Of America (RGA) Stock May Still Trade Below Fair Value",
-     "https://finance.yahoo.com/markets/stocks/articles/reinsurance-group-america-rga-stock-080710005.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Sun, 06 Dec 2026 08:07:10 +0000"
-    ],
-    [
-     "Are Investors Undervaluing Reinsurance Group of America (RGA) Right Now?",
-     "https://finance.yahoo.com/markets/stocks/articles/investors-undervaluing-reinsurance-group-america-134003228.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 02 Dec 2026 13:40:03 +0000"
-    ],
-    [
-     "Reinsurance Group of America, Incorporated (RGA) Hits Fresh High: Is There Still Room to Run?",
-     "https://finance.yahoo.com/markets/stocks/articles/reinsurance-group-america-incorporated-rga-131501942.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 13:15:01 +0000"
-    ],
-    [
-     "Zacks.com featured highlights include Dollar General, Powell Industries and Reinsurance Group of America",
-     "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-dollar-161600407.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 25 Nov 2026 16:16:00 +0000"
-    ],
-    [
-     "Zacks Industry Outlook Highlights AIA, Manulife Financial, Sun Life Financial, Reinsurance Group of America and Baldwin Insurance",
-     "https://finance.yahoo.com/healthcare/articles/zacks-industry-outlook-highlights-aia-120800298.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 23 Nov 2026 12:08:00 +0000"
-    ],
-    [
-     "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
-     "Yahoo! Finance Canada",
-     "Wed, 16 Dec 2026 02:23:06 GMT"
-    ],
-    [
-     "Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff - GuruFocus",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5",
-     "GuruFocus",
-     "Thu, 10 Dec 2026 16:56:27 GMT"
-    ],
-    [
-     "Reinsurance Group of America: Chance To Own A Specific And Critical Insurance Niche (RGA) - Seeking Alpha",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpKeS1CS3NlaXZIYlVBU216TlloX250RTVLYkFBdXJlSDE3cVZDU2ZPOHpwcnBuOEVlSnZtWV9EWnc4VU1TSlRZVXUwYnpKRGpNT1NBWWs2dEtySVRydlNmWlRHRVFGTk9RVU9Fb2R2aDVhRlY3bXBVd1RuX3V5bFMtU3VzQ3YtemY5UFA5SUZ5WFhQbkNjaXd2bVI5RVo2cFdRUEMwME1uQllna1lmS00wSUo0bC03Sjl3NGk1ZHo?oc=5",
-     "Seeking Alpha",
-     "Fri, 11 Dec 2026 17:55:16 GMT"
-    ],
-    [
-     "Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade) - Seeking Alpha",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5",
-     "Seeking Alpha",
-     "Sat, 12 Dec 2026 05:41:39 GMT"
-    ]
-   ]
-  },
-  {
-   "t": "SWK",
-   "kind": "WATCH",
-   "rule": "watch",
-   "c": 96.63999938964844,
-   "buy": 90.14400329589844,
-   "tgt": 98.85805608048535,
-   "stop": 82.81400582449777,
-   "days": null,
-   "conf": null,
-   "s": null,
-   "ed": null,
-   "name": "Stanley Black & Decker, Inc.",
-   "drop": -9.665361415989338,
-   "rvol": 1.3971065686605544,
-   "dd": {
-    "ind": "Tools & Accessories",
-    "short": 0.0644,
-    "dtc": 3.97,
-    "ratings": [
-     3,
-     11,
-     1
-    ],
-    "moves": [],
-    "iv": 0.3894104028320312,
-    "imove": 4.906109923023986
-   },
-   "news": [
-    [
-     "Has Stanley Black & Decker Stock Become A Different Bet?",
-     "https://www.trefis.com/stock/swk/articles/635386/has-stanley-black-decker-stock-become-a-different-bet/2026-12-16?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Wed, 16 Dec 2026 13:24:04 +0000"
-    ],
-    [
-     "Pressure Washer Market Forecast to Grow from $3.35 Billion (2026) to $4.48 Billion by 2032, Profiling Techtronic Industries, Stanley Black & Decker, Generac & 7 Other Key Players",
-     "https://finance.yahoo.com/markets/stocks/articles/pressure-washer-market-forecast-grow-201900963.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 15 Dec 2026 20:19:00 +0000"
-    ],
-    [
-     "SWK vs. SKFRY: Which Stock Is the Better Value Option?",
-     "https://finance.yahoo.com/markets/stocks/articles/swk-vs-skfry-stock-better-154005581.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 15 Dec 2026 15:40:05 +0000"
-    ],
-    [
-     "Are Investors Undervaluing Stanley Black & Decker (SWK) Right Now?",
-     "https://finance.yahoo.com/markets/stocks/articles/investors-undervaluing-stanley-black-decker-134004984.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 15 Dec 2026 13:40:04 +0000"
-    ],
-    [
-     "Principal Financial cyberattack aftermath drags into second week",
-     "https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 14 Dec 2026 15:13:15 +0000"
-    ],
-    [
-     "What Is Stanley Black & Decker (SWK) Chasing With Tech Focused Bolt On Deals?",
-     "https://finance.yahoo.com/markets/stocks/articles/stanley-black-decker-swk-chasing-232934039.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Sun, 13 Dec 2026 23:29:34 +0000"
-    ],
-    [
-     "Stanley Black & Decker Stock Price Forecast. Should You Buy SWK? - StockInvest.us",
-     "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJXzJSdThuS2h3clpCMElrOTI0RlY4cHJvSTE1eWJFUm5ETVc3WUc5OHFmVEdrQWUwcVZWcGdOd0lZUEZwbmtj?oc=5",
-     "StockInvest.us",
-     "Mon, 14 Dec 2026 08:00:00 GMT"
-    ],
-    [
-     "SWK vs. SKFRY: Which Stock Is the Better Value Option? - Nasdaq",
-     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbktqNGVod3B5Wk9FeC13bHJIUFRXTENYbW80QURSZ1pXTEYyRVdKdVFHNmxJTmlSbG5naW9qWU52UTVrU2V6TFE1bXlvNDEwSnh0WDdfQ3A5LVN6ZHQ5aWtTRVFLOTRIaVd5M1E2bzNTc0pPdWoxMW92eWM0S1BsVUR3?oc=5",
-     "Nasdaq",
-     "Tue, 15 Dec 2026 15:40:00 GMT"
-    ],
-    [
-     "How Risky Is Stanley Black & Decker Stock Now? - Trefis",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTHJPbmRkalFfMWRsQXdrX2ljR3dORDYyU1l1MmhGaHZpOWxHeW5hUy12VFdGYzVINDhuTjNXdjI3QkJ5NS1uWHEzWG5qU255eVhmY25Ja1hZcGNUTF9vLWZfY0xZemlqNjdubHQ0TVZPSWc3a0R2eEFwS0FDNzFlcEswb0Z6VFVEMFJscU9mbllsbjJTNVN3a3BRTTN0VFplS2lxV2J3?oc=5",
-     "Trefis",
-     "Thu, 10 Dec 2026 09:42:12 GMT"
-    ],
-    [
-     "Stanley Black & Decker blackout period on SWK stock trading ends - StreetInsider",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcWM1NlVfcnY5VUY4dVhIcTNSY01ERDBjajY4d1pxOFNYclAzM0RzQjVkSGtIYU5tMGJGWnBVNHpWX0h2bVJRd3M5dERyZ0dYUHVYYjJOYVFoNU42Y3loOGhNRkxBMVpEZ2FTR2pJR1pVM29pcllLS0FoenhUNjhsY0M4SGpERW0zcWZqNm53Zkc0ZGVFTWdCQ0dGaVZ1aWpQaFNaclprVXJTcU9vbkFvdGtVQ3h5VzBXa3Fjd3RRV0EtMjg?oc=5",
-     "StreetInsider",
-     "Wed, 16 Dec 2026 11:05:40 GMT"
+     "Wed, 16 Dec 2026 21:55:11 GMT"
     ]
    ]
   },
@@ -818,17 +285,17 @@
    "t": "GILD",
    "kind": "WATCH",
    "rule": "watch",
-   "c": 155.24000549316406,
-   "buy": 152.4509994506836,
-   "tgt": 160.01188789070477,
-   "stop": 144.32385668073383,
+   "c": 154.55999755859375,
+   "buy": 149.60699615478515,
+   "tgt": 158.19459111333444,
+   "stop": 141.67128361293248,
    "days": null,
    "conf": null,
    "s": null,
    "ed": null,
    "name": "Gilead Sciences, Inc.",
-   "drop": -9.517981659927077,
-   "rvol": 1.3957656185969225,
+   "drop": -8.754945324098607,
+   "rvol": 1.3553285462526135,
    "dd": {
     "ind": "Drug Manufacturers - General",
     "short": 0.0178,
@@ -864,10 +331,34 @@
       "date": "2026-12-10"
      }
     ],
-    "iv": 0.5821168090820313,
-    "imove": 7.333982432483431
+    "iv": 0.5734905932617188,
+    "imove": 7.225302328597155
    },
    "news": [
+    [
+     "What Gilead Sciences Stock FDA HIV Filing Means For Shareholders",
+     "https://finance.yahoo.com/healthcare/articles/gilead-sciences-stock-fda-hiv-211308085.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 17 Dec 2026 21:13:08 +0000"
+    ],
+    [
+     "Gilead Dumped $86 Million of Arcus Stock",
+     "https://247wallst.com/investing/2026/12/17/gilead-dumped-86-million-of-arcus-stock/?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 17 Dec 2026 17:28:05 +0000"
+    ],
+    [
+     "Regenerative Medicine Market Forecast to Grow from $23.9 Billion (2026) to $62.69 Billion by 2031, Profiling Novartis, Gilead Sciences, Vericel & 22 Other Key Players",
+     "https://finance.yahoo.com/healthcare/articles/regenerative-medicine-market-forecast-grow-164900971.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 17 Dec 2026 16:49:00 +0000"
+    ],
+    [
+     "Investors Heavily Search Gilead Sciences, Inc. (GILD): Here is What You Need to Know",
+     "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-gilead-sciences-130004615.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 17 Dec 2026 13:00:04 +0000"
+    ],
     [
      "What Would It Take For Medicare To Break Gilead Stock?",
      "https://www.trefis.com/stock/gild/articles/635356/what-would-it-take-for-medicare-to-break-gilead-stock/2026-12-16?.tsrc=rss",
@@ -881,234 +372,425 @@
      "Wed, 16 Dec 2026 13:05:00 +0000"
     ],
     [
-     "Gilead, Merck Gain FDA, EMA Review for Once-Weekly HIV Pill",
-     "https://finance.yahoo.com/healthcare/articles/gilead-merck-gain-fda-ema-150800805.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Tue, 15 Dec 2026 15:08:00 +0000"
-    ],
-    [
-     "GILD's Anito-Cel Delivers Durable Responses Ahead of FDA Decision",
-     "https://finance.yahoo.com/healthcare/articles/gilds-anito-cel-delivers-durable-175700552.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 14 Dec 2026 17:57:00 +0000"
-    ],
-    [
-     "Specialty Pharmaceuticals Market Forecast to Grow from $440.7 Billion (2025) to $1 Trillion by 2032, Profiling Roche, Gilead Sciences, CVS Health & 6 Other Key Players",
-     "https://finance.yahoo.com/healthcare/articles/specialty-pharmaceuticals-market-forecast-grow-152500438.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 14 Dec 2026 15:25:00 +0000"
-    ],
-    [
-     "U.S. FDA Accepts and EMA Validates Applications for Islatravir/Lenacapavir, a Gilead and Merck Once-Weekly Oral Single-Tablet HIV Treatment Regimen",
-     "https://finance.yahoo.com/healthcare/articles/u-fda-accepts-ema-validates-130000008.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 14 Dec 2026 13:00:00 +0000"
-    ],
-    [
      "Gilead Sciences, Inc. (GILD) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Fdk5rRGNjT1g5N3J3T3JrelQwYkRHTEI4UG9fQ2kwYWlXZnhDaXowM0JkdlBtZjFTZlBwR0Q5Y3l5eXMxSnNXaWlZY1pycllqczFTSFdCRW1CZkZleVJfaHhn?oc=5",
      "Yahoo Finance Singapore",
      "Tue, 15 Dec 2026 15:10:17 GMT"
     ],
     [
+     "Treasury Issuance Lifts the Gold Price and Squeezes Stock Valuations - www.stonex.com",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUk1MUwzb19WV0FvakFaa2tDSWNBNEswNFJuVUExWXJabEpGMkpLVW1lR0ZpYXk2N28zMXpvYk9DX1VMZ2FpZnJZbU05Zm9fUGI3R1phQUJWVXpZUGs1ZFN5aEdqWkg0bHA4MFZKbVhPbFAxNE1qVEtBOW5CeGVlTnl1R1RpUDFzUWRVQURscG9DWG5rVkNSSllweVI0aVh6Qlc0UUZYdGl1a1E?oc=5",
+     "www.stonex.com",
+     "Fri, 11 Dec 2026 10:46:53 GMT"
+    ],
+    [
+     "Gilead Sciences (GILD) Stock Forecast and Price Target 2026 $GILD - MarketBeat",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByc05GNDBDT3U1RGhIRU14Vm11YjNmdGxfVXlET3VXN19VaXhwaEdiTEVIZDRLdEFaN0lCQ2pZWXQ3WHljZEhVNjZmU1d1anQtaDh1NHlTdzRRNzI5ZUQ0amhWMkhBdw?oc=5",
+     "MarketBeat",
+     "Tue, 15 Dec 2026 08:00:00 GMT"
+    ],
+    [
      "Gilead Sciences snaps seven-day losing streak (GILD) - Seeking Alpha",
      "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1phcDc1c3I4c0J4Z0Rlc1J1M3hxN2NjTUtKZXpnZFJzSUNnM1pIV2c3bnB0elExYVBZb2o5Ykw4UUNBcVdGSHlRMFdJSkN5d0sxa3Y0RG1hRVY5bklHZmhNc19PQ2JGX2tWQndKSjdCRWVheFY1ckNfYWhxUFB0WFJUakM2TWxWZG1IaUx6czNCUE1INnA3Y3VmbkU0eF9nWHNURQ?oc=5",
      "Seeking Alpha",
      "Wed, 16 Dec 2026 21:01:53 GMT"
-    ],
-    [
-     "Was There An Early Sign Gilead Stock Would Run? - Trefis",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWY0RnctTnVFb1lzbUEyZWFoQTFiY2dkb0YzOHhWTGxXY2RQd2Z5aVk2ZlNWTWl5M2kxWWxmMHhBWXhqWXFVc0JTeE1QMjllc0VBR1FmSWJzN21QM1NHYVlLVUJPWVN2a01POUtTSWFEUlBnSkdFanVWRkdsZzZLZmplZjM2cHNRX1c3YW1aSGprVWNpNUdKZTFoSDZaN0JSRkJ4bnVEWDJ2dFE?oc=5",
-     "Trefis",
-     "Thu, 10 Dec 2026 12:32:02 GMT"
-    ],
-    [
-     "Gilead Sciences, Inc. (GILD) Stock Forecasts - Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS1Q0VXl5bkJUSmJhcUhrR3AzS09fRmE0aEx4QWZMNzBfOXNLLTFhMk9PcXEzenVRM3RqX1JEUEIwSzFhWWtvSTV5MVpnOUNpNWtuaFRESzlNeDZ6Uk9WQ2w1UUVFSzlUeER4SEV1U1F1VnI0V2hCWE5MYmQtQjFEZlNDNkxqSlBjQVBzbg?oc=5",
-     "Yahoo Finance",
-     "Thu, 17 Dec 2026 04:32:30 GMT"
     ]
    ]
   },
   {
-   "t": "MANH",
+   "t": "PAYC",
    "kind": "WATCH",
    "rule": "watch",
-   "c": 233.80999755859375,
-   "buy": 223.65,
-   "tgt": 240.30209475568887,
-   "stop": 208.66999991280693,
+   "c": 240.25999450683594,
+   "buy": 227.51099395751953,
+   "tgt": 243.1300624430717,
+   "stop": 208.47013963971818,
    "days": null,
    "conf": null,
    "s": null,
    "ed": null,
-   "name": "Manhattan Associates, Inc.",
-   "drop": -8.909925108995598,
-   "rvol": 1.1099563149044758,
+   "name": "Paycom Software, Inc.",
+   "drop": -8.062600217370463,
+   "rvol": 0.8119340303600332,
    "dd": {
     "ind": "Software - Application",
-    "short": 0.0543,
-    "dtc": 3.44,
+    "short": 0.0592,
+    "dtc": 2.89,
     "ratings": [
-     10,
+     5,
+     14,
+     2
+    ],
+    "moves": [],
+    "iv": 0.40845318115234375,
+    "imove": 5.146026378772935
+   },
+   "news": [
+    [
+     "Comparably Announces 2026 Best CEOs, Best Company Culture and Best Compensation Awards",
+     "https://finance.yahoo.com/small-business/articles/comparably-announces-2026-best-ceos-140000863.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Mon, 14 Dec 2026 14:00:00 +0000"
+    ],
+    [
+     "Oklahoma State Claims National Duals Invitational Title, $250,000 Grand Prize",
+     "https://finance.yahoo.com/media-advertising/articles/oklahoma-state-claims-national-duals-052100153.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Mon, 14 Dec 2026 05:21:00 +0000"
+    ],
+    [
+     "Paycom Software Bets on Payroll Automation, Not AI for AI\u2019s Sake",
+     "https://www.marketbeat.com/instant-alerts/event-paycom-software-bets-on-payroll-automation-not-ai-for-ais-sake-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 11 Dec 2026 20:12:10 +0000"
+    ],
+    [
+     "Software Leader Paycom Boasts This Bullish Signal Amid Stock Market Weakness",
+     "https://finance.yahoo.com/m/bec11f0d-36b3-3713-a849-3ec4a32e5121/software-leader-paycom-boasts.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 10 Dec 2026 17:36:14 +0000"
+    ],
+    [
+     "Has Paycom Stock Really Become Cheaper?",
+     "https://www.trefis.com/stock/payc/articles/632534/has-paycom-stock-really-become-cheaper/2026-12-10?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 10 Dec 2026 11:38:34 +0000"
+    ],
+    [
+     "Paycom (PAYC) Stock Looks Fairly Valued At Current Earnings Levels",
+     "https://finance.yahoo.com/markets/stocks/articles/paycom-payc-stock-looks-fairly-220818793.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Tue, 08 Dec 2026 22:08:18 +0000"
+    ],
+    [
+     "Paycom Software, Inc. (PAYC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vYnhVbTRYb0NsWE1HN1pQdzJGcUx2VnU4T2E4Y3pFYkpoOFdQaEo3eWpxVTE5cjEybHE5b2RsVXJMbW5Oc2RUNEFjVUhDNVVLYXc?oc=5",
+     "Yahoo! Finance Canada",
+     "Tue, 15 Dec 2026 15:38:46 GMT"
+    ],
+    [
+     "BMO Capital Reaffirms Their Hold Rating on Paycom (PAYC) - The Globe and Mail",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUUhqanJsMUpzaFBIVk1GU1RSUFZVdUwwbWd6OU5CLUNUelZQS2hJUTFyWHRBenJSSVhMLTkyTlh1ZW5lcXA1TEZrOFRDSmVzQml5aGluNFZJSl9ONl9Rd2Q4QUVzemZWei1RcnJvaE5rT040aUh0YzJxLTRvTnRPMnF4RjNQMFdsb3pSazRsMGcxTHJuZFBKQVhfTmd1QlRtbms5Rnp4LUgydlBmV1dRQW5UVDh5QlgwOFBMU1NaR3NpY3Z5d1ZNOHFRWmJfMzRIRmY2T2ln?oc=5",
+     "The Globe and Mail",
+     "Sat, 12 Dec 2026 19:06:02 GMT"
+    ],
+    [
+     "Paycom Software, Inc. (PAYC) Stock Forecasts - Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1BzZmtEYVdXZXdERGRxR2JzYnhSMFh5TDRmQm4zMXdSTkFZRUVHUFJ6YmdDc3ZZeUJQcldsa09yNHZaa24yazlvVXFNUG9sWG9SX0ktcHdjUXgtT0pTekZZUXNud0hwQlFZeDFNZUhHUkcxOENGTG9xTUlCVUJhY1doSFh3blR4eTBRdG9Fdw?oc=5",
+     "Yahoo Finance",
+     "Thu, 17 Dec 2026 02:50:20 GMT"
+    ],
+    [
+     "Paycom Software Officer Hadlock Proposes 893-Share Sale | PAYC SEC Filing - Form 144 - StockTitan",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWnFLS2hlRG9RdUwxMHJ3QXVFWW9BQlMyOUJpbU9GdmdkaFRJNzNick5sY0dXY1kxaEhTMDg5eEhvQktEdHhMSjNWd3liUFFzd0pxQ3lYWFp6aHpubnhkWDI5U0p5eEZ3UzY3anJEUEpNVWJZbTN1c0tyd3JpT3JraDNWckNyc1dCV0t3NjlJTGxzbVgtUk1RNVV4anQ?oc=5",
+     "StockTitan",
+     "Tue, 15 Dec 2026 23:27:14 GMT"
+    ]
+   ]
+  },
+  {
+   "t": "CHYM",
+   "kind": "WATCH",
+   "rule": "watch",
+   "c": 33.84000015258789,
+   "buy": 30.087000274658205,
+   "tgt": 33.946814465447645,
+   "stop": 27.511286708286832,
+   "days": null,
+   "conf": null,
+   "s": null,
+   "ed": null,
+   "name": "Chime Financial, Inc.",
+   "drop": -7.893308093065732,
+   "rvol": 0.6305567139400556,
+   "dd": {
+    "ind": "Software - Application",
+    "short": 0.0683,
+    "dtc": 2.71,
+    "ratings": [
+     22,
      2,
      0
     ],
-    "moves": [],
-    "iv": 0.40143420837402344,
-    "imove": 5.05759563386547
+    "moves": [
+     {
+      "firm": "UBS",
+      "action": "main",
+      "to": "Neutral",
+      "pt": 38.0,
+      "prior": 34.0,
+      "date": "2026-12-16"
+     },
+     {
+      "firm": "Barclays",
+      "action": "main",
+      "to": "Overweight",
+      "pt": 44.0,
+      "prior": 40.0,
+      "date": "2026-12-15"
+     }
+    ]
    },
    "news": [
     [
-     "Manhattan Associates Finds Fragmented Supply Chains Are Quietly Capping What AI Can Deliver",
-     "https://finance.yahoo.com/technology/ai/articles/manhattan-associates-finds-fragmented-supply-133000865.html?.tsrc=rss",
+     "Intuit (INTU) Puts Chime Deal In Focus Following An Undervalued View",
+     "https://finance.yahoo.com/markets/stocks/articles/intuit-intu-puts-chime-deal-130947178.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Tue, 15 Dec 2026 13:30:00 +0000"
+     "Wed, 16 Dec 2026 13:09:47 +0000"
     ],
     [
-     "From Warehouse to Wheels: Rensa selects Manhattan to Unify Supply Chain Execution",
-     "https://finance.yahoo.com/technology/articles/warehouse-wheels-rensa-selects-manhattan-080000950.html?.tsrc=rss",
+     "Chime Appoints Adam Meister Chief Financial Officer",
+     "https://finance.yahoo.com/markets/stocks/articles/chime-appoints-adam-meister-chief-140500690.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Mon, 14 Dec 2026 08:00:00 +0000"
+     "Tue, 15 Dec 2026 14:05:00 +0000"
     ],
     [
-     "Smart Warehousing Market Forecast to Grow from $34.03 Billion (2026) to $57.38 Billion by 2032, Profiling Manhattan Associates, Blue Yonder, SAP, Honeywell, KION & 28 Other Key Players",
-     "https://finance.yahoo.com/technology/articles/smart-warehousing-market-forecast-grow-184500018.html?.tsrc=rss",
+     "Intuit TurboTax and Chime Bring Trusted, Free Tax Filing Directly Into the Chime App",
+     "https://finance.yahoo.com/small-business/articles/intuit-turbotax-chime-bring-trusted-140500456.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Wed, 09 Dec 2026 18:45:00 +0000"
+     "Mon, 14 Dec 2026 14:05:00 +0000"
     ],
     [
-     "Manhattan Associates Named a Leader in Gartner\u00ae Magic Quadrant\u2122 for Distributed Order Management",
-     "https://finance.yahoo.com/technology/articles/manhattan-associates-named-leader-gartner-062000223.html?.tsrc=rss",
+     "Chime (CHYM) Stock May Be Priced Richly Against Its Sales Base",
+     "https://finance.yahoo.com/markets/stocks/articles/chime-chym-stock-may-priced-151503662.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Thu, 03 Dec 2026 06:20:00 +0000"
+     "Fri, 11 Dec 2026 15:15:03 +0000"
     ],
     [
-     "Manhattan Associates (MANH) Stock Trades At A Premium To Cash Flow",
-     "https://finance.yahoo.com/markets/stocks/articles/manhattan-associates-manh-stock-trades-090558046.html?.tsrc=rss",
+     "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive",
+     "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-what-to-do.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Sun, 29 Nov 2026 09:05:58 +0000"
+     "Fri, 11 Dec 2026 13:11:35 +0000"
     ],
     [
-     "Manhattan Associates (MANH) Up 5.1% Since Last Earnings Report: Can It Continue?",
-     "https://finance.yahoo.com/markets/stocks/articles/manhattan-associates-manh-5-1-153015883.html?.tsrc=rss",
+     "All You Need to Know About Chime Financial, Inc. (CHYM) Rating Upgrade to Strong Buy",
+     "https://finance.yahoo.com/markets/stocks/articles/know-chime-financial-inc-chym-160004734.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Thu, 26 Nov 2026 15:30:15 +0000"
+     "Wed, 09 Dec 2026 16:00:04 +0000"
     ],
     [
-     "Manhattan Associates, Inc. (MANH) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GM1Ixaml6bnpNTHdWMnRIU2FWOFhBU2VjTUdjcG16TlBYUWlBRmF3eGoxNmpQQUhZdlI2Z05KV25JdUVuNkpYVXBaVEhsRk9TM1E?oc=5",
+     "Chime Financial (NasdaqGS:CHYM) Stock Forecast & Analyst Predictions - Simply Wall St",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxORkwySzZNMl8zS0UtZWhaVFNHVFhuN091S3VYVnNuSmRqbk5TUXdiaDdJZGtvbjJWQ2NuU3ZKR3gwbDd0M2xub1FKM1NrZHhEQ0Q4TjdoeTZuQVY3bUI2NGJETHZwN29kQTJmdkJ2OERpQUc4X2traXNDT0kyakNyXzNqNVZydUxOYjBJVVhtS3NSWW8?oc=5",
+     "Simply Wall St",
+     "Fri, 11 Dec 2026 08:00:00 GMT"
+    ],
+    [
+     "Chime Financial: The Right Way To Play A Squeezed Consumer, But At A Full Price - Seeking Alpha",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzN1MUJVZlhzbTg5NVlac2FCaDB4VVR2blMxbGJkT0loOEp0NFBONHRhemtNWWVXUGY4MjNBR3RSWlYtU0dfdExRbDB3RkwtdXUzanpTUnYtSjJEeXU2X3kxdUw0aXh3ckxFaTgycTdUYmtLOFU0WXBjTVBsa3lqSFprckpJTmc4TkYyT2YyT3ktY2xFNlFyVUxxY3MxRVNvdWRmTEwxV1h2eHVDZm1v?oc=5",
+     "Seeking Alpha",
+     "Tue, 15 Dec 2026 07:15:21 GMT"
+    ],
+    [
+     "CHYM Jun 2027 45.000 call (CHYM270617C00045000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FS2kxSjFjVEN2X1JpMTFpSG52eGN5ZVNNalpBTWFZdzJLSzZVZTl4VjhCLTAzeEhid2psV3ItMExJQklVc3FTM21DSTBhVHp2dzk5Ny1uRUQ1UzQ4Yk1UNWx5TlMtQQ?oc=5",
      "Yahoo! Finance Canada",
-     "Tue, 15 Dec 2026 20:59:52 GMT"
+     "Wed, 16 Dec 2026 04:16:00 GMT"
     ],
     [
-     "Manhattan Associates Stock Price Forecast. Should You Buy MANH? - StockInvest.us",
-     "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53aXh6d3dKbkZXNzk1UndYT3dIMzU1ekd2bDVTR1NNU0RQM1RMVlh4MUU5UmpXS016akxvZldMSmtqdW95aW5Qdg?oc=5",
-     "StockInvest.us",
-     "Fri, 11 Dec 2026 22:20:24 GMT"
-    ],
-    [
-     "Manhattan Associates, Inc. (MANH) stock price, news, quote and history - Yahoo Finance UK",
-     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fQUIxRm1kWTFrUjNIdXRDckI0WjBNWHhVaUx0SjhyWjJfeWYyaWtUbkFHdGxiZHNRZ05GaDAzMmRsNEpmQl9PY2RLLWVGZHdGemc?oc=5",
-     "Yahoo Finance UK",
-     "Wed, 16 Dec 2026 08:39:17 GMT"
-    ],
-    [
-     "Real Estate Mogul Ryan Serhant Took His Reality Show \"Owning Manhattan\" Off Netflix. Does This Suggest a Deeper Problem for the Streaming Stock? - The Motley Fool",
-     "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMV8xQUFuSzJnT0EyV0R5ZFJNM0dlSEFVVzhzRDZ0LXoyS1dnZnNyRkowWWM4b2IzZjdxVmVZc050MDZGV3NWaHN0XzQtelFES2lWVWRvdXZIMV9Xc0tuNlliQVdYMGVnMHY5eXJGV0tZbnNMTnFhN2ZtY1VVcFFiaG5NcnV1V0ZDd0hnT2ZUb1BUV3hfS0FLejlYQng5YXVkZjZJZ1lXNlhOM21CaG9HbXFETW9RTXY4Yk0xS1BTRWF1Y3RtVHV5SzNSTE92c1N3a3NRX1hoaFRrUDJ1NmJ5VVFNS3dySUtaYkJ4R29udXMwMjlENXd5S1BlNXJCRk4zYlo3ZGxQMk5HVVVyTnphMQ?oc=5",
-     "The Motley Fool",
-     "Tue, 15 Dec 2026 19:00:02 GMT"
+     "CHYM Aug 2027 30.000 put (CHYM270820P00030000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Xa2Q3NldfTUpLdHo5aXJ4TmJfMV9CZXl1STRLNkNIaE5lM296VGVXb1VaVzlONTk0UjFyUTlGZGV1X2o2RkhUd2NhU1MtS0VDc0l5TWlFUi1EdzBWUU41MU81OHVYUQ?oc=5",
+     "Yahoo! Finance Canada",
+     "Wed, 16 Dec 2026 11:36:20 GMT"
     ]
    ]
   },
   {
-   "t": "FLS",
+   "t": "QLYS",
    "kind": "WATCH",
    "rule": "watch",
-   "c": 78.25,
-   "buy": 72.90900192260743,
-   "tgt": 79.266238710843,
-   "stop": 68.047571345738,
+   "c": 224.2899932861328,
+   "buy": 205.49700164794922,
+   "tgt": 230.08747062474595,
+   "stop": 173.941283089774,
    "days": null,
    "conf": null,
    "s": null,
    "ed": null,
-   "name": "Flowserve Corporation",
-   "drop": -8.842027797874364,
-   "rvol": 1.815107306704904,
+   "name": "Qualys, Inc.",
+   "drop": -7.356469379751984,
+   "rvol": 1.1755985661250232,
    "dd": {
-    "ind": "Specialty Industrial Machinery",
-    "short": 0.0635,
-    "dtc": 5.27,
+    "ind": "Software - Infrastructure",
+    "short": 0.1265,
+    "dtc": 3.55,
     "ratings": [
-     7,
      4,
-     0
+     16,
+     2
     ],
-    "moves": [],
-    "iv": 0.5644574804687501,
-    "imove": 7.111495804716244
+    "moves": [
+     {
+      "firm": "JP Morgan",
+      "action": "main",
+      "to": "Neutral",
+      "pt": 250.0,
+      "prior": 215.0,
+      "date": "2026-12-16"
+     },
+     {
+      "firm": "Canaccord Genuity",
+      "action": "main",
+      "to": "Buy",
+      "pt": 265.0,
+      "prior": 220.0,
+      "date": "2026-12-14"
+     },
+     {
+      "firm": "Truist Securities",
+      "action": "main",
+      "to": "Hold",
+      "pt": 240.0,
+      "prior": 185.0,
+      "date": "2026-12-10"
+     },
+     {
+      "firm": "Wedbush",
+      "action": "main",
+      "to": "Neutral",
+      "pt": 245.0,
+      "prior": 185.0,
+      "date": "2026-12-08"
+     }
+    ],
+    "iv": 0.6430699755859377,
+    "imove": 8.101920147679852
    },
    "news": [
     [
-     "Pharmaceutical Manufacturing Pipe Valve Parts Market Forecast to Grow from $2.09 Billion (2026) to $3.08 Billion by 2032, Profiling Alfa Laval, Emerson, Flowserve, Swagelok & 16 Other Key Players",
-     "https://finance.yahoo.com/healthcare/articles/pharmaceutical-manufacturing-pipe-valve-parts-141900101.html?.tsrc=rss",
+     "Could You Have Held Qualys Stock Through Its Falls?",
+     "https://www.trefis.com/stock/qlys/articles/635417/could-you-have-held-qualys-stock-through-its-falls/2026-12-16?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Fri, 11 Dec 2026 14:19:00 +0000"
+     "Wed, 16 Dec 2026 13:53:39 +0000"
     ],
     [
-     "Flowserve Corporation Announces Quarterly Cash Dividend of $0.22 Per Share",
-     "https://finance.yahoo.com/markets/stocks/articles/flowserve-corporation-announces-quarterly-cash-210500872.html?.tsrc=rss",
+     "Patch Prioritization AI Market Forecast to Grow from $2.43 Billion (2026) to $6.56 Billion by 2030, Profiling Microsoft, CrowdStrike, Qualys & 17 Other Key Players",
+     "https://finance.yahoo.com/technology/ai/articles/patch-prioritization-ai-market-forecast-145400397.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Thu, 10 Dec 2026 21:05:00 +0000"
+     "Mon, 14 Dec 2026 14:54:00 +0000"
     ],
     [
-     "Flowserve: 3 Key Takeaways for Long-Term Investors",
-     "https://www.fool.com/earnings/takeaways/2026/12/01/flowserve-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+     "AI Shift from Disruption Risk to Cybersecurity Tailwind Drove Qualys\u2019 (QLYS) Outperformance",
+     "https://finance.yahoo.com/technology/ai/articles/ai-shift-disruption-risk-cybersecurity-163104948.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Tue, 01 Dec 2026 20:50:49 +0000"
+     "Fri, 11 Dec 2026 16:31:04 +0000"
     ],
     [
-     "Flowserve (FLS) After Starboard's Push And The Undervalued Narrative",
-     "https://finance.yahoo.com/markets/stocks/articles/flowserve-fls-starboards-push-undervalued-161424404.html?.tsrc=rss",
+     "Online Threats, Strong Sales Send Qualys Shares Higher",
+     "https://finance.yahoo.com/markets/stocks/articles/online-threats-strong-sales-send-123247054.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Tue, 01 Dec 2026 16:14:24 +0000"
+     "Fri, 11 Dec 2026 12:32:47 +0000"
     ],
     [
-     "Here's Why Hold Strategy is Apt for Flowserve Stock Right Now",
-     "https://finance.yahoo.com/markets/stocks/articles/heres-why-hold-strategy-apt-160800500.html?.tsrc=rss",
+     "Why Is Qualys (QLYS) Up 43.5% Since Last Earnings Report?",
+     "https://finance.yahoo.com/markets/stocks/articles/why-qualys-qlys-43-5-153012627.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Fri, 20 Nov 2026 16:08:00 +0000"
+     "Wed, 09 Dec 2026 15:30:12 +0000"
     ],
     [
-     "RIOT, FLS Stocks Gain As Activist Investor Starboard Sees Undervalued Power And Infrastructure Plays",
-     "https://stocktwits.com/news-articles/markets/equity/riot-fls-stocks-gain-as-activist-investor-starboard-sees-undervalued-power-and-infrastructure-plays/cNbg0OXR9i3?.tsrc=rss",
+     "Buy 3 Mid-Cap Technology Stocks That May Become Large-Cap in 2027",
+     "https://finance.yahoo.com/markets/stocks/articles/buy-3-mid-cap-technology-130000495.html?.tsrc=rss",
      "feeds.finance.yahoo.com",
-     "Wed, 18 Nov 2026 22:38:32 +0000"
+     "Wed, 09 Dec 2026 13:00:00 +0000"
+    ]
+   ]
+  },
+  {
+   "t": "GXO",
+   "kind": "WATCH",
+   "rule": "watch",
+   "c": 54.02000045776367,
+   "buy": 50.5439998626709,
+   "tgt": 55.242042941870515,
+   "stop": 47.52514272417341,
+   "days": null,
+   "conf": null,
+   "s": null,
+   "ed": null,
+   "name": "GXO Logistics, Inc.",
+   "drop": -7.325442426998185,
+   "rvol": 0.7212605684202865,
+   "dd": {
+    "ind": "Integrated Freight & Logistics",
+    "short": 0.0641,
+    "dtc": 3.61,
+    "ratings": [
+     17,
+     0,
+     0
+    ],
+    "moves": [
+     {
+      "firm": "JP Morgan",
+      "action": "main",
+      "to": "Overweight",
+      "pt": 80.0,
+      "prior": 73.0,
+      "date": "2026-12-10"
+     }
+    ],
+    "iv": 0.3767762518310547,
+    "imove": 4.7469345821905495
+   },
+   "news": [
+    [
+     "GXO Deploys Tailored Locus Robotics Solution to Boost Productivity and Support Growth for GB Brands in the Netherlands",
+     "https://finance.yahoo.com/technology/articles/gxo-deploys-tailored-locus-robotics-080000910.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 16 Dec 2026 08:00:00 +0000"
     ],
     [
-     "Flowserve Corporation (FLS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YRlBOVDlXWXpheVFoQ2J6SlNpb1A1Z0NCcjkxTUtNWVJnbThGOHYyN2U4ZVFMWUxBY0pKUFR0OFR1cjdIZWtQbDZrYTJla3E4?oc=5",
+     "GXO and Bigblue Expand European Partnership with New Operations in Italy",
+     "https://finance.yahoo.com/small-business/articles/gxo-bigblue-expand-european-partnership-120000166.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Mon, 14 Dec 2026 12:00:00 +0000"
+    ],
+    [
+     "GXO Logistics (GXO) Stock May Be 35% Below Fair Value On Cash Flow",
+     "https://finance.yahoo.com/markets/stocks/articles/gxo-logistics-gxo-stock-may-081328571.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Sat, 05 Dec 2026 08:13:28 +0000"
+    ],
+    [
+     "A $5.2 Billion Fund Just Bought These 3 Stocks",
+     "https://www.tikr.com/blog/spruce-house-applovin-gxo-colliers-stocks?ref=yahoofinance&tlnk=yf-261120-rfh86vvf&.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 20 Nov 2026 14:05:32 +0000"
+    ],
+    [
+     "Exclusive: GXO CEO confident in 2030 targets with room for upside",
+     "https://finance.yahoo.com/markets/stocks/articles/exclusive-gxo-ceo-confident-2030-141455374.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 18 Nov 2026 14:14:55 +0000"
+    ],
+    [
+     "GXO Announces Accelerated Deployment of Adaptive Technology Solutions in the U.S.",
+     "https://finance.yahoo.com/technology/articles/gxo-announces-accelerated-deployment-adaptive-120000855.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 18 Nov 2026 12:00:00 +0000"
+    ],
+    [
+     "Gxo Logistics Stock Price Forecast. Should You Buy GXO? - StockInvest.us",
+     "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pM0RwQ0oyTGREX3NCeTBHbElkelNGV09vS3Y4RGd1MzNKRzlhY1ZPMFBDbHBnSmFZaVhYOEFxN0h1YWhWeU5v?oc=5",
+     "StockInvest.us",
+     "Mon, 14 Dec 2026 08:00:00 GMT"
+    ],
+    [
+     "GXO Apr 2027 50.000 call (GXO270416C00050000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rMV9USEQ0dHFTR3U3cW82WjZLUVpUWW5hSkFGVzE1MTdJWEd6ZEV0NUlmTVVhN2lTU0JOOUZ6YXhfdGhtX21jUG1fSU5XR0xlWWJiS05tckhaT0tDMjgtVjVrLXQ1T0psc2R1UA?oc=5",
      "Yahoo! Finance Canada",
-     "Wed, 16 Dec 2026 04:04:29 GMT"
+     "Sun, 13 Dec 2026 10:55:20 GMT"
     ],
     [
-     "FLSmidth & Co. A/S (FLS.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1RkotYUxaRW5kaHZuQmQ0YXNCMmtTUlZOcVFfRHJ4RFF0U2VyUnpyd3dfLXZEYTRIeVducWxVaC13UU94d2Z2QTlvUG5ZNW5IMUkzWQ?oc=5",
-     "Yahoo! Finance Canada",
-     "Mon, 14 Dec 2026 19:27:32 GMT"
+     "GXO Logistics Expands Bigblue Partnership Into Italy - StockTitan",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQmJOY0JXWHBWR01nMlhTblBnWl81TW1vdjZ1WWh6S2U4QTFJejJtZ3ZSazVPbERjNUFmZUtxOGJLcjB1ZC1USVE2blM3c0d0LXJQaTkwT1RUNmQzLVJoZ1J6ZE5HeVlYYWNSeWp2Z0p6ZmxldzlHR1JyaTZvSVR1cV9EMHJ6cy1YZ3JXN01NODNvbENZZzdvWE9GLWp3MzNlVVp4b29QTl9NZXBQRk5oTWxheFluX3VBbUc5MA?oc=5",
+     "StockTitan",
+     "Mon, 14 Dec 2026 12:00:00 GMT"
     ],
     [
-     "Analysts\u2019 Top Industrial Goods Picks: Rocket Lab USA (RKLB), Flowserve (FLS) - The Globe and Mail",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQWx0b1IxS29vTndQSEk5YXhLU09EQ0JQcWd2NDdjbHlCR0VMOW9aTkpBTmlSLUp0Nm5BeUt3S0hrSE5vN3NIOW4wTXZmdndZX2ZzR1hsbjhaeGJMR004cUVSenM5OGQ0NVcyc2JGVUhPVWF4QXZ1TXRmTlFRb0ZNdmZmeDNUNFdlbW5DNVdfQ01MM09FWENNa0I1d3hvd1hiU0Vvblg5ZFNJbjMyTXE0NjNEQmZBVTU4ZFRJR2ZQVXZhOTBpMU9JNEk4QnREeTNyS0tEeGR5UHhwNldaUW9qS3pQYzVha0JuNTZz?oc=5",
-     "The Globe and Mail",
-     "Wed, 16 Dec 2026 18:16:21 GMT"
-    ],
-    [
-     "Flowserve Corp (FLS) Shares Fall 3.8% -- GF Value Says Still Overvalued - GuruFocus",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDRLaTRiQ3dKX0tWd3FvcFNuVUFlY2hud1dqX1V4aXI0bVRFeUx5a1JETmlpWHE1bXNGMTc2UEFUMkxYYmtqcDRUNGQ3QTRMSmdHb3dQY25rSEstWVZ3NDhQeHdzTGk4TVAycnIzNk5RR2xEeE5PbTRSS084ZFNqMW8tQng2SFlVVjB5QjFCOUNERzE5eHNYWWRUS2ZPdDQwUFNlSkhR?oc=5",
-     "GuruFocus",
-     "Tue, 15 Dec 2026 00:14:01 GMT"
+     "How GXO is Matching Warehouse Robots to Client Growth - Supply Chain Digital",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFBmSGFCX1FKa3RBeXd6UWhWemZZNUVZNHg1X2J3MXR6U2RMWWliSlRuZFdJY1hxcUR4YWhIX0c2M1V0X2pCN1l3a09EQzV5MWRyVWQySUY4TEhGZldPQXU0ejFBVmRqUE9HVWZiTjJ5RTFjak5LUTF1SFdOWTZiQmQ2dHhJaTJfWE5qelpPM2tpb1dZeV9TbDR3?oc=5",
+     "Supply Chain Digital",
+     "Wed, 16 Dec 2026 12:30:52 GMT"
     ]
    ]
   }
@@ -1116,50 +798,80 @@
  "macro": [
   [
    "S&P fut",
-   7072.75,
-   0.56876755
+   7230.5,
+   -0.41662362
   ],
   [
    "Nasdaq fut",
-   26787.0,
-   1.0058352
+   27422.0,
+   -0.8891138
   ],
   [
    "VIX",
-   23.77,
-   -6.4173193
+   20.38,
+   -14.26168
   ],
   [
    "US 10Y",
-   4.895,
-   1.1572688
+   4.9709997,
+   1.5525993
   ],
   [
    "Brent",
-   86.4,
-   2.1276631
+   87.45,
+   -0.29643387
   ],
   [
    "Gold",
-   3698.7,
-   1.6461444
+   3689.9,
+   -1.1969205
   ],
   [
    "Bitcoin",
-   44973.01,
-   0.6133758
+   44593.29,
+   -0.9916977
   ],
   [
    "Dollar",
-   106.477,
-   -0.13224676
+   105.975,
+   -0.066009425
   ]
  ],
  "sectors": [
   [
-   -0.7963101576414666,
+   13.250625127313409,
    "Semis",
-   -6.0443375765435015
+   1.9018997414499639
+  ],
+  [
+   7.3151744504139415,
+   "Tech",
+   1.0194726780018204
+  ],
+  [
+   3.55059190843916,
+   "Software",
+   4.394465029450378
+  ],
+  [
+   0.8744316147804243,
+   "Discretionary",
+   -3.2214735203038525
+  ],
+  [
+   0.726328097387996,
+   "Industrials",
+   -0.6194608586029382
+  ],
+  [
+   -0.37313396321504433,
+   "Utilities",
+   -1.905850817216781
+  ],
+  [
+   -0.7682425151129602,
+   "Financials",
+   -3.8461507255768135
   ],
   [
    -0.9954806194826582,
@@ -1167,191 +879,154 @@
    0.3899935039004987
   ],
   [
+   -1.0242687286474372,
+   "Health",
+   -1.8601286919729954
+  ],
+  [
+   -2.102109823224785,
+   "Staples",
+   -3.4656763013083736
+  ],
+  [
    -2.281294565902925,
    "Comms",
    3.3631016945503855
   ],
   [
-   -2.691615566905714,
-   "Tech",
-   -4.116134660547077
-  ],
-  [
-   -2.89606484442827,
-   "Discretionary",
-   -3.2194677132293625
-  ],
-  [
-   -3.2895403740264784,
-   "Software",
-   2.256114174122814
-  ],
-  [
-   -4.015754670593652,
-   "Staples",
-   -4.089217036089476
-  ],
-  [
-   -4.025622340095081,
-   "Utilities",
-   -3.3625037909763678
-  ],
-  [
-   -4.06397982695249,
-   "Health",
-   -4.804582644866029
-  ],
-  [
-   -5.018392823571993,
-   "Industrials",
-   -2.8103216284142696
-  ],
-  [
-   -5.391463617189574,
-   "Financials",
-   -6.833715694294296
-  ],
-  [
-   -7.415991199527094,
+   -2.572861867933418,
    "Materials",
-   -5.704172929140494
+   -3.943713634314916
   ],
   [
-   -8.96211572025699,
+   -5.016996670798479,
    "Energy",
-   -9.738008087447113
+   -4.2421312611853335
   ]
  ],
  "news": [
   [
-   "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
    "CNBC",
-   "Wed, 16 Dec 2026 22:44:02 GMT"
+   "Thu, 17 Dec 2026 21:15:30 GMT"
   ],
   [
-   "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-   "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+   "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "CNBC",
-   "Thu, 17 Dec 2026 01:34:16 GMT"
+   "Fri, 18 Dec 2026 03:58:03 GMT"
   ],
   [
-   "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-   "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
    "CNBC",
-   "Thu, 17 Dec 2026 00:01:01 GMT"
+   "Thu, 17 Dec 2026 23:21:06 GMT"
   ],
   [
-   "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-   "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "FDA approves Novo's next-generation obesity injection, Glemway",
+   "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
    "CNBC",
-   "Thu, 17 Dec 2026 00:52:38 GMT"
+   "Thu, 17 Dec 2026 23:15:12 GMT"
   ],
   [
-   "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-   "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+   "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+   "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
    "CNBC",
-   "Thu, 17 Dec 2026 01:14:18 GMT"
+   "Thu, 17 Dec 2026 19:15:04 GMT"
   ],
   [
-   "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
-   "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "How managers can coach their teams as AI changes the job",
+   "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
    "CNBC",
-   "Wed, 16 Dec 2026 23:18:14 GMT"
+   "Fri, 18 Dec 2026 05:01:01 GMT"
   ],
   [
-   "Beyond the hype: The race to bring robots into everyday life in Asia",
-   "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "Nvidia options did something interesting during Lutnick's testimony",
+   "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
    "CNBC",
-   "Thu, 17 Dec 2026 03:40:41 GMT"
+   "Thu, 17 Dec 2026 19:19:18 GMT"
   ],
   [
-   "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+   "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
    "CNBC",
-   "Thu, 17 Dec 2026 03:52:12 GMT"
+   "Fri, 18 Dec 2026 01:48:52 GMT"
+  ],
+  [
+   "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+   "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "MarketWatch",
+   "Fri, 18 Dec 2026 02:46:00 GMT"
   ],
   [
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
    "MarketWatch",
-   "Thu, 17 Dec 2026 01:30:00 GMT"
+   "Fri, 18 Dec 2026 01:45:00 GMT"
   ],
   [
-   "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-   "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+   "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
    "MarketWatch",
-   "Thu, 17 Dec 2026 01:16:00 GMT"
+   "Fri, 18 Dec 2026 01:07:00 GMT"
   ],
   [
    "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
    "MarketWatch",
-   "Thu, 17 Dec 2026 01:15:00 GMT"
+   "Fri, 18 Dec 2026 00:00:00 GMT"
   ],
   [
-   "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-   "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+   "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 16 Dec 2026 23:27:00 GMT"
+   "Thu, 17 Dec 2026 23:18:00 GMT"
   ],
   [
-   "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-   "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
+   "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 16 Dec 2026 22:48:00 GMT"
+   "Thu, 17 Dec 2026 23:11:00 GMT"
   ],
   [
-   "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
-   "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-   "MarketWatch",
-   "Wed, 16 Dec 2026 22:46:00 GMT"
-  ],
-  [
-   "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORjRySmZmQ3lKUTl3VEpEQ3hDRkpGUXNhNzZBUEQ2MGlpd3ZLbnhQRU5DT0x6NlQyOTZySHlhYlhNQm4zZlNiZnBLNnp0bjlMVHJteGhVQVR4UzUwUE1SMFRMQXlmaEhPQ0VCaG9sSk12eEp0ZUdQWTlMS0ZRNURYZFVGVm1jZkRfTkJRd1FYMWJpYnJtRVdtSF9nc04xcERnU3hGek1UVUFIZGtPdmFiWEJBUHlNTUhqeHNnaXZ6WFN3V1dxZTY1d05Jdmh6ckhUSzh4bVlwSFFLNlZfQlFKV3pmTkxJSlRhSlpOaHpsWDhIelNSaG5Qak5jTGs?oc=5",
-   "The Motley Fool",
-   "Thu, 17 Dec 2026 00:00:00 GMT"
-  ],
-  [
-   "Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters",
-   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXVuVlNiMndYek12X291OFFXY2E4OXRXZVdsSUtHcFlZRDVYNExXUThzV3FuUS1xV09KS29kQmE1TFFCT254dGx2OWZuMnhvdlpzNHVMTXlaM0xSekdjWnIyZkdpa0E2TVdrSFZJOTFCa3B6Mmo2Q2hxYXduOGJXVUJLZjh2WEVUVHJfb3BlTVNPQ21RemNRbkVGM19PalV5VEhoRTM3M29oMER5Ylc3VUxWM2taSGFLV0tMVDJKdGxlNmM?oc=5",
-   "Reuters",
-   "Wed, 16 Dec 2026 18:20:38 GMT"
-  ],
-  [
-   "Hundreds of students participate in Junior Achievement Stock Market Challenge - CBS News",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVGUwcUJTZDZCeU12R2lzNE81cktUd1dXVDA1djhsb0JoZ2lIM2FiS2laNjNnY2VVLXNSaU16bl9CQ1hzR1FENTg5amhjM200VVNhRVBBbm45WU40WnJvakZYVE82RFNuMHA5N05IclFEeDY3X2JHTVhQNUtBajdWeFNtY2thMVRveFVKc2RoZ2tjcGRiUk1tRg?oc=5",
-   "CBS News",
-   "Thu, 17 Dec 2026 01:17:16 GMT"
-  ],
-  [
-   "The Stock Market Is Doing Something It Didn't Even Do During the Dot-Com Bubble. Here's What Investors Should Do - Nasdaq",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcE5tcE9haFB4a3F5UGxUdTF2UzhyanRyR1VRVmR0SUk2ZUc1d1o4NzhPVjFLY0p5ZTBOUmVKdl9xbmVJRlJwWDNwWFdFV1JZaVRPQk5wYXdUNl9KZFpqVlRDXzRlV3RkNTdtYmVOdk1rWFVJUlpHWWtJaVFWX1VWaEdjeThhX055R3U4QlVVRkRMekQtMy0yNVRmRWRqbVQzdHRMTm5pU2RrZlYwTWh6NkRCWkxuOVJDby11cg?oc=5",
-   "Nasdaq",
-   "Wed, 16 Dec 2026 12:20:00 GMT"
-  ],
-  [
-   "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg.com",
+   "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg",
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
-   "Bloomberg.com",
-   "Thu, 17 Dec 2026 04:57:00 GMT"
+   "Bloomberg",
+   "Thu, 17 Dec 2026 21:35:51 GMT"
   ],
   [
-   "US stocks rally, powered by tech shares - Reuters",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+   "Aldine ISD Middle School Students Build Financial Literacy Skills Through The Stock Market Game - Aldine ISD",
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQazJmVXlfVVBpaXEwWmZuS3BSdlBObVpSQkhnblNlTTcwZ0JwcDYwRlBlWUgyVHN4WjFPZHhDa1Z3S1JLNExSOXRHNUI2OV9wejlqbU1vOGFhUVdrTlVBMWU1eURxM0JvWEkwcGZxbFZPd0dBRTQ0MFAzYWhvT004YzVwckg1ZGtRUm9UcW8zQ1FERjJkckZUQVdqeVRrel90bkM0N2p5RDFGUHlCcmFWdjM4WkVVYzNQRFU4RmRmbHNvSHRBbGlZYlpCRkRPZw?oc=5",
+   "Aldine ISD",
+   "Thu, 17 Dec 2026 23:11:07 GMT"
+  ],
+  [
+   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
    "Reuters",
-   "Thu, 17 Dec 2026 00:14:49 GMT"
+   "Fri, 18 Dec 2026 00:17:31 GMT"
+  ],
+  [
+   "US chem shares soar amid rallies in oil, stock markets - ICIS",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdmpBZlVyakRVdEwtMFZNU3NFRFhuVHRPbzgzN292RGt5UHRoeThBM1RzZFZQTzFGNHh3NTgtMWx1elZ4SzFQS3RKZ2ZxQ2ZWV3FRZHJxVGNqbnluUGFWeFhPYmhDN0ZZLWp1UVhScFl4SFpWS0puUnRlNkp2S2xaOVktb1NnZEpZenQwX0JnaFZNbGt6dGc5QzRHbHhLLUI4aDNRdlhuaHdITEZURmRkY3VnWG53X0VU?oc=5",
+   "ICIS",
+   "Fri, 18 Dec 2026 00:22:16 GMT"
+  ],
+  [
+   "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound - The Motley Fool",
+   "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdU5vSW1CenlkWV9GUnd2NjExRFFvbGV2MkE0T1Z0aHVyOGFJeHlwcVZ5cDllckZGbS1JWTVWQWw0bEpZT1p5Z0JncWgzQ2w0QnJFX0g5MzhaaUtjZkNhOTRWQXR4YTFKV2YtVkVNa3BWUTM1ekhfM2JOY0JLNGNkYWh4YnBOWlVhUmYydzQtZ1NWU2Qwc0hYNWdidlZrWGJKMEdPbGJtR2dmUlVvZG9PZW1UWEZTdk1wdUNwdU52MFlVb0t3Q0tLNkZjYkMyajFyVmtnOQ?oc=5",
+   "The Motley Fool",
+   "Thu, 17 Dec 2026 22:47:28 GMT"
+  ],
+  [
+   "Stock market forecast 2027: Why the S&P 500 could rise about 25% by year-end - Chase Bank",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOHFxMVN5eVZ0bDJVbGdiUlBlOTRTYnFoRExzTmZSdDcxUl80NEVXc05WZUpydkxndUJ6RXNocTNKMl9NNnlqWDZoTDJkcEY4S3BrQkEwOThhX1NyTGJqS0hoUW1vTVVVbEFGX0RCaHdFclExTzBCYl9tQnBpRUhONFF1eVhzMTUyZ284U25UZmVXMUVfaDlnRG1zbVd0eUlFT0dhQTlnc01nX3RDa0piWjFlZXpQT0lDV2pabkhkaw?oc=5",
+   "Chase Bank",
+   "Thu, 17 Dec 2026 18:11:23 GMT"
   ]
  ],
  "cal": [
-  [
-   "2026-12-17 08:30:00-05:00",
-   "Philly Fed Manufacturing Index",
-   "Medium",
-   "12.3",
-   "6.3"
-  ],
   [
    "2026-12-18 10:00:00-05:00",
    "Revised UoM Consumer Sentiment",

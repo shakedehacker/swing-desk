@@ -926,5 +926,25 @@
   "stop": 14.88,
   "conf": 6.3,
   "verdict": null
+ },
+ {
+  "asof": "2026-12-17",
+  "t": "ROIV",
+  "tier": "solid",
+  "buy": 42.3,
+  "tgt": 43.57,
+  "stop": 39.15,
+  "conf": 6.0,
+  "verdict": null
+ },
+ {
+  "asof": "2026-12-17",
+  "t": "SAIC",
+  "tier": "solid",
+  "buy": 148.79,
+  "tgt": 153.25,
+  "stop": 134.67,
+  "conf": 6.0,
+  "verdict": null
  }
 ]
