@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "momentum": [
   {
    "t": "CHTR",
@@ -7,7 +7,7 @@
    "gain": 48.85724021134581,
    "buy": 178.41839813232423,
    "stop": 116.51429094587053,
-   "exit": "2027-01-19"
+   "exit": "2027-01-20"
   },
   {
    "t": "PTC",
@@ -15,7 +15,7 @@
    "gain": 40.32142639160157,
    "buy": 200.50140747070313,
    "stop": 192.605708530971,
-   "exit": "2027-01-19"
+   "exit": "2027-01-20"
   },
   {
    "t": "CBOE",
@@ -23,7 +23,7 @@
    "gain": 37.6756750883658,
    "buy": 375.49260498046874,
    "stop": 305.58860560825894,
-   "exit": "2027-01-19"
+   "exit": "2027-01-20"
   },
   {
    "t": "HAS",
@@ -31,7 +31,7 @@
    "gain": 35.46197030970899,
    "buy": 107.17139968872071,
    "stop": 79.89999498639787,
-   "exit": "2027-01-19"
+   "exit": "2027-01-20"
   },
   {
    "t": "RCL",
@@ -39,7 +39,7 @@
    "gain": 34.53105744012619,
    "buy": 324.47218505859377,
    "stop": 252.4271240234375,
-   "exit": "2027-01-19"
+   "exit": "2027-01-20"
   }
  ],
  "picks": [
@@ -77,8 +77,8 @@
       "date": "2026-12-15"
      }
     ],
-    "iv": 0.43958079956054685,
-    "imove": 5.538197508362561
+    "iv": 0.47058634887695316,
+    "imove": 5.928830711953799
    },
    "news": [
     [
@@ -124,16 +124,16 @@
      "Fri, 18 Dec 2026 22:43:17 GMT"
     ],
     [
-     "Is PVH (PVH) Still A Bargain After A 32% Rise? - Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVmxwSmNKX1BGSHJZOWNNUHRnY0p0d0pfVkdhZXhHbTdBNTVsN0dvSUJKUTVMWHZ0MmprX1MwOU5ZMjgzdlJ3ckJ1M2EzdkE2NnpENUhqd3Z6QUZBYmRwQ2lvMlZYbWNtWktLRDhIZzZVeHZkamFvR1g5YnBIT1FPSWFzcERtRFRyT2xmUTFFT2c5UHc?oc=5",
-     "Yahoo Finance",
-     "Fri, 18 Dec 2026 05:15:00 GMT"
-    ],
-    [
      "PVH (PVH) is a Top-Ranked Value Stock: Should You Buy? - Nasdaq",
      "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWmg2anhMWTRhMjViR0x1MUNZODFtWER0emV4TW5Oek93NTlnU25EMVVCWTVNeThQQnFQSExTM2hDWW5FaTlpbVRMTTFUQ0pPdWxzQmd4dHBwM0FfYlBGRU5wZk5ka19sX282VWEwMzZuZWhmWUcyTEZockkycnRsd2NwRQ?oc=5",
      "Nasdaq",
      "Wed, 16 Dec 2026 19:44:00 GMT"
+    ],
+    [
+     "PVH Corp. (PVH) Stock Forecasts - Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd1E4eDVQbDhWc0hROS02eUJXcFNEMGR4bHBoQ3hpYXhEc0xrSHZCemdoc0NFZlI0WkQ0VG1hN0dBMHg4c3g0dzQ3RXluWU1mWEhFNG5HQnlPSlFxWC14MmhwVGFsNk1UTXk2Z1lrS0hNZDVQNzQ5cndYeXBqMmNZZzVyb19vaG42cF9ZQWFuMA?oc=5",
+     "Yahoo Finance",
+     "Wed, 16 Dec 2026 19:46:05 GMT"
     ],
     [
      "PVH Corp Price Target Maintained With a $115.00/Share by BTIG - Webull",
@@ -169,6 +169,14 @@
     ],
     "moves": [
      {
+      "firm": "UBS",
+      "action": "main",
+      "to": "Neutral",
+      "pt": 109.0,
+      "prior": 96.0,
+      "date": "2026-12-22"
+     },
+     {
       "firm": "Citigroup",
       "action": "main",
       "to": "Neutral",
@@ -191,20 +199,18 @@
       "pt": 130.0,
       "prior": 99.0,
       "date": "2026-12-14"
-     },
-     {
-      "firm": "Goldman Sachs",
-      "action": "up",
-      "to": "Neutral",
-      "pt": 102.0,
-      "prior": 74.0,
-      "date": "2026-12-10"
      }
     ],
-    "iv": 0.301215484008789,
-    "imove": 3.794958389186708
+    "iv": 0.30292445129394524,
+    "imove": 3.8164893531641777
    },
    "news": [
+    [
+     "Are Options Traders Betting on a Big Move in The Clorox Company Stock?",
+     "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-122200423.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Tue, 22 Dec 2026 12:22:00 +0000"
+    ],
     [
      "How Is Clorox\u2019s Stock Performance Compared to Other Consumer Staples Stocks",
      "https://www.barchart.com/story/news/9377616/how-is-cloroxs-stock-performance-compared-to-other-consumer-staples-stocks?.tsrc=rss",
@@ -236,12 +242,6 @@
      "Fri, 18 Dec 2026 18:09:09 +0000"
     ],
     [
-     "Clorox Is Down 15% From Its High. Is Its Dividend Yield a Bargain Now?",
-     "https://www.tikr.com/blog/clorox-is-down-15-from-its-high-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261218-rj6ph6j6&.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Fri, 18 Dec 2026 15:30:54 +0000"
-    ],
-    [
      "Is Clorox (CLX) Below Fair Value on Future Cash Flow? - Yahoo Finance",
      "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWEdyQ21oSFJ1NTZlWEd3VFJWQ0xkUkdjZDEza2pSU1VPQXpRUEtXZXRRbDNLZElOYzhhYWRVZ01IcXFvM1NlZnVLWUVOSkpEX29ySUdLdDRQd0k4cU9wcUdrMVozM242aWJBQ1BVWVpRTkRQTktFOUtqemtEWHpHOTV2OW44NkhwcmFEbEJ6aGltM0JMUllv?oc=5",
      "Yahoo Finance",
@@ -260,10 +260,10 @@
      "Mon, 21 Dec 2026 16:14:01 GMT"
     ],
     [
-     "Target, US Foods among top momentum-rated large-cap stocks, up 62%, 45% YTD (KO) - Seeking Alpha",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN2dTSC1Ub09sbTh6TlZYZGZTeHJ3aUJJbnZIQ1lqQzBoVFcwTGwwVmhkeDRQaGFOdnFIWTJTWGV1aFFmc2dCcGhoRmljVHU0Vy0tRl92LWh3dzMzc3pkRGZjTFJNb050VUY4WFJTbjh1WnZKdWF5Q0FaZUJCaTROM3R6Zm84OW9SejZYckNqVjZ2eTVLd3czam1FUDBZYnI0YVMxU012XzFMOEZM?oc=5",
-     "Seeking Alpha",
-     "Wed, 16 Dec 2026 16:30:39 GMT"
+     "Clorox (NYSE:CLX) Stock Forecast & Analyst Predictions - Simply Wall St",
+     "https://news.google.com/rss/articles/CBMickFVX3lxTE00azJEY0kzYXJpb1B6eXBHbTBzbms2R2NBMExiQ2laQTBtb2hicThpamdURnRab19ZVDI4eElPU01xZEtIci1Bd2xJcTBxNmRXejJnQmEtM0cwNjVIalAwY2huaGhwa3hGV0lLYVozY3JzZw?oc=5",
+     "Simply Wall St",
+     "Fri, 18 Dec 2026 08:00:00 GMT"
     ]
    ]
   },
@@ -278,7 +278,7 @@
    "days": null,
    "conf": null,
    "s": null,
-   "ed": 62,
+   "ed": 61,
    "name": "Accenture plc",
    "drop": -6.510214400529312,
    "rvol": 0.7282259390580126,
@@ -287,8 +287,8 @@
     "short": 0.0382,
     "dtc": 4.02,
     "ratings": [
-     13,
-     14,
+     12,
+     15,
      0
     ],
     "moves": [
@@ -325,10 +325,34 @@
       "date": "2026-12-18"
      }
     ],
-    "iv": 0.4626740522904829,
-    "imove": 5.8291451449672005
+    "iv": 0.46178627707741476,
+    "imove": 5.817960228615269
    },
    "news": [
+    [
+     "The Open Question Under Accenture's Stock Price",
+     "https://www.trefis.com/stock/acn/articles/637562/the-open-question-under-accenture-s-stock-price/2026-12-22?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Tue, 22 Dec 2026 23:14:37 +0000"
+    ],
+    [
+     "System Integration Market Forecast to Grow from $521.1 Billion (2026) to $1.09 Trillion by 2033, Profiling Accenture, IBM, Capgemini & 12 Other Key Players",
+     "https://finance.yahoo.com/technology/articles/system-integration-market-forecast-grow-154200065.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Tue, 22 Dec 2026 15:42:00 +0000"
+    ],
+    [
+     "Dear Cybersecurity Industry, Meet Your New $12 Billion Challenger",
+     "https://www.barchart.com/story/news/9395982/dear-cybersecurity-industry-meet-your-new-12-billion-challenger?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Tue, 22 Dec 2026 14:43:12 +0000"
+    ],
+    [
+     "Tuesday\u2019s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More",
+     "https://247wallst.com/investing/2026/12/22/tuesdays-biggest-dividend-stock-calls-from-wall-street-accenture-johnson-johnson-verizon-and-more/?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Tue, 22 Dec 2026 13:54:15 +0000"
+    ],
     [
      "Accenture Is Getting Paid to Make AI Actually Work",
      "https://www.fool.com/investing/2026/12/21/accenture-is-getting-paid-to-make-ai-actually-work/?.tsrc=rss",
@@ -342,40 +366,16 @@
      "Mon, 21 Dec 2026 13:15:14 +0000"
     ],
     [
-     "Is Accenture Stock Riskier Than It Looks?",
-     "https://www.trefis.com/stock/acn/articles/637047/is-accenture-stock-riskier-than-it-looks/2026-12-21?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Mon, 21 Dec 2026 12:42:19 +0000"
-    ],
-    [
-     "What Is Accenture (ACN) Telling Investors With Its Americas Leadership Shakeup?",
-     "https://finance.yahoo.com/markets/stocks/articles/accenture-acn-telling-investors-americas-200511167.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Sun, 20 Dec 2026 20:05:11 +0000"
-    ],
-    [
-     "Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot",
-     "https://www.marketbeat.com/articles/accenture-stock-slides-after-earnings-but-cash-flow-remains-a-bright-spot/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Sat, 19 Dec 2026 13:35:00 +0000"
-    ],
-    [
-     "Warehouse Assessment Service Market Forecast to Grow from $4.59 Billion (2026) to $7.31 Billion by 2032, Profiling Accenture, Fortna, Jones Lang LaSalle & 16 Other Key Players",
-     "https://finance.yahoo.com/technology/articles/warehouse-assessment-market-forecast-grow-212900556.html?.tsrc=rss",
-     "feeds.finance.yahoo.com",
-     "Fri, 18 Dec 2026 21:29:00 +0000"
-    ],
-    [
-     "ACN Stock Falls After Earnings. Is AI Eating Accenture\u2019s Business? - Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS185SjNFeGRva24wRkJ6enFSeWYyNTZnanlPNnRTWE5CT21JUUV6MmdwVjZDOVE1Qk41RDFReWktY1lIbVVuTHZ1SEFibVJ0OVBuaXVUZEF2bU1qdjJyQXZlbUs2QkxrTmVFSHBZWjVtUl9yYURhLVp0Y1ZSMlhuclRFZDE0ZnBRZWJaSXNEMnAyREtvcUN3?oc=5",
+     "Accenture (ACN) Stock Falls Despite Strong Q1 Earnings Results - Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbWp5cTBnRXkzQWFTRkFGMlk1cGdXa3hLRXNNUDRIWGV0TW9nT0FpUFlQS1FlUGJVTm9HcU05cW1NSG5jQWdKa21aTkY4WHEwNHFsdi1Hc0VqY2wyTkI0RjI0MERZVnJjbWk1b3lvUFhFNnFXWnhtNlZDV1FJY3F5VkFlUHF4WERYN2l6emU1VXlDX290clFSbWluOG4tWUE?oc=5",
      "Yahoo Finance",
-     "Fri, 18 Dec 2026 16:57:11 GMT"
+     "Thu, 17 Dec 2026 23:16:33 GMT"
     ],
     [
-     "Accenture Stock Price Forecast. Should You Buy ACN? - StockInvest.us",
-     "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12am5rZUNPMU9aMlZyMFloWjNLRElJRU80N1RqWmliR24xcGhYTWNYYzVHb0M3LWRQUDkwRUFlR3pvVTh3YzhB?oc=5",
-     "StockInvest.us",
-     "Fri, 18 Dec 2026 22:40:05 GMT"
+     "ACN Stock Falls After Earnings. Is AI Eating Accenture\u2019s Business? - 24/7 Wall St.",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnc2bl8yR1NKS2pHUHJVcEtrQldxTmJNY0xFelFyV0pCbHFmQkp1bnFTVzdLVU5MeWFBWGRuakc0c3pxOEVMcnRmNVJFVkJOeVNSdXYtbFM2MUx0azEzT2UzRFlDa3NZVmR4RUxsRWRBRndaY3RXVjg0T0dkTUF5ZWV2OU1JcjQ3ZXoyUWtvbmVyQ25nc1FMbjhhT3V4alpqSFpnRXhqempTTlE?oc=5",
+     "24/7 Wall St.",
+     "Fri, 18 Dec 2026 16:57:00 GMT"
     ],
     [
      "Accenture (ACN) Stock Falls After Q1 Earnings Lift Margins - Webull",
@@ -395,43 +395,43 @@
  "macro": [
   [
    "S&P fut",
-   7411.25,
-   -0.04720321
+   7373.0,
+   -0.14220898
   ],
   [
    "Nasdaq fut",
-   28075.25,
-   -0.36287817
+   27735.75,
+   -0.2831257
   ],
   [
    "VIX",
-   17.0,
-   -2.2426648
+   17.35,
+   2.0588257
   ],
   [
    "US 10Y",
-   5.0099998,
-   0.6226081
+   5.011,
+   0.019968152
   ],
   [
    "Brent",
-   88.4,
-   -0.2144653
+   90.68,
+   -0.72257066
   ],
   [
    "Gold",
-   3613.1,
-   -0.6270746
+   3597.9,
+   -0.26058677
   ],
   [
    "Bitcoin",
-   45521.93,
-   -0.4579819
+   47187.25,
+   5.4409475
   ],
   [
    "Dollar",
-   106.272,
-   0.109278835
+   106.317,
+   0.19602501
   ]
  ],
  "sectors": [
@@ -503,134 +503,127 @@
  ],
  "news": [
   [
-   "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "Trump says 'no immediate plan' for new military action against Iran",
+   "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
    "CNBC",
-   "Mon, 21 Dec 2026 22:08:11 GMT"
+   "Wed, 23 Dec 2026 03:11:07 GMT"
   ],
   [
-   "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
+   "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
    "CNBC",
-   "Tue, 22 Dec 2026 04:04:18 GMT"
+   "Wed, 23 Dec 2026 04:45:19 GMT"
   ],
   [
-   "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-   "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
    "CNBC",
-   "Tue, 22 Dec 2026 03:10:35 GMT"
+   "Tue, 22 Dec 2026 23:45:21 GMT"
   ],
   [
-   "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
+   "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
    "CNBC",
-   "Tue, 22 Dec 2026 02:48:32 GMT"
+   "Tue, 22 Dec 2026 21:20:44 GMT"
   ],
   [
-   "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-   "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+   "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
    "CNBC",
-   "Tue, 22 Dec 2026 01:14:14 GMT"
+   "Tue, 22 Dec 2026 22:38:03 GMT"
   ],
   [
-   "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+   "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
    "CNBC",
-   "Mon, 21 Dec 2026 21:04:44 GMT"
+   "Tue, 22 Dec 2026 13:12:44 GMT"
   ],
   [
-   "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
    "CNBC",
-   "Tue, 22 Dec 2026 02:53:49 GMT"
+   "Tue, 22 Dec 2026 23:56:51 GMT"
   ],
   [
-   "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
    "CNBC",
-   "Mon, 21 Dec 2026 18:45:08 GMT"
+   "Tue, 22 Dec 2026 18:18:48 GMT"
   ],
   [
    "Is it fair to ask a family member for a loan right before Christmas?",
    "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
    "MarketWatch",
-   "Tue, 22 Dec 2026 01:35:00 GMT"
+   "Wed, 23 Dec 2026 01:00:00 GMT"
+  ],
+  [
+   "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "MarketWatch",
+   "Wed, 23 Dec 2026 00:30:00 GMT"
+  ],
+  [
+   "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
+   "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "MarketWatch",
+   "Wed, 23 Dec 2026 00:16:00 GMT"
   ],
   [
    "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
    "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
    "MarketWatch",
-   "Mon, 21 Dec 2026 23:45:00 GMT"
+   "Wed, 23 Dec 2026 00:10:00 GMT"
   ],
   [
-   "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+   "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
    "MarketWatch",
-   "Mon, 21 Dec 2026 23:35:00 GMT"
+   "Wed, 23 Dec 2026 00:01:00 GMT"
   ],
   [
-   "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-   "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
+   "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
    "MarketWatch",
-   "Mon, 21 Dec 2026 23:25:00 GMT"
+   "Tue, 22 Dec 2026 22:45:00 GMT"
   ],
   [
-   "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
-   "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-   "MarketWatch",
-   "Mon, 21 Dec 2026 22:47:00 GMT"
-  ],
-  [
-   "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "MarketWatch",
-   "Mon, 21 Dec 2026 22:07:00 GMT"
-  ],
-  [
-   "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
-   "Bloomberg.com",
-   "Tue, 22 Dec 2026 04:29:56 GMT"
-  ],
-  [
-   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+   "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
    "Reuters",
-   "Tue, 22 Dec 2026 00:04:07 GMT"
+   "Wed, 23 Dec 2026 00:22:05 GMT"
   ],
   [
-   "Stocktwits - Stock Market Live Quotes, Social Community Discussions, News, Stock Rankings & Earnings - Stocktwits",
-   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CbWhDSkpSUGlnTUNHUHlsQmt4YkQ5TDVCRFNEX0t3dThqQzNOdEw4aVA4SE5mb01lXzZN?oc=5",
-   "Stocktwits",
-   "Tue, 22 Dec 2026 02:58:21 GMT"
-  ],
-  [
-   "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make - Nasdaq",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSldHOFJ2N05CWHhDYk53cHh1dmdaRUMwZ2RVUGp5Z3VZVUlCY1RCckxpMXh3RW1aTzRLWk1YbGU5UTlSTklLSzkyM204RnQ1M1dkZ2FGTGpaTm9lUXFOR3k5cWhmZkVENnU3dWlHWjZMQlRYTEIwdTVGdkJqelpGcVdId0M1OTc0UlRmaWVKSzhCZGZDYTdQcE5HNmFrV1E2c24zU2dYWUFKbGZDVW1JNVR3?oc=5",
+   "The Stock Market Sounds an Alarm for the First Time in 27 Years. History Says This Could Come Next - Nasdaq",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0pXVHNXdGZRQTJTcUo2cC1uTTNualo5dkRSbUFfU2tLT3M2SG9GdGZKbGZUNlF0U3VRcVdFRHBYeWRldXF3SzlxMnh6OUxZek92RXFtY2VPM2lpYXVaNFV0YkFmLXZPVnpmdVZRZzhBTW11REJCY00zS0dWNHVZaVdXRWs3RkQ4ZldBbFhBY0NQbTR5NkowdVFfT08tRHVBb3oxbUxVSVc0dw?oc=5",
    "Nasdaq",
-   "Mon, 21 Dec 2026 22:20:00 GMT"
+   "Wed, 23 Dec 2026 00:20:00 GMT"
   ],
   [
-   "Stock markets rise on AI recovery - AFP.com",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UaU82dWVyb0FMSUQ5Y1BwODBTYncyd1ljTnlrZ0pjc2xoSnNHQ1Y4NkVEOFhPYVU2eTN5M1ljbGhlZzdzcTNvSGs1dDZHSlFhY2Fobzdjd1JSNE9WaFVwRy1rcw?oc=5",
-   "AFP.com",
-   "Tue, 22 Dec 2026 01:41:15 GMT"
+   "Consumer confidence slumps amid stock market setback: Conference Board - CFO Dive",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZS15cmdfQTRfNFZCSUtvTEVtNU11bVduckY0bnJFY21FbkdvMjN2UGRTZ3RrVzVKc0E2eDFvLXVqcjRKYmdPN0s1d01UWW44Q3oyTl9hc2FtR0d4MW9KbEVnMWFZMjd4YTlaN011dFBJM3RTa3QyVU1VOFNGQmFkQW9TNjQ4UzhKaW5KS0pmTWZaNi12NlZCbXR4ckZ5WlFiMTc1aFk5OGg?oc=5",
+   "CFO Dive",
+   "Tue, 22 Dec 2026 21:37:37 GMT"
   ],
   [
-   "S&P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+   "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
    "Bloomberg.com",
-   "Mon, 21 Dec 2026 21:14:21 GMT"
+   "Wed, 23 Dec 2026 04:00:00 GMT"
+  ],
+  [
+   "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+   "Investor's Business Daily",
+   "Wed, 23 Dec 2026 03:56:00 GMT"
+  ],
+  [
+   "The stock market's Santa Claus rally could finally return after 3 years of coal - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFFfY2F4VFZrbHlQSmFHLWIxVTVycEhDcmJmY2dVNUwtbTVBXzlNVXVlQmp2bVFNYjg3djJ5NmpmSk5xcmpPal9VajdaMHhIeFkwZlk2a0pVME5xT2JVSWNQNTBxWi1LcTlZUVkwOXN1ekpHXzZzbEdrczF6YnBUdWlMeUdXcEo5cWEzeE56UjJncDdUbk9wWHVfbGdpX2JGUndrUEYtLTYyQXFyUjBMamZpbVJyNG4zRHY1a2dON0N1czVxTHhrZXh2NmpWYkxI?oc=5",
+   "Yahoo Finance",
+   "Tue, 22 Dec 2026 13:06:50 GMT"
   ]
  ],
  "cal": [
-  [
-   "2026-12-22 10:00:00-05:00",
-   "CB Consumer Confidence",
-   "Medium",
-   "101.6",
-   "103.3"
-  ],
   [
    "2026-12-23 08:30:00-05:00",
    "Core PCE Price Index m/m",
