@@ -1,63 +1,245 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "momentum": [
   {
    "t": "CHTR",
-   "c": 179.17999267578125,
-   "gain": 46.61846161554681,
-   "buy": 182.7635925292969,
-   "stop": 121.08715384347099,
-   "exit": "2027-01-21"
-  },
-  {
-   "t": "PTC",
-   "c": 196.42999267578125,
-   "gain": 42.9954153675246,
-   "buy": 200.35859252929689,
-   "stop": 192.38426426478796,
-   "exit": "2027-01-21"
+   "c": 184.47000122070312,
+   "gain": 53.34336531223689,
+   "buy": 188.15940124511718,
+   "stop": 127.55144391741072,
+   "exit": "2027-01-22"
   },
   {
    "t": "APP",
-   "c": 497.6000061035156,
-   "gain": 37.20539525612114,
-   "buy": 507.55200622558596,
-   "stop": 334.94600568498885,
-   "exit": "2027-01-21"
+   "c": 505.6499938964844,
+   "gain": 44.83668111738235,
+   "buy": 515.7629937744141,
+   "stop": 359.18870326450894,
+   "exit": "2027-01-22"
   },
   {
-   "t": "IDXX",
-   "c": 724.4299926757812,
-   "gain": 36.16743360365753,
-   "buy": 738.9185925292969,
-   "stop": 636.32861328125,
-   "exit": "2027-01-21"
+   "t": "GEN",
+   "c": 32.81999969482422,
+   "gain": 42.69194812188364,
+   "buy": 33.476399688720704,
+   "stop": 26.79428563799177,
+   "exit": "2027-01-22"
+  },
+  {
+   "t": "PTC",
+   "c": 196.94000244140625,
+   "gain": 42.40516173963458,
+   "buy": 200.8788024902344,
+   "stop": 192.84712437220983,
+   "exit": "2027-01-22"
   },
   {
    "t": "CBOE",
-   "c": 373.1000061035156,
-   "gain": 35.87097875003964,
-   "buy": 380.56200622558595,
-   "stop": 313.52860369001115,
-   "exit": "2027-01-21"
+   "c": 373.3699951171875,
+   "gain": 41.15413050566834,
+   "buy": 380.83739501953124,
+   "stop": 315.6671578543527,
+   "exit": "2027-01-22"
   }
  ],
  "picks": [
   {
+   "t": "KEYS",
+   "kind": "WATCH",
+   "rule": "watch",
+   "c": 307.6300048828125,
+   "buy": 299.5019989013672,
+   "tgt": 314.38752070162894,
+   "stop": 276.61813572474887,
+   "days": null,
+   "conf": null,
+   "s": null,
+   "ed": null,
+   "name": "Keysight Technologies Inc.",
+   "drop": -6.942338502526435,
+   "rvol": 0.43599430646641746,
+   "dd": {
+    "ind": "Scientific & Technical Instruments",
+    "short": 0.0183,
+    "dtc": 1.49,
+    "ratings": [
+     10,
+     2,
+     0
+    ],
+    "moves": [],
+    "iv": 0.42781639083862305,
+    "imove": 5.389979890267658
+   },
+   "news": [
+    [
+     "Electromagnetic Simulation Software Market Forecast to Grow from $2.87 Billion (2025) to $11.37 Billion by 2035, Profiling ANSYS, Dassault Systemes, Keysight Technologies & Other Key Players",
+     "https://finance.yahoo.com/technology/articles/electromagnetic-simulation-software-market-forecast-152500406.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Mon, 21 Dec 2026 15:25:00 +0000"
+    ],
+    [
+     "Is Keysight's Record Sales Growth Still Improving?",
+     "https://www.trefis.com/stock/keys/articles/636724/is-keysight-s-record-sales-growth-still-improving/2026-12-18?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 18 Dec 2026 15:24:14 +0000"
+    ],
+    [
+     "Electronic Load Market Forecast to Grow from $3.98 Billion (2026) to $6.21 Billion by 2032, Profiling AMETEK, Keysight Technologies, Chroma ATE & 18 Other Key Players",
+     "https://finance.yahoo.com/energy/articles/electronic-load-market-forecast-grow-170500238.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 17 Dec 2026 17:05:00 +0000"
+    ],
+    [
+     "Keysight Establishes Certification Body to Support EU Cyber Resilience Act Conformity Assessment",
+     "https://finance.yahoo.com/technology/articles/keysight-establishes-certification-body-support-160000533.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 17 Dec 2026 16:00:00 +0000"
+    ],
+    [
+     "Is Keysight Stock Outperforming the Nasdaq?",
+     "https://www.barchart.com/story/news/9329970/is-keysight-stock-outperforming-the-nasdaq?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 17 Dec 2026 14:04:31 +0000"
+    ],
+    [
+     "Keysight Showcases What It Takes to Make AI Real at CES 2027",
+     "https://finance.yahoo.com/technology/ai/articles/keysight-showcases-takes-ai-real-160000983.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 16 Dec 2026 16:00:00 +0000"
+    ],
+    [
+     "Get Paid 9.3% A Year To Wait For KEYS Stock To Go On Sale - Trefis",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSGNfeksteW4xODZqMHk1NFhNdE4yUGNGcE56ZXE3MjkxZFJCRFVJbXJWRFNKQW1NSWlwellUMTY4TUg1LWJWOEtTZnZsUl9kNDJ4bjYyam9HMnRNMkR0cmRuRDA1dGQxd0JQdHJfc1FnZzMzSS1HS25tNXJNWE5EeE9PWEVqSlRtRjhiNHJZcFVNV1VKYi1HcS16dVJpZFdSTjRRZXdyRDIxR0ctNm80NjNZQmVJSmZjTGNaU1dUN3NjdUI1?oc=5",
+     "Trefis",
+     "Fri, 18 Dec 2026 16:29:48 GMT"
+    ],
+    [
+     "Keysight Technologies, Inc. (KEYS) latest stock news and headlines - Yahoo Finance Australia",
+     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2OFRTTXp5NWcxbHRXbk82bkpKRmJ4dFpieWRhSkNETms4M1VTcS1PNktqUHFhNURKcEFRa2pwcWdsTlRTY3ZhellES2p6NEFmRWQ1Z0VJRjY?oc=5",
+     "Yahoo Finance Australia",
+     "Tue, 22 Dec 2026 23:48:54 GMT"
+    ],
+    [
+     "3 Key Takeaways Investors Should Know About Carnival Stock - The Motley Fool",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM290WEVVTFJRSTc5RlBGX1pVT29jYmhRRndYZURvcGc3d3ZmeklhWlVXZ3J3OC1BUURHZGxXQzFkZzFjT2lBcjRYRTZuU1JabVRTdnlINkgwN1pKTWl0VklNbnNUTWdieHZkak9pSUlRc0xWbjlqYmNJalQ3RTZEZlFaY3ExTDIyYnFvT3QzSThCRWhCd2NVUGdneDVoLXdjZDg5VXhsWEk5Umw3azlR?oc=5",
+     "The Motley Fool",
+     "Mon, 21 Dec 2026 02:01:00 GMT"
+    ],
+    [
+     "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjZydzFaSmQtb2cxaDF1emZtTnRfYWFaVEMzLU9Kc0FuZTIzc0M0M1FNUzFIMjhfT20xNUdLenNrQk1VV25RNUtuNTZUS2Fob3ZRUktnVHRsRE4wOXBUNHlWOUh6TzR2WXlNOExTYVprTlFOOEhRZFp6dnJKalFTcDNvOGYxZUUw?oc=5",
+     "Seeking Alpha",
+     "Wed, 23 Dec 2026 14:31:00 GMT"
+    ]
+   ]
+  },
+  {
+   "t": "MPWR",
+   "kind": "WATCH",
+   "rule": "watch",
+   "c": 1435.27001953125,
+   "buy": 1383.9030395507814,
+   "tgt": 1447.817929954886,
+   "stop": 1220.3315761021206,
+   "days": null,
+   "conf": null,
+   "s": null,
+   "ed": null,
+   "name": "Monolithic Power Systems, Inc.",
+   "drop": -6.798830702138348,
+   "rvol": 0.416140617530613,
+   "dd": {
+    "ind": "Semiconductors",
+    "short": 0.0421,
+    "dtc": 1.26,
+    "ratings": [
+     16,
+     0,
+     0
+    ],
+    "moves": [],
+    "iv": 0.5117236328125,
+    "imove": 6.4471117734114625
+   },
+   "news": [
+    [
+     "Could You Have Seen Monolithic Power Stock's Run Coming?",
+     "https://www.trefis.com/stock/mpwr/articles/637952/could-you-have-seen-monolithic-power-stock-s-run-coming/2026-12-23?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 23 Dec 2026 15:30:04 +0000"
+    ],
+    [
+     "Navitas Semiconductor Just Gained 18% in a Month: Take Profits, or Buy More?",
+     "https://www.tikr.com/blog/navitas-semiconductor-just-gained-18-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-pg8238cx&.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Wed, 23 Dec 2026 13:07:02 +0000"
+    ],
+    [
+     "Monolithic Power Systems Tops $1 Billion in Q3 Sales \u2013 a Company First \u2013 All-Time Highs Within Reach",
+     "https://finance.yahoo.com/markets/stocks/articles/monolithic-power-systems-tops-1-145748274.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Tue, 22 Dec 2026 14:57:48 +0000"
+    ],
+    [
+     "What Changed For Monolithic Power Stock, And What Didn't?",
+     "https://www.trefis.com/stock/mpwr/articles/636871/what-changed-for-monolithic-power-stock-and-what-didn-t/2026-12-18?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 18 Dec 2026 20:44:53 +0000"
+    ],
+    [
+     "Monolithic Power Systems (MPWR) Rides Data Center Hopes As Investors Ask If It Is Fully Valued",
+     "https://finance.yahoo.com/markets/stocks/articles/monolithic-power-systems-mpwr-rides-011455238.html?.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Fri, 18 Dec 2026 01:14:55 +0000"
+    ],
+    [
+     "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats\u2019 Products \u201cWill Never Work\u201d",
+     "https://www.tikr.com/blog/palantir-soars-6-in-ai-rally-as-karp-says-sovereign-ai-copycats-products-will-never-work?ref=yahoofinance&tlnk=yf-261217-x958wj2w&.tsrc=rss",
+     "feeds.finance.yahoo.com",
+     "Thu, 17 Dec 2026 22:04:45 +0000"
+    ],
+    [
+     "Monolithic Power Systems (Nasdaq:MPWR) - Stock Analysis - Simply Wall St",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYk1pc3V6UzVhREwwMFQwOFZSRmo0TnBRODJibGFKVUl3T1pnbVRKclFjZ3ZTenpwQllhZDQ0RVBZWWYzUm5yTW9fTXEzZGliMEdxMlM2RnU5UTItbGZoQlFXd2I2NEd0MTk4WHdtNUhGLUNReWRRcnVkU1FNS2E4dGR2dzN0UG9DNkYw?oc=5",
+     "Simply Wall St",
+     "Tue, 22 Dec 2026 01:38:50 GMT"
+    ],
+    [
+     "Monolithic Power Systems retreats 9% amid tech and semiconductor sell-off (MPWR) - Seeking Alpha",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFhMbGF2a1g2Y3pESi02Sk5pYUxvMzBiZEo3UDl6b284cDFjX0RvVWhzUHBjZF9CaldMeUxkbmlONWRZSWctWXJTY21Qb050bDJiNHVRa0QxbjhQeFBoMHdMcTJXWVcwZWUxeFpNTTF6VVZWR3NFczBHaGlJREhQYmNWVVRpM2ROV3BPNmdxRENqRXNmVlhvZlNseW5HazNpOWpma0FLVUtuUUxjbVpqZ3RXWjRncFVRN3c?oc=5",
+     "Seeking Alpha",
+     "Tue, 22 Dec 2026 15:31:19 GMT"
+    ],
+    [
+     "Monolithic Power Systems, Inc. (MPWR) Stock Forecasts - Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdkMzdnduc05FbmRPbnNOSTZtNUM3aWhqZFpEMk0xdDRMdVR6c0VYVWdQenkzaXBJeTkzSXpRVEZmelNfS0JwR0dmQ2xJU2JxRmVWUGg2cEdFOUhvaW0wcEJ1Q2hwdmQ4WGNoNk9ZU2ZRZmkwS1lMOTBmMXgyRVRTcUJYZHp3WWRETEoxQmhpSQ?oc=5",
+     "Yahoo Finance",
+     "Thu, 24 Dec 2026 00:44:46 GMT"
+    ],
+    [
+     "Monolithic Power Systems (MPWR) Stock Could Be Overvalued On Record AI Revenue - Simply Wall St",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPekx4SFE5V0lUSlg3Mzl0SlZPcDNhTl9lc0xiTmRxNTFXeFM3YlN6ekRmeFMyQkM1bXB5eFdjTkNlQnhoclBCV1phRFlRcmExVHk3QVdxS0tWRjVBUE91ZmpRUndOY05ieFJULUo0b1U5NGQ0Q3RGY3l6TGRDUlBPWmVfcWxTUzFkSDBubWFpWmhSU2o5c3FiZ3c0bHdXN1cyNHNNN2NXUmZfWVNWRlBncEx6SmxKUWFOb1JRVlFiNTJybHNvVGFubE9xZ1ZBVFd1eW5UR0hLRzFUWnlIb1RNQzNUTdIB6AFBVV95cUxQOE02eDdiUTdkSTRYVVE3U3pvV2ZjZmctZm9WM3pOYTE1dGxxTDlIT3hITldHUU5iR1lIMV9nNkxpcFRXMVV0RTYtNlB4VnVCaml6dW5hbG42V245TlRhOFQtTkVFelhNMkpKSVRHMVdNXzhYd04wSVBCdWxmZnZTM3pJM1NiSVUxM2t3NW1fQm9BM0U3T3dIRjlqWXRPUW5KdTdwRmNqcFFhaEZpVGNZbjVNOW9raFljaW9IVm1LaG9jc3VpQnRBZkhUd3p3UmlIaXdBNDBlS0k3WHlxY3M3TE5oTkxZSS1v?oc=5",
+     "Simply Wall St",
+     "Fri, 25 Dec 2026 00:12:41 GMT"
+    ]
+   ]
+  },
+  {
    "t": "HAS",
    "kind": "WATCH",
    "rule": "watch",
-   "c": 107.44999694824219,
-   "buy": 103.63500137329102,
-   "tgt": 109.41142987028222,
-   "stop": 95.46214327131,
+   "c": 107.52999877929688,
+   "buy": 101.13300247192383,
+   "tgt": 108.78428617328711,
+   "stop": 93.11871588570732,
    "days": null,
    "conf": null,
    "s": null,
    "ed": null,
    "name": "Hasbro, Inc.",
-   "drop": -8.863447364199528,
-   "rvol": 0.8797992965540989,
+   "drop": -6.617457790367032,
+   "rvol": 0.20453924944734594,
    "dd": {
     "ind": "Leisure",
     "short": 0.0558,
@@ -67,18 +249,9 @@
      3,
      0
     ],
-    "moves": [
-     {
-      "firm": "Seaport Global",
-      "action": "down",
-      "to": "Neutral",
-      "pt": 0.0,
-      "prior": 0.0,
-      "date": "2026-12-18"
-     }
-    ],
-    "iv": 0.3756165954589844,
-    "imove": 4.732324285205839
+    "moves": [],
+    "iv": 0.3530643307495117,
+    "imove": 4.448192457003157
    },
    "news": [
     [
@@ -130,16 +303,16 @@
      "Wed, 23 Dec 2026 20:23:03 GMT"
     ],
     [
-     "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History. - Nasdaq",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1I0MmNqa0lZeEpLN1F2aHQ1aWw3dnBIQW05YXpqdmMxTmh5UkREc1hvc0hxWjR1cEhmdjk4RXZjUU9aWlJHdy01RlZEVWZGbmpBUzJ0Z1JpT0dFSnlRUmFPOGdlcTlaTk0zTDVuc0lGcG1MOUdXUWlwSEswWi1pOURMUXVwR3BpTmVfaFl5ZVRqVzFFUlFnenBnWFY4N2FfZ0R3?oc=5",
-     "Nasdaq",
-     "Mon, 21 Dec 2026 01:09:00 GMT"
+     "Lululemon Stock Has Crashed More Than 50% in 2026. Is It a Buy? - The Motley Fool",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYm9mNUo5eThNNTNtLWlDcGliWTBTOHpoczZqRUFmbEdUaDFidnJodzZMcUk1RkJZQTlnXzFucnFtckwycVlQaUtDeEpMMG9ESXdsaHJKZ3hRak5kQ1hINUx2c0g5cmp1bjBKX0tiQlN5ZXY1bzdiWXRLUldFUDdOVDk5aURjZlJKUElwTG9KME05dHp1OXl2Z3dZTjN1RllwcHY2YlpSZVJfNUZ6LXpyYU1B?oc=5",
+     "The Motley Fool",
+     "Tue, 22 Dec 2026 22:45:02 GMT"
     ],
     [
-     "Is USA Rare Earth the Next Millionaire-Maker Stock? Here's What Has to Go Right. - The Motley Fool",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3pxUU9Wd0FENGVsWDlMVTdvdERlNDdSSW4ydmRnYmZKSjRTdm9CZXA1Z0dyRUYyZXFHU0VpVV9ibWFzY0xIdmpQMFUxaWxTd2NQNUZGVVdTa0ZqcHRGNDNRUnZCSFhrN1lKekp3azZLdUR2NjA2NUY3alV0UFVUczY5d0tvT0gwcjg3cHNhWjYxaGZ5dXlLODNtUXlGaHVFVXd2cWdoR2tvbGozMkZR?oc=5",
-     "The Motley Fool",
-     "Mon, 21 Dec 2026 11:15:02 GMT"
+     "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch. - Nasdaq",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1hfVVJPWWxIV0hidEI2Y29IYkNnX3lJUm1BbVJqZEYzX1p5YXRBMEpLYkt4VXk4N3UyR1FKQmZVT3pIYUM0c1RpWm93TnNORjZhbi13UnN5U1VsUnh0Q3V3ZHBSUlhsRnc4TTZoQUxwNjY3bl9SS2VhalV6dkJpMjVSalhwcHp1NTZRUGV0RV9qMktJVnZ1YjZRYlIzN1NT?oc=5",
+     "Nasdaq",
+     "Thu, 24 Dec 2026 06:49:00 GMT"
     ]
    ]
   }
@@ -147,232 +320,232 @@
  "macro": [
   [
    "S&P fut",
-   7454.0,
-   0.16797689
+   7494.25,
+   0.7088624
   ],
   [
    "Nasdaq fut",
-   28150.5,
-   0.028426757
+   28272.5,
+   0.46193478
   ],
   [
    "VIX",
-   15.68,
-   -9.6253605
+   14.82,
+   -5.484698
   ],
   [
    "US 10Y",
    5.028,
-   0.33924806
+   0.0
   ],
   [
    "Brent",
-   87.82,
-   -0.71226376
+   88.22,
+   -0.2600291
   ],
   [
    "Gold",
-   3656.8,
-   1.0556555
+   3646.7,
+   0.7765393
   ],
   [
    "Bitcoin",
-   47177.12,
-   0.26174238
+   49528.78,
+   3.8592856
   ],
   [
    "Dollar",
-   106.24,
-   -0.11752318
+   106.064,
+   -0.282983
   ]
  ],
  "sectors": [
   [
-   7.610407423504562,
+   6.218498795823146,
    "Comms",
-   12.191124583816881
+   12.004177126194238
   ],
   [
-   7.606229049263891,
+   5.776117368663503,
    "Energy",
-   1.803143323128209
+   1.9376030798198718
   ],
   [
-   6.560626493504973,
-   "Tech",
-   6.1875367288162675
-  ],
-  [
-   5.801838832121287,
-   "Software",
-   8.631361812939398
-  ],
-  [
-   5.277299815583247,
+   3.6788097622308724,
    "Industrials",
-   4.306668329671037
+   4.117831751784862
   ],
   [
-   4.4854111239178485,
-   "Semis",
-   5.84182605173551
+   3.6264880523828813,
+   "Software",
+   10.366245476219316
   ],
   [
-   4.464834974711174,
-   "Discretionary",
-   0.5691455674462498
-  ],
-  [
-   4.419790050304928,
+   3.410135436167905,
    "Financials",
-   -1.0515062309214174
+   -0.7255350550167683
   ],
   [
-   3.312677359334848,
-   "Utilities",
-   -0.11521440092114865
+   3.16400962774559,
+   "Discretionary",
+   1.2937307856822011
   ],
   [
-   2.8577446512874083,
+   2.599542582629466,
    "Materials",
-   -1.7141654914124116
+   -2.8900596928248645
   ],
   [
-   1.9394341839455098,
-   "Health",
-   -2.6851487013260567
+   2.270593113971575,
+   "Utilities",
+   0.18343961301947598
   ],
   [
-   1.6777830041246222,
+   2.1714523961838816,
    "Real estate",
-   3.123543368126813
+   2.9867704978658205
   ],
   [
-   0.7409958012238427,
+   2.069737127456639,
+   "Health",
+   -1.197733577943605
+  ],
+  [
+   1.2569506192636082,
+   "Tech",
+   7.5550451118150175
+  ],
+  [
+   1.1247506599877166,
    "Staples",
-   -3.820194396779175
+   -3.5644645793591723
+  ],
+  [
+   -4.19193750191843,
+   "Semis",
+   6.199404197116998
   ]
  ],
  "news": [
   [
-   "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+   "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
    "CNBC",
-   "Wed, 23 Dec 2026 22:19:53 GMT"
+   "Fri, 25 Dec 2026 00:22:25 GMT"
   ],
   [
-   "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-   "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "Business is booming in the year-round Christmas town",
+   "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
    "CNBC",
-   "Wed, 23 Dec 2026 12:00:01 GMT"
+   "Thu, 24 Dec 2026 22:35:24 GMT"
   ],
   [
-   "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
    "CNBC",
-   "Thu, 24 Dec 2026 00:27:47 GMT"
+   "Thu, 24 Dec 2026 14:18:35 GMT"
   ],
   [
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-   "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
    "CNBC",
-   "Wed, 23 Dec 2026 21:37:12 GMT"
+   "Thu, 24 Dec 2026 16:34:28 GMT"
+  ],
+  [
+   "Copper faces a $332 billion mining investment gap even as prices slide",
+   "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+   "CNBC",
+   "Fri, 25 Dec 2026 02:26:05 GMT"
+  ],
+  [
+   "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
+   "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+   "CNBC",
+   "Thu, 24 Dec 2026 13:15:01 GMT"
+  ],
+  [
+   "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
+   "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+   "CNBC",
+   "Wed, 23 Dec 2026 13:15:02 GMT"
   ],
   [
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
    "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
    "CNBC",
-   "Thu, 24 Dec 2026 00:40:47 GMT"
+   "Thu, 24 Dec 2026 13:43:10 GMT"
   ],
   [
-   "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "CNBC",
-   "Wed, 23 Dec 2026 22:12:49 GMT"
-  ],
-  [
-   "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
-   "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-   "CNBC",
-   "Wed, 23 Dec 2026 23:58:09 GMT"
-  ],
-  [
-   "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-   "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "CNBC",
-   "Wed, 23 Dec 2026 16:04:16 GMT"
-  ],
-  [
-   "AI is getting smarter than people, Sam Altman warns \u2014\u00a0as he pitches new federal guardrails",
-   "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+   "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
    "MarketWatch",
-   "Thu, 24 Dec 2026 02:52:00 GMT"
-  ],
-  [
-   "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
-   "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "MarketWatch",
-   "Thu, 24 Dec 2026 00:45:00 GMT"
+   "Thu, 24 Dec 2026 22:15:00 GMT"
   ],
   [
    "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
    "MarketWatch",
-   "Thu, 24 Dec 2026 00:45:00 GMT"
+   "Thu, 24 Dec 2026 21:15:00 GMT"
   ],
   [
-   "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
-   "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
+   "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 23 Dec 2026 22:13:00 GMT"
+   "Thu, 24 Dec 2026 21:03:00 GMT"
   ],
   [
-   "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "Is the stock market open on Christmas? Will the post office deliver mail?",
+   "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 23 Dec 2026 22:03:00 GMT"
+   "Thu, 24 Dec 2026 21:00:00 GMT"
   ],
   [
-   "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+   "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
    "MarketWatch",
-   "Wed, 23 Dec 2026 22:00:00 GMT"
+   "Thu, 24 Dec 2026 20:30:00 GMT"
   ],
   [
-   "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+   "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "MarketWatch",
+   "Thu, 24 Dec 2026 20:00:00 GMT"
+  ],
+  [
+   "Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds - Serving Those Who Serve",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1FwMDRTLUVBOVdDWkc2dWgtMVFFZEdWNTFvS2gyNDcyTDF2RTNDWTkySV9UTVlJTGRmYmR4ekY5bWZoUzlWOUZNdDJnLThCWlZTWVMzTXZxd0RROVRic19uM3JPNHVpdDMwWVp5R3RjQmVHT201ZVFaS2dKRzhjUDE2T2U5U2lUOXlaRnN2YWpnSG1qc0pXaDcySEdmVURBTGdBUHVZS3djZFE?oc=5",
+   "Serving Those Who Serve",
+   "Thu, 24 Dec 2026 15:06:24 GMT"
+  ],
+  [
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
    "Reuters",
-   "Thu, 24 Dec 2026 00:33:24 GMT"
+   "Thu, 24 Dec 2026 21:39:47 GMT"
   ],
   [
-   "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-   "Bloomberg.com",
-   "Wed, 23 Dec 2026 21:40:57 GMT"
+   "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027 - Nasdaq",
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGZnVm1XT0RQOEd2TExTcThhNUQ4UGlxVTlFa2ZNOFJGOVozeU1XZ1B5Wi1JNTZEdlRxN25LekJWc3dTeVkwUFhLZTZ0Zkw3cFJRR0xzT1JoYUlvRXppZ2VERjJTQnZnLTloaW5fenY1MnZGYTFfVG8teTJiczVIWUFpbmE2T3hOSzBNVFZDSUotcWpSc010QQ?oc=5",
+   "Nasdaq",
+   "Fri, 25 Dec 2026 01:05:00 GMT"
   ],
   [
-   "Is the stock market open on Christmas Eve? Trading hours for 2026 - The Palm Beach Post",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTjhTZ0VoaEg5cmtNbFVmZjBfcUU1UmlvSnAyd25iTEQ2ZFRBbVlzU3B6dks5MlFRcU1VbXh0M1h2bE5falpTWE4yVk9xbDhrVHdQMnNUaVlNSzZkZkFtZmt2UjRaNTZPSlc2eHVYdkVyNWdMaUFlTngyVlVQQ3pabFRUVVAtYjZTamlMU3lYb1hfS0Z5dUV6LWhR?oc=5",
-   "The Palm Beach Post",
-   "Wed, 23 Dec 2026 19:19:00 GMT"
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1ItWU9LdXRET0ljUHJaYzU1TlFIR1JFMV8tMWFVX2xweDN3bTlVWWs0X0R1VFU5empjYzYtaUo4RUFYS2tqUGdrVzNDUTQ3cW1wZm1ZRXY2aGFBOExJM0YyZ3o0MnFFNnk4MnFiQ19jdUxiTVdtYUE4YnhYMG5EeVNvbTBSTVJicFFMRlEtNFdockhVNVJLWHNQTWg4MjJ4WXBz?oc=5",
+   "Detroit Free Press",
+   "Thu, 24 Dec 2026 14:06:00 GMT"
   ],
   [
-   "NYSE and Nasdaq close early on Dec. 24 and shut for Christmas Day - qz.com",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzcxQVRkdWIzNk5wQk5rbTJnUEZFRE54bURBbnp4ek9FVk9jMjVNM3dDUnJNUTZNZjFfVWVIRWpYV2FTV3JSbzN5c0x3RXVFang2RTh1MVVOdkp1ZGRqVkNVY2Y3M0VJellNZm90OW1rLWZpdlg3UHZyRldvVy1yRU9rdXlBbWlGNHA0?oc=5",
-   "qz.com",
-   "Thu, 24 Dec 2026 00:31:28 GMT"
+   "Christmas Eve stock market hours: NYSE and Nasdaq close at 1 p.m. Eastern - finchannel",
+   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmpHX05Fa0ktN2U1dUt5dVVGWHBkVGhfdUx5aV8xbm93OVVLNnBaVTZTbVFfdV9QRHdaQV9nZXlFWWpDQVVEN2hSNXVZNkVnUHBhUXRoQUlzWkJkN2dNWkxtbENwWnppS2plZHprQS1taW4zWTU5QUc3bUZYS2IxYzNhNzhhNXRsc0NYbE5NZGliaHotN0FtUmNxbThFNy1yeFg4YlVQUHJIT3hGdEdLZzZpRFZFejdISWlIeWlyVG13WVk2bkJERWE5cEFOcS12cnF0dTZpV0MxLVk?oc=5",
+   "finchannel",
+   "Thu, 24 Dec 2026 16:57:54 GMT"
   ],
   [
-   "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
-   "The Motley Fool",
-   "Wed, 23 Dec 2026 22:54:06 GMT"
-  ],
-  [
-   "Does the stock market close early tomorrow for Christmas Eve? What\u2019s open on Christmas Day? - MarketWatch",
-   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX0luLXNkeVJYZkdGcnEzckF4SVdIQVFsVW02Tm9PRkcwWDM2d1locXZXd2JIVUJSOXlLV0JBWXlVbjFNR3NqUUpybUxFQTdBQWltN3RSNE1DMXBLWVlxdGRubUQxWnNxMURlUWlxaC0wQl9WdThRVmZGeWk5MVc1OWctUDJtUDJuTjN5anZ0VWxEM1k0UFQzd1ROQWhOSld3RVZ1RjFwNHQtRkRCVGMxblA2eFZjWUdRR216Y1FaNFB1SVBBSnFZcVR1NA?oc=5",
-   "MarketWatch",
-   "Wed, 23 Dec 2026 21:22:00 GMT"
+   "Wingstop (WING) Laps the Stock Market: Here's Why - Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdkFNNDVwVG9IMnE4X0VCTy0xbWRXaHl1bENJd1N5T25SbVNFbDVIbkNIVHBQYms0eXhCUkU4dDRNWXNheHFLNUdhMndSVUdZSHNiNkhzbUVpNEh1LWtCcDJLZW1RLURmZnJ4TGtGbDdlbl9ma1lTTUJRNklELUtaVlJndU52ZHJlM0NqWTk4R2NCb3ZHd3V0Q2hkSk4?oc=5",
+   "Yahoo Finance",
+   "Thu, 24 Dec 2026 22:00:03 GMT"
   ]
  ],
  "cal": []
